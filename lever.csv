@@ -7,7 +7,7 @@ lever,aevi,aevi,https://jobs.eu.lever.co/aevi,https://api.eu.lever.co/v0/posting
 lever,agiloft,agiloft,https://jobs.lever.co/agiloft,https://api.lever.co/v0/postings/agiloft?mode=json,14,observed,US
 lever,alloy,alloy,https://jobs.lever.co/alloy,https://api.lever.co/v0/postings/alloy?mode=json,5,observed,US
 lever,amo,amo,https://jobs.eu.lever.co/amo,https://api.eu.lever.co/v0/postings/amo?mode=json,7,observed,EU
-lever,angellist,angellist,https://jobs.lever.co/angellist,https://api.lever.co/v0/postings/angellist?mode=json,38,observed,US
+lever,angellist,angellist,https://jobs.lever.co/angellist,https://api.lever.co/v0/postings/angellist?mode=json,35,observed,US
 lever,anyscale,anyscale,https://jobs.lever.co/anyscale,https://api.lever.co/v0/postings/anyscale?mode=json,1,observed,US
 lever,arcadia,arcadia,https://jobs.lever.co/arcadia,https://api.lever.co/v0/postings/arcadia?mode=json,12,observed,US
 lever,asobostudio,asobostudio,https://jobs.eu.lever.co/asobostudio,https://api.eu.lever.co/v0/postings/asobostudio?mode=json,5,observed,EU
@@ -22,12 +22,12 @@ lever,cambiumnetworks,cambiumnetworks,https://jobs.lever.co/cambiumnetworks,http
 lever,capital,capital,https://jobs.lever.co/capital,https://api.lever.co/v0/postings/capital?mode=json,42,observed,US
 lever,cirrus,cirrus,https://jobs.eu.lever.co/cirrus,https://api.eu.lever.co/v0/postings/cirrus?mode=json,126,observed,EU
 lever,cleanspark,cleanspark,https://jobs.lever.co/cleanspark,https://api.lever.co/v0/postings/cleanspark?mode=json,15,observed,US
-lever,cloudinary,cloudinary,https://jobs.lever.co/cloudinary,https://api.lever.co/v0/postings/cloudinary?mode=json,6,observed,US
+lever,cloudinary,cloudinary,https://jobs.lever.co/cloudinary,https://api.lever.co/v0/postings/cloudinary?mode=json,5,observed,US
 lever,coinspaid,coinspaid,https://jobs.eu.lever.co/coinspaid,https://api.eu.lever.co/v0/postings/coinspaid?mode=json,33,observed,EU
 lever,controlai,controlai,https://jobs.eu.lever.co/controlai,https://api.eu.lever.co/v0/postings/controlai?mode=json,3,observed,EU
 lever,coretechsecurity,coretechsecurity,https://jobs.eu.lever.co/coretechsecurity,https://api.eu.lever.co/v0/postings/coretechsecurity?mode=json,12,observed,EU
 lever,creatio,creatio,https://jobs.eu.lever.co/creatio,https://api.eu.lever.co/v0/postings/creatio?mode=json,96,observed,EU
-lever,crypto,crypto,https://jobs.lever.co/crypto,https://api.lever.co/v0/postings/crypto?mode=json,90,observed,US
+lever,crypto,crypto,https://jobs.lever.co/crypto,https://api.lever.co/v0/postings/crypto?mode=json,91,observed,US
 lever,csmcy,csmcy,https://jobs.eu.lever.co/csmcy,https://api.eu.lever.co/v0/postings/csmcy?mode=json,202,observed,EU
 lever,diabolocom,diabolocom,https://jobs.eu.lever.co/diabolocom,https://api.eu.lever.co/v0/postings/diabolocom?mode=json,13,observed,EU
 lever,dlocal,dlocal,https://jobs.lever.co/dlocal,https://api.lever.co/v0/postings/dlocal?mode=json,0,observed,US
@@ -118,7 +118,7 @@ lever,replimune,replimune,https://jobs.lever.co/replimune,https://api.lever.co/v
 lever,rigetti,rigetti,https://jobs.lever.co/rigetti,https://api.lever.co/v0/postings/rigetti?mode=json,12,observed,US
 lever,rise,rise,https://jobs.lever.co/rise,https://api.lever.co/v0/postings/rise?mode=json,20,observed,US
 lever,scaleway,scaleway,https://jobs.lever.co/scaleway,https://api.lever.co/v0/postings/scaleway?mode=json,37,observed,US
-lever,scholarrock,scholarrock,https://jobs.lever.co/scholarrock,https://api.lever.co/v0/postings/scholarrock?mode=json,35,observed,US
+lever,scholarrock,scholarrock,https://jobs.lever.co/scholarrock,https://api.lever.co/v0/postings/scholarrock?mode=json,34,observed,US
 lever,seb,seb,https://jobs.eu.lever.co/seb,https://api.eu.lever.co/v0/postings/seb?mode=json,149,observed,EU
 lever,second,second,https://jobs.eu.lever.co/second,https://api.eu.lever.co/v0/postings/second?mode=json,4,observed,EU
 lever,secureframe,secureframe,https://jobs.lever.co/secureframe,https://api.lever.co/v0/postings/secureframe?mode=json,15,observed,US
