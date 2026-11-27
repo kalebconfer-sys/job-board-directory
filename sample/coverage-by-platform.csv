@@ -1,18 +1,18 @@
 ats,boards,roles_fetched,vendor_publishes_count,boards_verified_complete,boards_count_mismatch,boards_unreachable
-greenhouse,3576,136200,yes,3408,0,168
-bamboohr,3492,25411,yes,3425,0,67
-ashby,2486,48474,no,0,0,103
-workable,1875,53489,no,0,0,14
-workday,1371,532007,yes,1319,8,14
-recruitee,1043,17678,no,0,0,38
-personio,866,8980,no,0,0,25
-rippling,864,8345,no,0,0,25
-lever,163,7644,no,0,0,7
-oracle,18,22736,yes,16,2,0
-successfactors,18,5979,yes,18,0,0
-eightfold,8,6773,yes,8,0,0
-icims,5,2344,no,0,0,0
-phenom,5,20280,yes,5,0,0
+greenhouse,3576,136217,yes,3408,0,168
+bamboohr,3492,25392,yes,3425,0,67
+ashby,2486,48413,no,0,0,105
+workable,1875,53617,no,0,0,14
+workday,1371,518212,yes,1294,8,35
+recruitee,1043,17710,no,0,0,38
+personio,866,9018,no,0,0,25
+rippling,864,8341,no,0,0,25
+lever,163,7637,no,0,0,7
+oracle,18,22678,yes,16,2,0
+successfactors,18,5879,yes,18,0,0
+eightfold,8,6314,yes,5,2,1
+icims,5,2343,no,0,0,0
+phenom,5,20235,yes,4,1,0
 taleo,3,1144,yes,1,2,0
 activate,1,7237,yes,1,0,0
-TOTAL,15794,904721,8492 of 15794 = 53.8%,8201,12,461
+TOTAL,15794,890387,8492 of 15794 = 53.8%,8172,15,485
