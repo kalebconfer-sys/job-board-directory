@@ -55,6 +55,8 @@ A,,workday,wd5/agilent/Agilent_Careers,2026-11-26,359,0,0
 A,,workday,wd5/agilent/Agilent_Careers,2026-11-27,357,0,0
 A,,workday,wd5/agilent/Agilent_Careers,2026-11-28,353,0,0
 A,,workday,wd5/agilent/Agilent_Careers,2026-11-29,353,0,0
+A,,workday,wd5/agilent/Agilent_Careers,2026-11-30,350,0,0
+A,,workday,wd5/agilent/Agilent_Careers,2026-12-01,352,0,0
 A,,workday,wd5/agilent/Agilent_Student_Careers,2026-10-02,36,0,0
 A,,workday,wd5/agilent/Agilent_Student_Careers,2026-10-03,37,0,0
 A,,workday,wd5/agilent/Agilent_Student_Careers,2026-10-04,37,0,0
@@ -111,6 +113,8 @@ A,,workday,wd5/agilent/Agilent_Student_Careers,2026-11-26,35,0,0
 A,,workday,wd5/agilent/Agilent_Student_Careers,2026-11-27,35,0,0
 A,,workday,wd5/agilent/Agilent_Student_Careers,2026-11-28,33,0,0
 A,,workday,wd5/agilent/Agilent_Student_Careers,2026-11-29,33,0,0
+A,,workday,wd5/agilent/Agilent_Student_Careers,2026-11-30,33,0,0
+A,,workday,wd5/agilent/Agilent_Student_Careers,2026-12-01,32,0,0
 ABNB,,greenhouse,airbnb,2026-08-29,167,0,0
 ABNB,,greenhouse,airbnb,2026-08-30,167,0,0
 ABNB,,greenhouse,airbnb,2026-08-31,163,0,0
@@ -198,6 +202,8 @@ ABNB,,greenhouse,airbnb,2026-11-26,198,0,0
 ABNB,,greenhouse,airbnb,2026-11-27,200,0,0
 ABNB,,greenhouse,airbnb,2026-11-28,200,0,0
 ABNB,,greenhouse,airbnb,2026-11-29,200,0,0
+ABNB,,greenhouse,airbnb,2026-11-30,198,0,0
+ABNB,,greenhouse,airbnb,2026-12-01,191,0,0
 ABT,,workday,wd5/abbott/abbottcareers,2026-10-02,2000,0,1
 ABT,,workday,wd5/abbott/abbottcareers,2026-10-03,1999,0,1
 ABT,,workday,wd5/abbott/abbottcareers,2026-10-04,2000,0,1
@@ -254,6 +260,8 @@ ABT,,workday,wd5/abbott/abbottcareers,2026-11-26,2271,0,0
 ABT,,workday,wd5/abbott/abbottcareers,2026-11-27,2265,0,0
 ABT,,workday,wd5/abbott/abbottcareers,2026-11-28,2262,0,0
 ABT,,workday,wd5/abbott/abbottcareers,2026-11-29,,1,0
+ABT,,workday,wd5/abbott/abbottcareers,2026-11-30,2222,0,0
+ABT,,workday,wd5/abbott/abbottcareers,2026-12-01,2197,0,0
 ACGL,,workday,wd1/archgroup/careers,2026-09-15,177,0,0
 ACGL,,workday,wd1/archgroup/careers,2026-09-16,175,0,0
 ACGL,,workday,wd1/archgroup/careers,2026-09-17,177,0,0
@@ -326,6 +334,8 @@ ACGL,,workday,wd1/archgroup/careers,2026-11-26,192,0,0
 ACGL,,workday,wd1/archgroup/careers,2026-11-27,192,0,0
 ACGL,,workday,wd1/archgroup/careers,2026-11-28,192,0,0
 ACGL,,workday,wd1/archgroup/careers,2026-11-29,190,0,0
+ACGL,,workday,wd1/archgroup/careers,2026-11-30,189,0,0
+ACGL,,workday,wd1/archgroup/careers,2026-12-01,192,0,0
 ACN,,workday,wd103/accenture/AccentureCareers,2026-09-15,1645,0,0
 ACN,,workday,wd103/accenture/AccentureCareers,2026-09-16,610,0,0
 ACN,,workday,wd103/accenture/AccentureCareers,2026-09-17,1918,0,0
@@ -398,6 +408,8 @@ ACN,,workday,wd103/accenture/AccentureCareers,2026-11-26,1264,0,0
 ACN,,workday,wd103/accenture/AccentureCareers,2026-11-27,1253,0,0
 ACN,,workday,wd103/accenture/AccentureCareers,2026-11-28,1986,0,0
 ACN,,workday,wd103/accenture/AccentureCareers,2026-11-29,,1,0
+ACN,,workday,wd103/accenture/AccentureCareers,2026-11-30,1958,0,0
+ACN,,workday,wd103/accenture/AccentureCareers,2026-12-01,1957,0,0
 ADBE,,workday,wd5/adobe/external_experienced,2026-10-02,536,0,0
 ADBE,,workday,wd5/adobe/external_experienced,2026-10-03,527,0,0
 ADBE,,workday,wd5/adobe/external_experienced,2026-10-04,526,0,0
@@ -454,6 +466,8 @@ ADBE,,workday,wd5/adobe/external_experienced,2026-11-26,269,0,0
 ADBE,,workday,wd5/adobe/external_experienced,2026-11-27,268,0,0
 ADBE,,workday,wd5/adobe/external_experienced,2026-11-28,268,0,0
 ADBE,,workday,wd5/adobe/external_experienced,2026-11-29,,1,0
+ADBE,,workday,wd5/adobe/external_experienced,2026-11-30,265,0,0
+ADBE,,workday,wd5/adobe/external_experienced,2026-12-01,264,0,0
 ADI,,workday,wd1/analogdevices/External,2026-09-15,793,0,0
 ADI,,workday,wd1/analogdevices/External,2026-09-16,818,0,0
 ADI,,workday,wd1/analogdevices/External,2026-09-17,821,0,0
@@ -526,6 +540,8 @@ ADI,,workday,wd1/analogdevices/External,2026-11-26,760,0,0
 ADI,,workday,wd1/analogdevices/External,2026-11-27,759,0,0
 ADI,,workday,wd1/analogdevices/External,2026-11-28,758,0,0
 ADI,,workday,wd1/analogdevices/External,2026-11-29,759,0,0
+ADI,,workday,wd1/analogdevices/External,2026-11-30,738,0,0
+ADI,,workday,wd1/analogdevices/External,2026-12-01,737,0,0
 ADSK,,workday,wd1/autodesk/Ext,2026-09-15,397,0,0
 ADSK,,workday,wd1/autodesk/Ext,2026-09-16,402,0,0
 ADSK,,workday,wd1/autodesk/Ext,2026-09-17,393,0,0
@@ -598,6 +614,8 @@ ADSK,,workday,wd1/autodesk/Ext,2026-11-26,6,0,0
 ADSK,,workday,wd1/autodesk/Ext,2026-11-27,6,0,0
 ADSK,,workday,wd1/autodesk/Ext,2026-11-28,6,0,0
 ADSK,,workday,wd1/autodesk/Ext,2026-11-29,7,0,0
+ADSK,,workday,wd1/autodesk/Ext,2026-11-30,9,0,0
+ADSK,,workday,wd1/autodesk/Ext,2026-12-01,8,0,0
 AEE,,workday,wd1/ameren/External,2026-09-15,81,0,0
 AEE,,workday,wd1/ameren/External,2026-09-16,83,0,0
 AEE,,workday,wd1/ameren/External,2026-09-17,86,0,0
@@ -670,6 +688,8 @@ AEE,,workday,wd1/ameren/External,2026-11-26,80,0,0
 AEE,,workday,wd1/ameren/External,2026-11-27,77,0,0
 AEE,,workday,wd1/ameren/External,2026-11-28,76,0,0
 AEE,,workday,wd1/ameren/External,2026-11-29,75,0,0
+AEE,,workday,wd1/ameren/External,2026-11-30,73,0,0
+AEE,,workday,wd1/ameren/External,2026-12-01,77,0,0
 AEP,,workday,wd1/aep/AEPCareerSite,2026-10-02,292,0,0
 AEP,,workday,wd1/aep/AEPCareerSite,2026-10-03,288,0,0
 AEP,,workday,wd1/aep/AEPCareerSite,2026-10-04,282,0,0
@@ -726,6 +746,8 @@ AEP,,workday,wd1/aep/AEPCareerSite,2026-11-26,237,0,0
 AEP,,workday,wd1/aep/AEPCareerSite,2026-11-27,227,0,0
 AEP,,workday,wd1/aep/AEPCareerSite,2026-11-28,208,0,0
 AEP,,workday,wd1/aep/AEPCareerSite,2026-11-29,205,0,0
+AEP,,workday,wd1/aep/AEPCareerSite,2026-11-30,159,0,0
+AEP,,workday,wd1/aep/AEPCareerSite,2026-12-01,172,0,0
 AES,,workday,wd1/aes/AES_US,2026-09-15,156,0,0
 AES,,workday,wd1/aes/AES_US,2026-09-16,156,0,0
 AES,,workday,wd1/aes/AES_US,2026-09-17,156,0,0
@@ -798,6 +820,8 @@ AES,,workday,wd1/aes/AES_US,2026-11-26,136,0,0
 AES,,workday,wd1/aes/AES_US,2026-11-27,138,0,0
 AES,,workday,wd1/aes/AES_US,2026-11-28,138,0,0
 AES,,workday,wd1/aes/AES_US,2026-11-29,138,0,0
+AES,,workday,wd1/aes/AES_US,2026-11-30,120,0,0
+AES,,workday,wd1/aes/AES_US,2026-12-01,125,0,0
 AFL,,successfactors,careers.aflac.com,2026-10-04,32,0,0
 AFL,,successfactors,careers.aflac.com,2026-10-05,32,0,0
 AFL,,successfactors,careers.aflac.com,2026-10-06,35,0,0
@@ -852,6 +876,8 @@ AFL,,successfactors,careers.aflac.com,2026-11-26,35,0,0
 AFL,,successfactors,careers.aflac.com,2026-11-27,33,0,0
 AFL,,successfactors,careers.aflac.com,2026-11-28,29,0,0
 AFL,,successfactors,careers.aflac.com,2026-11-29,29,0,0
+AFL,,successfactors,careers.aflac.com,2026-11-30,29,0,0
+AFL,,successfactors,careers.aflac.com,2026-12-01,24,0,0
 AIG,,workday,wd1/aig/aig,2026-09-15,497,0,0
 AIG,,workday,wd1/aig/aig,2026-09-16,500,0,0
 AIG,,workday,wd1/aig/aig,2026-09-17,504,0,0
@@ -924,6 +950,8 @@ AIG,,workday,wd1/aig/aig,2026-11-26,386,0,0
 AIG,,workday,wd1/aig/aig,2026-11-27,386,0,0
 AIG,,workday,wd1/aig/aig,2026-11-28,386,0,0
 AIG,,workday,wd1/aig/aig,2026-11-29,385,0,0
+AIG,,workday,wd1/aig/aig,2026-11-30,387,0,0
+AIG,,workday,wd1/aig/aig,2026-12-01,384,0,0
 AIZ,,workday,wd1/assurant/Assurant_Careers,2026-09-15,120,0,0
 AIZ,,workday,wd1/assurant/Assurant_Careers,2026-09-16,113,0,0
 AIZ,,workday,wd1/assurant/Assurant_Careers,2026-09-17,114,0,0
@@ -996,6 +1024,8 @@ AIZ,,workday,wd1/assurant/Assurant_Careers,2026-11-26,133,0,0
 AIZ,,workday,wd1/assurant/Assurant_Careers,2026-11-27,131,0,0
 AIZ,,workday,wd1/assurant/Assurant_Careers,2026-11-28,128,0,0
 AIZ,,workday,wd1/assurant/Assurant_Careers,2026-11-29,128,0,0
+AIZ,,workday,wd1/assurant/Assurant_Careers,2026-11-30,119,0,0
+AIZ,,workday,wd1/assurant/Assurant_Careers,2026-12-01,126,0,0
 ALB,,workday,wd5/albemarle/External,2026-10-02,53,0,0
 ALB,,workday,wd5/albemarle/External,2026-10-03,55,0,0
 ALB,,workday,wd5/albemarle/External,2026-10-04,55,0,0
@@ -1052,6 +1082,8 @@ ALB,,workday,wd5/albemarle/External,2026-11-26,80,0,0
 ALB,,workday,wd5/albemarle/External,2026-11-27,81,0,0
 ALB,,workday,wd5/albemarle/External,2026-11-28,80,0,0
 ALB,,workday,wd5/albemarle/External,2026-11-29,80,0,0
+ALB,,workday,wd5/albemarle/External,2026-11-30,77,0,0
+ALB,,workday,wd5/albemarle/External,2026-12-01,77,0,0
 ALL,,workday,wd5/allstate/allstate_careers,2026-10-09,431,0,0
 ALL,,workday,wd5/allstate/allstate_careers,2026-10-10,436,0,0
 ALL,,workday,wd5/allstate/allstate_careers,2026-10-11,437,0,0
@@ -1102,6 +1134,8 @@ ALL,,workday,wd5/allstate/allstate_careers,2026-11-26,379,0,0
 ALL,,workday,wd5/allstate/allstate_careers,2026-11-27,376,0,0
 ALL,,workday,wd5/allstate/allstate_careers,2026-11-28,371,0,0
 ALL,,workday,wd5/allstate/allstate_careers,2026-11-29,367,0,0
+ALL,,workday,wd5/allstate/allstate_careers,2026-11-30,366,0,0
+ALL,,workday,wd5/allstate/allstate_careers,2026-12-01,354,0,0
 ALLE,,workday,wd5/allegion/careers,2026-10-02,321,0,0
 ALLE,,workday,wd5/allegion/careers,2026-10-03,331,0,0
 ALLE,,workday,wd5/allegion/careers,2026-10-04,330,0,0
@@ -1158,6 +1192,8 @@ ALLE,,workday,wd5/allegion/careers,2026-11-26,304,0,0
 ALLE,,workday,wd5/allegion/careers,2026-11-27,305,0,0
 ALLE,,workday,wd5/allegion/careers,2026-11-28,306,0,0
 ALLE,,workday,wd5/allegion/careers,2026-11-29,,1,0
+ALLE,,workday,wd5/allegion/careers,2026-11-30,304,0,0
+ALLE,,workday,wd5/allegion/careers,2026-12-01,300,0,0
 AMAT,,workday,wd1/amat/External,2026-09-15,2000,0,1
 AMAT,,workday,wd1/amat/External,2026-09-16,2000,0,1
 AMAT,,workday,wd1/amat/External,2026-09-17,1998,0,1
@@ -1230,6 +1266,8 @@ AMAT,,workday,wd1/amat/External,2026-11-26,2335,0,0
 AMAT,,workday,wd1/amat/External,2026-11-27,2335,0,0
 AMAT,,workday,wd1/amat/External,2026-11-28,2325,0,0
 AMAT,,workday,wd1/amat/External,2026-11-29,2327,0,0
+AMAT,,workday,wd1/amat/External,2026-11-30,2308,0,0
+AMAT,,workday,wd1/amat/External,2026-12-01,2296,0,0
 AMCR,,workday,wd5/amcor/Amcor_External_Career_Site,2026-10-09,762,0,0
 AMCR,,workday,wd5/amcor/Amcor_External_Career_Site,2026-10-10,766,0,0
 AMCR,,workday,wd5/amcor/Amcor_External_Career_Site,2026-10-11,767,0,0
@@ -1280,6 +1318,8 @@ AMCR,,workday,wd5/amcor/Amcor_External_Career_Site,2026-11-26,772,0,0
 AMCR,,workday,wd5/amcor/Amcor_External_Career_Site,2026-11-27,770,0,0
 AMCR,,workday,wd5/amcor/Amcor_External_Career_Site,2026-11-28,769,0,0
 AMCR,,workday,wd5/amcor/Amcor_External_Career_Site,2026-11-29,769,0,0
+AMCR,,workday,wd5/amcor/Amcor_External_Career_Site,2026-11-30,768,0,0
+AMCR,,workday,wd5/amcor/Amcor_External_Career_Site,2026-12-01,769,0,0
 AME,,successfactors,jobs.ametek.com,2026-10-04,756,0,0
 AME,,successfactors,jobs.ametek.com,2026-10-05,761,0,0
 AME,,successfactors,jobs.ametek.com,2026-10-06,761,0,0
@@ -1334,6 +1374,8 @@ AME,,successfactors,jobs.ametek.com,2026-11-26,839,0,0
 AME,,successfactors,jobs.ametek.com,2026-11-27,839,0,0
 AME,,successfactors,jobs.ametek.com,2026-11-28,837,0,0
 AME,,successfactors,jobs.ametek.com,2026-11-29,835,0,0
+AME,,successfactors,jobs.ametek.com,2026-11-30,830,0,0
+AME,,successfactors,jobs.ametek.com,2026-12-01,813,0,0
 AMGN,,workday,wd1/amgen/Careers,2026-09-15,1761,0,0
 AMGN,,workday,wd1/amgen/Careers,2026-09-16,1752,0,0
 AMGN,,workday,wd1/amgen/Careers,2026-09-17,1754,0,0
@@ -1406,6 +1448,8 @@ AMGN,,workday,wd1/amgen/Careers,2026-11-26,1865,0,0
 AMGN,,workday,wd1/amgen/Careers,2026-11-27,1851,0,0
 AMGN,,workday,wd1/amgen/Careers,2026-11-28,1855,0,0
 AMGN,,workday,wd1/amgen/Careers,2026-11-29,1855,0,0
+AMGN,,workday,wd1/amgen/Careers,2026-11-30,1747,0,0
+AMGN,,workday,wd1/amgen/Careers,2026-12-01,1695,0,0
 AMP,,workday,wd5/ameriprise/Ameriprise,2026-10-02,211,0,0
 AMP,,workday,wd5/ameriprise/Ameriprise,2026-10-03,197,0,0
 AMP,,workday,wd5/ameriprise/Ameriprise,2026-10-04,191,0,0
@@ -1462,6 +1506,8 @@ AMP,,workday,wd5/ameriprise/Ameriprise,2026-11-26,214,0,0
 AMP,,workday,wd5/ameriprise/Ameriprise,2026-11-27,199,0,0
 AMP,,workday,wd5/ameriprise/Ameriprise,2026-11-28,193,0,0
 AMP,,workday,wd5/ameriprise/Ameriprise,2026-11-29,191,0,0
+AMP,,workday,wd5/ameriprise/Ameriprise,2026-11-30,170,0,0
+AMP,,workday,wd5/ameriprise/Ameriprise,2026-12-01,181,0,0
 AMZN,subsidiary,greenhouse,onemedical,2026-09-15,358,0,0
 AMZN,subsidiary,greenhouse,onemedical,2026-09-16,355,0,0
 AMZN,subsidiary,greenhouse,onemedical,2026-09-17,362,0,0
@@ -1534,6 +1580,8 @@ AMZN,subsidiary,greenhouse,onemedical,2026-11-26,346,0,0
 AMZN,subsidiary,greenhouse,onemedical,2026-11-27,346,0,0
 AMZN,subsidiary,greenhouse,onemedical,2026-11-28,372,0,0
 AMZN,subsidiary,greenhouse,onemedical,2026-11-29,371,0,0
+AMZN,subsidiary,greenhouse,onemedical,2026-11-30,373,0,0
+AMZN,subsidiary,greenhouse,onemedical,2026-12-01,363,0,0
 AMZN,subsidiary,lever,zoox,2026-08-29,245,0,0
 AMZN,subsidiary,lever,zoox,2026-08-30,245,0,0
 AMZN,subsidiary,lever,zoox,2026-08-31,245,0,0
@@ -1621,6 +1669,8 @@ AMZN,subsidiary,lever,zoox,2026-11-26,246,0,0
 AMZN,subsidiary,lever,zoox,2026-11-27,246,0,0
 AMZN,subsidiary,lever,zoox,2026-11-28,246,0,0
 AMZN,subsidiary,lever,zoox,2026-11-29,246,0,0
+AMZN,subsidiary,lever,zoox,2026-11-30,246,0,0
+AMZN,subsidiary,lever,zoox,2026-12-01,246,0,0
 APD,,workday,wd5/airproducts/AP0003,2026-10-09,5,0,0
 APD,,workday,wd5/airproducts/AP0003,2026-10-10,5,0,0
 APD,,workday,wd5/airproducts/AP0003,2026-10-11,4,0,0
@@ -1671,6 +1721,8 @@ APD,,workday,wd5/airproducts/AP0003,2026-11-26,5,0,0
 APD,,workday,wd5/airproducts/AP0003,2026-11-27,5,0,0
 APD,,workday,wd5/airproducts/AP0003,2026-11-28,5,0,0
 APD,,workday,wd5/airproducts/AP0003,2026-11-29,5,0,0
+APD,,workday,wd5/airproducts/AP0003,2026-11-30,5,0,0
+APD,,workday,wd5/airproducts/AP0003,2026-12-01,5,0,0
 APD,,workday,wd5/airproducts/ap0001,2026-10-09,402,0,0
 APD,,workday,wd5/airproducts/ap0001,2026-10-10,397,0,0
 APD,,workday,wd5/airproducts/ap0001,2026-10-11,394,0,0
@@ -1721,6 +1773,8 @@ APD,,workday,wd5/airproducts/ap0001,2026-11-26,402,0,0
 APD,,workday,wd5/airproducts/ap0001,2026-11-27,404,0,0
 APD,,workday,wd5/airproducts/ap0001,2026-11-28,412,0,0
 APD,,workday,wd5/airproducts/ap0001,2026-11-29,,1,0
+APD,,workday,wd5/airproducts/ap0001,2026-11-30,399,0,0
+APD,,workday,wd5/airproducts/ap0001,2026-12-01,392,0,0
 APO,,workday,wd5/athene/Apollo_Careers,2026-10-02,65,0,0
 APO,,workday,wd5/athene/Apollo_Careers,2026-10-03,66,0,0
 APO,,workday,wd5/athene/Apollo_Careers,2026-10-04,66,0,0
@@ -1777,6 +1831,8 @@ APO,,workday,wd5/athene/Apollo_Careers,2026-11-26,52,0,0
 APO,,workday,wd5/athene/Apollo_Careers,2026-11-27,53,0,0
 APO,,workday,wd5/athene/Apollo_Careers,2026-11-28,53,0,0
 APO,,workday,wd5/athene/Apollo_Careers,2026-11-29,53,0,0
+APO,,workday,wd5/athene/Apollo_Careers,2026-11-30,52,0,0
+APO,,workday,wd5/athene/Apollo_Careers,2026-12-01,51,0,0
 APP,,greenhouse,applovin,2026-08-29,33,0,0
 APP,,greenhouse,applovin,2026-08-30,33,0,0
 APP,,greenhouse,applovin,2026-08-31,33,0,0
@@ -1864,6 +1920,8 @@ APP,,greenhouse,applovin,2026-11-26,41,0,0
 APP,,greenhouse,applovin,2026-11-27,41,0,0
 APP,,greenhouse,applovin,2026-11-28,41,0,0
 APP,,greenhouse,applovin,2026-11-29,41,0,0
+APP,,greenhouse,applovin,2026-11-30,41,0,0
+APP,,greenhouse,applovin,2026-12-01,40,0,0
 APTV,,workday,wd5/aptiv/aptiv_careers,2026-10-09,754,0,0
 APTV,,workday,wd5/aptiv/aptiv_careers,2026-10-10,761,0,0
 APTV,,workday,wd5/aptiv/aptiv_careers,2026-10-11,760,0,0
@@ -1914,6 +1972,8 @@ APTV,,workday,wd5/aptiv/aptiv_careers,2026-11-26,801,0,0
 APTV,,workday,wd5/aptiv/aptiv_careers,2026-11-27,797,0,0
 APTV,,workday,wd5/aptiv/aptiv_careers,2026-11-28,797,0,0
 APTV,,workday,wd5/aptiv/aptiv_careers,2026-11-29,,1,0
+APTV,,workday,wd5/aptiv/aptiv_careers,2026-11-30,785,0,0
+APTV,,workday,wd5/aptiv/aptiv_careers,2026-12-01,793,0,0
 ARES,,workday,wd1/aresmgmt/External,2026-09-15,289,0,0
 ARES,,workday,wd1/aresmgmt/External,2026-09-16,287,0,0
 ARES,,workday,wd1/aresmgmt/External,2026-09-17,287,0,0
@@ -1986,6 +2046,8 @@ ARES,,workday,wd1/aresmgmt/External,2026-11-26,226,0,0
 ARES,,workday,wd1/aresmgmt/External,2026-11-27,225,0,0
 ARES,,workday,wd1/aresmgmt/External,2026-11-28,225,0,0
 ARES,,workday,wd1/aresmgmt/External,2026-11-29,225,0,0
+ARES,,workday,wd1/aresmgmt/External,2026-11-30,224,0,0
+ARES,,workday,wd1/aresmgmt/External,2026-12-01,223,0,0
 ATO,,workday,wd108/atmosenergy/External_Career_Site,2026-10-09,34,0,0
 ATO,,workday,wd108/atmosenergy/External_Career_Site,2026-10-10,34,0,0
 ATO,,workday,wd108/atmosenergy/External_Career_Site,2026-10-11,34,0,0
@@ -2036,6 +2098,8 @@ ATO,,workday,wd108/atmosenergy/External_Career_Site,2026-11-26,36,0,0
 ATO,,workday,wd108/atmosenergy/External_Career_Site,2026-11-27,32,0,0
 ATO,,workday,wd108/atmosenergy/External_Career_Site,2026-11-28,32,0,0
 ATO,,workday,wd108/atmosenergy/External_Career_Site,2026-11-29,31,0,0
+ATO,,workday,wd108/atmosenergy/External_Career_Site,2026-11-30,31,0,0
+ATO,,workday,wd108/atmosenergy/External_Career_Site,2026-12-01,32,0,0
 AVGO,,workday,wd1/broadcom/External_Career,2026-09-15,370,0,0
 AVGO,,workday,wd1/broadcom/External_Career,2026-09-16,371,0,0
 AVGO,,workday,wd1/broadcom/External_Career,2026-09-17,367,0,0
@@ -2108,6 +2172,8 @@ AVGO,,workday,wd1/broadcom/External_Career,2026-11-26,462,0,0
 AVGO,,workday,wd1/broadcom/External_Career,2026-11-27,459,0,0
 AVGO,,workday,wd1/broadcom/External_Career,2026-11-28,459,0,0
 AVGO,,workday,wd1/broadcom/External_Career,2026-11-29,459,0,0
+AVGO,,workday,wd1/broadcom/External_Career,2026-11-30,460,0,0
+AVGO,,workday,wd1/broadcom/External_Career,2026-12-01,472,0,0
 AXON,,greenhouse,axon,2026-08-29,485,0,0
 AXON,,greenhouse,axon,2026-08-30,485,0,0
 AXON,,greenhouse,axon,2026-08-31,483,0,0
@@ -2195,6 +2261,8 @@ AXON,,greenhouse,axon,2026-11-26,459,0,0
 AXON,,greenhouse,axon,2026-11-27,458,0,0
 AXON,,greenhouse,axon,2026-11-28,458,0,0
 AXON,,greenhouse,axon,2026-11-29,458,0,0
+AXON,,greenhouse,axon,2026-11-30,458,0,0
+AXON,,greenhouse,axon,2026-12-01,459,0,0
 BA,,workday,wd1/boeing/EXTERNAL_CAREERS,2026-09-15,657,0,0
 BA,,workday,wd1/boeing/EXTERNAL_CAREERS,2026-09-16,665,0,0
 BA,,workday,wd1/boeing/EXTERNAL_CAREERS,2026-09-17,688,0,0
@@ -2267,6 +2335,8 @@ BA,,workday,wd1/boeing/EXTERNAL_CAREERS,2026-11-26,880,0,0
 BA,,workday,wd1/boeing/EXTERNAL_CAREERS,2026-11-27,817,0,0
 BA,,workday,wd1/boeing/EXTERNAL_CAREERS,2026-11-28,794,0,0
 BA,,workday,wd1/boeing/EXTERNAL_CAREERS,2026-11-29,776,0,0
+BA,,workday,wd1/boeing/EXTERNAL_CAREERS,2026-11-30,603,0,0
+BA,,workday,wd1/boeing/EXTERNAL_CAREERS,2026-12-01,665,0,0
 BAC,,workday,wd1/ghr/Lateral-US,2026-09-15,2001,0,0
 BAC,,workday,wd1/ghr/Lateral-US,2026-09-16,1995,0,0
 BAC,,workday,wd1/ghr/Lateral-US,2026-09-17,1997,0,0
@@ -2339,6 +2409,8 @@ BAC,,workday,wd1/ghr/Lateral-US,2026-11-26,1990,0,0
 BAC,,workday,wd1/ghr/Lateral-US,2026-11-27,1986,0,0
 BAC,,workday,wd1/ghr/Lateral-US,2026-11-28,1973,0,0
 BAC,,workday,wd1/ghr/Lateral-US,2026-11-29,1974,0,0
+BAC,,workday,wd1/ghr/Lateral-US,2026-11-30,1972,0,0
+BAC,,workday,wd1/ghr/Lateral-US,2026-12-01,1980,0,0
 BALL,,successfactors,jobs.ball.com,2026-10-04,280,0,0
 BALL,,successfactors,jobs.ball.com,2026-10-05,278,0,0
 BALL,,successfactors,jobs.ball.com,2026-10-06,286,0,0
@@ -2393,6 +2465,8 @@ BALL,,successfactors,jobs.ball.com,2026-11-26,215,0,0
 BALL,,successfactors,jobs.ball.com,2026-11-27,217,0,0
 BALL,,successfactors,jobs.ball.com,2026-11-28,215,0,0
 BALL,,successfactors,jobs.ball.com,2026-11-29,215,0,0
+BALL,,successfactors,jobs.ball.com,2026-11-30,217,0,0
+BALL,,successfactors,jobs.ball.com,2026-12-01,215,0,0
 BAX,,workday,wd1/baxter/baxter,2026-09-15,525,0,0
 BAX,,workday,wd1/baxter/baxter,2026-09-16,524,0,0
 BAX,,workday,wd1/baxter/baxter,2026-09-17,528,0,0
@@ -2465,6 +2539,8 @@ BAX,,workday,wd1/baxter/baxter,2026-11-26,598,0,0
 BAX,,workday,wd1/baxter/baxter,2026-11-27,599,0,0
 BAX,,workday,wd1/baxter/baxter,2026-11-28,596,0,0
 BAX,,workday,wd1/baxter/baxter,2026-11-29,596,0,0
+BAX,,workday,wd1/baxter/baxter,2026-11-30,589,0,0
+BAX,,workday,wd1/baxter/baxter,2026-12-01,562,0,0
 BBY,subsidiary,workday,wd3/bestbuycanada/BestBuyCA_Career,2026-09-15,122,0,0
 BBY,subsidiary,workday,wd3/bestbuycanada/BestBuyCA_Career,2026-09-16,128,0,0
 BBY,subsidiary,workday,wd3/bestbuycanada/BestBuyCA_Career,2026-09-17,129,0,0
@@ -2537,6 +2613,8 @@ BBY,subsidiary,workday,wd3/bestbuycanada/BestBuyCA_Career,2026-11-26,44,0,0
 BBY,subsidiary,workday,wd3/bestbuycanada/BestBuyCA_Career,2026-11-27,42,0,0
 BBY,subsidiary,workday,wd3/bestbuycanada/BestBuyCA_Career,2026-11-28,38,0,0
 BBY,subsidiary,workday,wd3/bestbuycanada/BestBuyCA_Career,2026-11-29,34,0,0
+BBY,subsidiary,workday,wd3/bestbuycanada/BestBuyCA_Career,2026-11-30,29,0,0
+BBY,subsidiary,workday,wd3/bestbuycanada/BestBuyCA_Career,2026-12-01,29,0,0
 BDX,,workday,wd1/bdx/EXTERNAL_CAREER_SITE_USA,2026-09-15,622,0,0
 BDX,,workday,wd1/bdx/EXTERNAL_CAREER_SITE_USA,2026-09-16,639,0,0
 BDX,,workday,wd1/bdx/EXTERNAL_CAREER_SITE_USA,2026-09-17,633,0,0
@@ -2609,6 +2687,8 @@ BDX,,workday,wd1/bdx/EXTERNAL_CAREER_SITE_USA,2026-11-26,568,0,0
 BDX,,workday,wd1/bdx/EXTERNAL_CAREER_SITE_USA,2026-11-27,567,0,0
 BDX,,workday,wd1/bdx/EXTERNAL_CAREER_SITE_USA,2026-11-28,568,0,0
 BDX,,workday,wd1/bdx/EXTERNAL_CAREER_SITE_USA,2026-11-29,567,0,0
+BDX,,workday,wd1/bdx/EXTERNAL_CAREER_SITE_USA,2026-11-30,563,0,0
+BDX,,workday,wd1/bdx/EXTERNAL_CAREER_SITE_USA,2026-12-01,523,0,0
 BE,,workday,wd1/bloomenergy/BloomEnergyCareers,2026-09-15,185,0,0
 BE,,workday,wd1/bloomenergy/BloomEnergyCareers,2026-09-16,186,0,0
 BE,,workday,wd1/bloomenergy/BloomEnergyCareers,2026-09-17,186,0,0
@@ -2681,6 +2761,8 @@ BE,,workday,wd1/bloomenergy/BloomEnergyCareers,2026-11-26,236,0,0
 BE,,workday,wd1/bloomenergy/BloomEnergyCareers,2026-11-27,236,0,0
 BE,,workday,wd1/bloomenergy/BloomEnergyCareers,2026-11-28,236,0,0
 BE,,workday,wd1/bloomenergy/BloomEnergyCareers,2026-11-29,236,0,0
+BE,,workday,wd1/bloomenergy/BloomEnergyCareers,2026-11-30,226,0,0
+BE,,workday,wd1/bloomenergy/BloomEnergyCareers,2026-12-01,224,0,0
 BEN,,workday,wd5/franklintempleton/Primary-External-1,2026-11-14,,1,0
 BEN,,workday,wd5/franklintempleton/Primary-External-1,2026-11-16,0,0,0
 BEN,,workday,wd5/franklintempleton/Primary-External-1,2026-11-18,0,0,0
@@ -2695,6 +2777,8 @@ BEN,,workday,wd5/franklintempleton/Primary-External-1,2026-11-26,0,0,0
 BEN,,workday,wd5/franklintempleton/Primary-External-1,2026-11-27,0,0,0
 BEN,,workday,wd5/franklintempleton/Primary-External-1,2026-11-28,0,0,0
 BEN,,workday,wd5/franklintempleton/Primary-External-1,2026-11-29,0,0,0
+BEN,,workday,wd5/franklintempleton/Primary-External-1,2026-11-30,0,0,0
+BEN,,workday,wd5/franklintempleton/Primary-External-1,2026-12-01,0,0,0
 BF-B,,workday,wd5/bf/USA_Canada,2026-10-03,28,0,0
 BF-B,,workday,wd5/bf/USA_Canada,2026-10-04,28,0,0
 BF-B,,workday,wd5/bf/USA_Canada,2026-10-05,28,0,0
@@ -2750,6 +2834,8 @@ BF-B,,workday,wd5/bf/USA_Canada,2026-11-26,22,0,0
 BF-B,,workday,wd5/bf/USA_Canada,2026-11-27,22,0,0
 BF-B,,workday,wd5/bf/USA_Canada,2026-11-28,22,0,0
 BF-B,,workday,wd5/bf/USA_Canada,2026-11-29,22,0,0
+BF-B,,workday,wd5/bf/USA_Canada,2026-11-30,22,0,0
+BF-B,,workday,wd5/bf/USA_Canada,2026-12-01,21,0,0
 BIIB,,workday,wd3/biibhr/external,2026-09-15,229,0,0
 BIIB,,workday,wd3/biibhr/external,2026-09-16,233,0,0
 BIIB,,workday,wd3/biibhr/external,2026-09-17,235,0,0
@@ -2822,6 +2908,8 @@ BIIB,,workday,wd3/biibhr/external,2026-11-26,253,0,0
 BIIB,,workday,wd3/biibhr/external,2026-11-27,253,0,0
 BIIB,,workday,wd3/biibhr/external,2026-11-28,253,0,0
 BIIB,,workday,wd3/biibhr/external,2026-11-29,,1,0
+BIIB,,workday,wd3/biibhr/external,2026-11-30,252,0,0
+BIIB,,workday,wd3/biibhr/external,2026-12-01,245,0,0
 BKNG,subsidiary,workday,wd1/priceline/Priceline,2026-09-15,,1,0
 BKNG,subsidiary,workday,wd1/priceline/Priceline,2026-09-16,56,0,0
 BKNG,subsidiary,workday,wd1/priceline/Priceline,2026-09-17,52,0,0
@@ -2894,6 +2982,8 @@ BKNG,subsidiary,workday,wd1/priceline/Priceline,2026-11-26,50,0,0
 BKNG,subsidiary,workday,wd1/priceline/Priceline,2026-11-27,49,0,0
 BKNG,subsidiary,workday,wd1/priceline/Priceline,2026-11-28,49,0,0
 BKNG,subsidiary,workday,wd1/priceline/Priceline,2026-11-29,49,0,0
+BKNG,subsidiary,workday,wd1/priceline/Priceline,2026-11-30,49,0,0
+BKNG,subsidiary,workday,wd1/priceline/Priceline,2026-12-01,34,0,0
 BKNG,,workday,wd1/priceline/bookingholdings,2026-10-09,21,0,0
 BKNG,,workday,wd1/priceline/bookingholdings,2026-10-10,20,0,0
 BKNG,,workday,wd1/priceline/bookingholdings,2026-10-11,21,0,0
@@ -2944,6 +3034,8 @@ BKNG,,workday,wd1/priceline/bookingholdings,2026-11-26,26,0,0
 BKNG,,workday,wd1/priceline/bookingholdings,2026-11-27,26,0,0
 BKNG,,workday,wd1/priceline/bookingholdings,2026-11-28,26,0,0
 BKNG,,workday,wd1/priceline/bookingholdings,2026-11-29,26,0,0
+BKNG,,workday,wd1/priceline/bookingholdings,2026-11-30,26,0,0
+BKNG,,workday,wd1/priceline/bookingholdings,2026-12-01,27,0,0
 BKR,,workday,wd5/bakerhughes/BakerHughes,2026-10-02,675,0,0
 BKR,,workday,wd5/bakerhughes/BakerHughes,2026-10-03,668,0,0
 BKR,,workday,wd5/bakerhughes/BakerHughes,2026-10-04,663,0,0
@@ -3000,6 +3092,8 @@ BKR,,workday,wd5/bakerhughes/BakerHughes,2026-11-26,682,0,0
 BKR,,workday,wd5/bakerhughes/BakerHughes,2026-11-27,684,0,0
 BKR,,workday,wd5/bakerhughes/BakerHughes,2026-11-28,682,0,0
 BKR,,workday,wd5/bakerhughes/BakerHughes,2026-11-29,678,0,0
+BKR,,workday,wd5/bakerhughes/BakerHughes,2026-11-30,640,0,0
+BKR,,workday,wd5/bakerhughes/BakerHughes,2026-12-01,630,0,0
 BLK,,workday,wd1/blackrock/BlackRock_Professional,2026-09-15,328,0,0
 BLK,,workday,wd1/blackrock/BlackRock_Professional,2026-09-16,342,0,0
 BLK,,workday,wd1/blackrock/BlackRock_Professional,2026-09-17,345,0,0
@@ -3072,6 +3166,8 @@ BLK,,workday,wd1/blackrock/BlackRock_Professional,2026-11-26,293,0,0
 BLK,,workday,wd1/blackrock/BlackRock_Professional,2026-11-27,288,0,0
 BLK,,workday,wd1/blackrock/BlackRock_Professional,2026-11-28,279,0,0
 BLK,,workday,wd1/blackrock/BlackRock_Professional,2026-11-29,278,0,0
+BLK,,workday,wd1/blackrock/BlackRock_Professional,2026-11-30,230,0,0
+BLK,,workday,wd1/blackrock/BlackRock_Professional,2026-12-01,231,0,0
 BMY,,workday,wd5/bristolmyerssquibb/BMS,2026-10-02,677,0,0
 BMY,,workday,wd5/bristolmyerssquibb/BMS,2026-10-03,679,0,0
 BMY,,workday,wd5/bristolmyerssquibb/BMS,2026-10-04,677,0,0
@@ -3128,6 +3224,8 @@ BMY,,workday,wd5/bristolmyerssquibb/BMS,2026-11-26,702,0,0
 BMY,,workday,wd5/bristolmyerssquibb/BMS,2026-11-27,692,0,0
 BMY,,workday,wd5/bristolmyerssquibb/BMS,2026-11-28,689,0,0
 BMY,,workday,wd5/bristolmyerssquibb/BMS,2026-11-29,,1,0
+BMY,,workday,wd5/bristolmyerssquibb/BMS,2026-11-30,555,0,0
+BMY,,workday,wd5/bristolmyerssquibb/BMS,2026-12-01,566,0,0
 BNY,,oracle,eofe.fa.us2.oraclecloud.com/BNY-Careers,2026-10-29,1339,0,0
 BNY,,oracle,eofe.fa.us2.oraclecloud.com/BNY-Careers,2026-10-30,1327,0,0
 BNY,,oracle,eofe.fa.us2.oraclecloud.com/BNY-Careers,2026-10-31,1303,0,0
@@ -3158,6 +3256,8 @@ BNY,,oracle,eofe.fa.us2.oraclecloud.com/BNY-Careers,2026-11-26,1228,0,0
 BNY,,oracle,eofe.fa.us2.oraclecloud.com/BNY-Careers,2026-11-27,1224,0,0
 BNY,,oracle,eofe.fa.us2.oraclecloud.com/BNY-Careers,2026-11-28,1222,0,0
 BNY,,oracle,eofe.fa.us2.oraclecloud.com/BNY-Careers,2026-11-29,1222,0,0
+BNY,,oracle,eofe.fa.us2.oraclecloud.com/BNY-Careers,2026-11-30,1209,0,0
+BNY,,oracle,eofe.fa.us2.oraclecloud.com/BNY-Careers,2026-12-01,1181,0,0
 BR,,workday,wd5/broadridge/Careers,2026-10-02,274,0,0
 BR,,workday,wd5/broadridge/Careers,2026-10-03,284,0,0
 BR,,workday,wd5/broadridge/Careers,2026-10-04,284,0,0
@@ -3214,6 +3314,8 @@ BR,,workday,wd5/broadridge/Careers,2026-11-26,321,0,0
 BR,,workday,wd5/broadridge/Careers,2026-11-27,317,0,0
 BR,,workday,wd5/broadridge/Careers,2026-11-28,315,0,0
 BR,,workday,wd5/broadridge/Careers,2026-11-29,315,0,0
+BR,,workday,wd5/broadridge/Careers,2026-11-30,314,0,0
+BR,,workday,wd5/broadridge/Careers,2026-12-01,300,0,0
 BRK-B,subsidiary,workday,wd1/claytonhomes/ClaytonCareers,2026-09-15,430,0,0
 BRK-B,subsidiary,workday,wd1/claytonhomes/ClaytonCareers,2026-09-16,436,0,0
 BRK-B,subsidiary,workday,wd1/claytonhomes/ClaytonCareers,2026-09-17,446,0,0
@@ -3286,6 +3388,8 @@ BRK-B,subsidiary,workday,wd1/claytonhomes/ClaytonCareers,2026-11-26,403,0,0
 BRK-B,subsidiary,workday,wd1/claytonhomes/ClaytonCareers,2026-11-27,403,0,0
 BRK-B,subsidiary,workday,wd1/claytonhomes/ClaytonCareers,2026-11-28,403,0,0
 BRK-B,subsidiary,workday,wd1/claytonhomes/ClaytonCareers,2026-11-29,403,0,0
+BRK-B,subsidiary,workday,wd1/claytonhomes/ClaytonCareers,2026-11-30,401,0,0
+BRK-B,subsidiary,workday,wd1/claytonhomes/ClaytonCareers,2026-12-01,405,0,0
 BRK-B,subsidiary,workday,wd1/geico/External,2026-09-15,295,0,0
 BRK-B,subsidiary,workday,wd1/geico/External,2026-09-16,298,0,0
 BRK-B,subsidiary,workday,wd1/geico/External,2026-09-17,298,0,0
@@ -3358,6 +3462,8 @@ BRK-B,subsidiary,workday,wd1/geico/External,2026-11-26,202,0,0
 BRK-B,subsidiary,workday,wd1/geico/External,2026-11-27,202,0,0
 BRK-B,subsidiary,workday,wd1/geico/External,2026-11-28,202,0,0
 BRK-B,subsidiary,workday,wd1/geico/External,2026-11-29,202,0,0
+BRK-B,subsidiary,workday,wd1/geico/External,2026-11-30,202,0,0
+BRK-B,subsidiary,workday,wd1/geico/External,2026-12-01,195,0,0
 BRO,,workday,wd1/bbinsurance/Careers,2026-09-15,268,0,0
 BRO,,workday,wd1/bbinsurance/Careers,2026-09-16,265,0,0
 BRO,,workday,wd1/bbinsurance/Careers,2026-09-17,266,0,0
@@ -3430,6 +3536,8 @@ BRO,,workday,wd1/bbinsurance/Careers,2026-11-26,292,0,0
 BRO,,workday,wd1/bbinsurance/Careers,2026-11-27,292,0,0
 BRO,,workday,wd1/bbinsurance/Careers,2026-11-28,292,0,0
 BRO,,workday,wd1/bbinsurance/Careers,2026-11-29,292,0,0
+BRO,,workday,wd1/bbinsurance/Careers,2026-11-30,292,0,0
+BRO,,workday,wd1/bbinsurance/Careers,2026-12-01,287,0,0
 BSX,,eightfold,bostonscientific.eightfold.ai/bostonscientific.com/pcsx,2026-10-03,520,0,0
 BSX,,eightfold,bostonscientific.eightfold.ai/bostonscientific.com/pcsx,2026-10-04,515,0,0
 BSX,,eightfold,bostonscientific.eightfold.ai/bostonscientific.com/pcsx,2026-10-05,506,0,0
@@ -3485,6 +3593,8 @@ BSX,,eightfold,bostonscientific.eightfold.ai/bostonscientific.com/pcsx,2026-11-2
 BSX,,eightfold,bostonscientific.eightfold.ai/bostonscientific.com/pcsx,2026-11-27,505,0,0
 BSX,,eightfold,bostonscientific.eightfold.ai/bostonscientific.com/pcsx,2026-11-28,501,0,0
 BSX,,eightfold,bostonscientific.eightfold.ai/bostonscientific.com/pcsx,2026-11-29,500,0,0
+BSX,,eightfold,bostonscientific.eightfold.ai/bostonscientific.com/pcsx,2026-11-30,490,0,0
+BSX,,eightfold,bostonscientific.eightfold.ai/bostonscientific.com/pcsx,2026-12-01,489,0,0
 BX,,workday,wd1/blackstone/Blackstone_Careers,2026-09-15,176,0,0
 BX,,workday,wd1/blackstone/Blackstone_Careers,2026-09-16,176,0,0
 BX,,workday,wd1/blackstone/Blackstone_Careers,2026-09-17,178,0,0
@@ -3557,6 +3667,8 @@ BX,,workday,wd1/blackstone/Blackstone_Careers,2026-11-26,139,0,0
 BX,,workday,wd1/blackstone/Blackstone_Careers,2026-11-27,136,0,0
 BX,,workday,wd1/blackstone/Blackstone_Careers,2026-11-28,136,0,0
 BX,,workday,wd1/blackstone/Blackstone_Careers,2026-11-29,136,0,0
+BX,,workday,wd1/blackstone/Blackstone_Careers,2026-11-30,141,0,0
+BX,,workday,wd1/blackstone/Blackstone_Careers,2026-12-01,138,0,0
 BXP,,oracle,edxn.fa.us2.oraclecloud.com/CX_4001,2026-10-29,38,0,0
 BXP,,oracle,edxn.fa.us2.oraclecloud.com/CX_4001,2026-10-30,38,0,0
 BXP,,oracle,edxn.fa.us2.oraclecloud.com/CX_4001,2026-10-31,37,0,0
@@ -3587,6 +3699,8 @@ BXP,,oracle,edxn.fa.us2.oraclecloud.com/CX_4001,2026-11-26,35,0,0
 BXP,,oracle,edxn.fa.us2.oraclecloud.com/CX_4001,2026-11-27,35,0,0
 BXP,,oracle,edxn.fa.us2.oraclecloud.com/CX_4001,2026-11-28,35,0,0
 BXP,,oracle,edxn.fa.us2.oraclecloud.com/CX_4001,2026-11-29,35,0,0
+BXP,,oracle,edxn.fa.us2.oraclecloud.com/CX_4001,2026-11-30,35,0,0
+BXP,,oracle,edxn.fa.us2.oraclecloud.com/CX_4001,2026-12-01,34,0,0
 C,,workday,wd5/citi/2,2026-10-02,1996,0,0
 C,,workday,wd5/citi/2,2026-10-03,2000,0,1
 C,,workday,wd5/citi/2,2026-10-04,2000,0,1
@@ -3643,6 +3757,8 @@ C,,workday,wd5/citi/2,2026-11-26,1997,0,0
 C,,workday,wd5/citi/2,2026-11-27,1999,0,1
 C,,workday,wd5/citi/2,2026-11-28,2000,0,1
 C,,workday,wd5/citi/2,2026-11-29,2000,0,1
+C,,workday,wd5/citi/2,2026-11-30,2000,0,1
+C,,workday,wd5/citi/2,2026-12-01,2000,0,1
 CAH,,workday,wd1/cardinalhealth/EXT,2026-09-15,781,0,0
 CAH,,workday,wd1/cardinalhealth/EXT,2026-09-16,780,0,0
 CAH,,workday,wd1/cardinalhealth/EXT,2026-09-17,787,0,0
@@ -3715,6 +3831,8 @@ CAH,,workday,wd1/cardinalhealth/EXT,2026-11-26,835,0,0
 CAH,,workday,wd1/cardinalhealth/EXT,2026-11-27,833,0,0
 CAH,,workday,wd1/cardinalhealth/EXT,2026-11-28,828,0,0
 CAH,,workday,wd1/cardinalhealth/EXT,2026-11-29,827,0,0
+CAH,,workday,wd1/cardinalhealth/EXT,2026-11-30,819,0,0
+CAH,,workday,wd1/cardinalhealth/EXT,2026-12-01,808,0,0
 CARR,,workday,wd5/carrier/jobs,2026-10-02,1059,0,0
 CARR,,workday,wd5/carrier/jobs,2026-10-03,1054,0,0
 CARR,,workday,wd5/carrier/jobs,2026-10-04,1053,0,0
@@ -3771,6 +3889,8 @@ CARR,,workday,wd5/carrier/jobs,2026-11-26,940,0,0
 CARR,,workday,wd5/carrier/jobs,2026-11-27,920,0,0
 CARR,,workday,wd5/carrier/jobs,2026-11-28,909,0,0
 CARR,,workday,wd5/carrier/jobs,2026-11-29,,1,0
+CARR,,workday,wd5/carrier/jobs,2026-11-30,840,0,0
+CARR,,workday,wd5/carrier/jobs,2026-12-01,831,0,0
 CAT,,workday,wd5/cat/CaterpillarCareers,2026-10-02,891,0,0
 CAT,,workday,wd5/cat/CaterpillarCareers,2026-10-03,892,0,0
 CAT,,workday,wd5/cat/CaterpillarCareers,2026-10-04,886,0,0
@@ -3827,6 +3947,8 @@ CAT,,workday,wd5/cat/CaterpillarCareers,2026-11-26,1026,0,0
 CAT,,workday,wd5/cat/CaterpillarCareers,2026-11-27,994,0,0
 CAT,,workday,wd5/cat/CaterpillarCareers,2026-11-28,959,0,0
 CAT,,workday,wd5/cat/CaterpillarCareers,2026-11-29,951,0,0
+CAT,,workday,wd5/cat/CaterpillarCareers,2026-11-30,785,0,0
+CAT,,workday,wd5/cat/CaterpillarCareers,2026-12-01,782,0,0
 CBOE,,workday,wd1/cboe/External_Career_CBOE,2026-09-15,52,0,0
 CBOE,,workday,wd1/cboe/External_Career_CBOE,2026-09-16,53,0,0
 CBOE,,workday,wd1/cboe/External_Career_CBOE,2026-09-17,56,0,0
@@ -3899,6 +4021,8 @@ CBOE,,workday,wd1/cboe/External_Career_CBOE,2026-11-26,109,0,0
 CBOE,,workday,wd1/cboe/External_Career_CBOE,2026-11-27,108,0,0
 CBOE,,workday,wd1/cboe/External_Career_CBOE,2026-11-28,108,0,0
 CBOE,,workday,wd1/cboe/External_Career_CBOE,2026-11-29,108,0,0
+CBOE,,workday,wd1/cboe/External_Career_CBOE,2026-11-30,107,0,0
+CBOE,,workday,wd1/cboe/External_Career_CBOE,2026-12-01,107,0,0
 CBRE,subsidiary,ashby,industrious,2026-09-15,62,0,0
 CBRE,subsidiary,ashby,industrious,2026-09-16,64,0,0
 CBRE,subsidiary,ashby,industrious,2026-09-17,64,0,0
@@ -3971,6 +4095,8 @@ CBRE,subsidiary,ashby,industrious,2026-11-26,72,0,0
 CBRE,subsidiary,ashby,industrious,2026-11-27,72,0,0
 CBRE,subsidiary,ashby,industrious,2026-11-28,72,0,0
 CBRE,subsidiary,ashby,industrious,2026-11-29,72,0,0
+CBRE,subsidiary,ashby,industrious,2026-11-30,72,0,0
+CBRE,subsidiary,ashby,industrious,2026-12-01,75,0,0
 CCL,,oracle,eicl.fa.em5.oraclecloud.com/CORP,2026-10-29,219,0,0
 CCL,,oracle,eicl.fa.em5.oraclecloud.com/CORP,2026-10-30,223,0,0
 CCL,,oracle,eicl.fa.em5.oraclecloud.com/CORP,2026-10-31,225,0,0
@@ -4001,6 +4127,8 @@ CCL,,oracle,eicl.fa.em5.oraclecloud.com/CORP,2026-11-26,277,0,0
 CCL,,oracle,eicl.fa.em5.oraclecloud.com/CORP,2026-11-27,280,0,0
 CCL,,oracle,eicl.fa.em5.oraclecloud.com/CORP,2026-11-28,272,0,0
 CCL,,oracle,eicl.fa.em5.oraclecloud.com/CORP,2026-11-29,272,0,0
+CCL,,oracle,eicl.fa.em5.oraclecloud.com/CORP,2026-11-30,269,0,0
+CCL,,oracle,eicl.fa.em5.oraclecloud.com/CORP,2026-12-01,237,0,0
 CDNS,,workday,wd1/cadence/External_Careers,2026-09-15,600,0,0
 CDNS,,workday,wd1/cadence/External_Careers,2026-09-16,604,0,0
 CDNS,,workday,wd1/cadence/External_Careers,2026-09-17,611,0,0
@@ -4073,6 +4201,8 @@ CDNS,,workday,wd1/cadence/External_Careers,2026-11-26,705,0,0
 CDNS,,workday,wd1/cadence/External_Careers,2026-11-27,704,0,0
 CDNS,,workday,wd1/cadence/External_Careers,2026-11-28,702,0,0
 CDNS,,workday,wd1/cadence/External_Careers,2026-11-29,702,0,0
+CDNS,,workday,wd1/cadence/External_Careers,2026-11-30,700,0,0
+CDNS,,workday,wd1/cadence/External_Careers,2026-12-01,698,0,0
 CDW,,workday,wd5/cdw/careers,2026-10-09,145,0,0
 CDW,,workday,wd5/cdw/careers,2026-10-10,142,0,0
 CDW,,workday,wd5/cdw/careers,2026-10-11,142,0,0
@@ -4123,6 +4253,8 @@ CDW,,workday,wd5/cdw/careers,2026-11-26,194,0,0
 CDW,,workday,wd5/cdw/careers,2026-11-27,197,0,0
 CDW,,workday,wd5/cdw/careers,2026-11-28,197,0,0
 CDW,,workday,wd5/cdw/careers,2026-11-29,197,0,0
+CDW,,workday,wd5/cdw/careers,2026-11-30,197,0,0
+CDW,,workday,wd5/cdw/careers,2026-12-01,194,0,0
 CF,,workday,wd1/cfindustries/careers,2026-09-15,67,0,0
 CF,,workday,wd1/cfindustries/careers,2026-09-16,68,0,0
 CF,,workday,wd1/cfindustries/careers,2026-09-17,69,0,0
@@ -4195,6 +4327,8 @@ CF,,workday,wd1/cfindustries/careers,2026-11-26,53,0,0
 CF,,workday,wd1/cfindustries/careers,2026-11-27,52,0,0
 CF,,workday,wd1/cfindustries/careers,2026-11-28,52,0,0
 CF,,workday,wd1/cfindustries/careers,2026-11-29,50,0,0
+CF,,workday,wd1/cfindustries/careers,2026-11-30,50,0,0
+CF,,workday,wd1/cfindustries/careers,2026-12-01,51,0,0
 CHD,,workday,wd1/churchdwight/chdcareers,2026-09-15,75,0,0
 CHD,,workday,wd1/churchdwight/chdcareers,2026-09-16,77,0,0
 CHD,,workday,wd1/churchdwight/chdcareers,2026-09-17,77,0,0
@@ -4267,6 +4401,8 @@ CHD,,workday,wd1/churchdwight/chdcareers,2026-11-26,87,0,0
 CHD,,workday,wd1/churchdwight/chdcareers,2026-11-27,87,0,0
 CHD,,workday,wd1/churchdwight/chdcareers,2026-11-28,85,0,0
 CHD,,workday,wd1/churchdwight/chdcareers,2026-11-29,85,0,0
+CHD,,workday,wd1/churchdwight/chdcareers,2026-11-30,85,0,0
+CHD,,workday,wd1/churchdwight/chdcareers,2026-12-01,87,0,0
 CHRW,,workday,wd5/chrobinson/chrobinson,2026-10-09,152,0,0
 CHRW,,workday,wd5/chrobinson/chrobinson,2026-10-10,165,0,0
 CHRW,,workday,wd5/chrobinson/chrobinson,2026-10-11,165,0,0
@@ -4317,6 +4453,8 @@ CHRW,,workday,wd5/chrobinson/chrobinson,2026-11-26,154,0,0
 CHRW,,workday,wd5/chrobinson/chrobinson,2026-11-27,156,0,0
 CHRW,,workday,wd5/chrobinson/chrobinson,2026-11-28,156,0,0
 CHRW,,workday,wd5/chrobinson/chrobinson,2026-11-29,155,0,0
+CHRW,,workday,wd5/chrobinson/chrobinson,2026-11-30,151,0,0
+CHRW,,workday,wd5/chrobinson/chrobinson,2026-12-01,155,0,0
 CI,,workday,wd5/cigna/cignacareers,2026-10-02,567,0,0
 CI,,workday,wd5/cigna/cignacareers,2026-10-03,563,0,0
 CI,,workday,wd5/cigna/cignacareers,2026-10-04,561,0,0
@@ -4373,6 +4511,8 @@ CI,,workday,wd5/cigna/cignacareers,2026-11-26,497,0,0
 CI,,workday,wd5/cigna/cignacareers,2026-11-27,491,0,0
 CI,,workday,wd5/cigna/cignacareers,2026-11-28,489,0,0
 CI,,workday,wd5/cigna/cignacareers,2026-11-29,489,0,0
+CI,,workday,wd5/cigna/cignacareers,2026-11-30,480,0,0
+CI,,workday,wd5/cigna/cignacareers,2026-12-01,486,0,0
 CIEN,,workday,wd5/ciena/careers,2026-10-09,151,0,0
 CIEN,,workday,wd5/ciena/careers,2026-10-10,150,0,0
 CIEN,,workday,wd5/ciena/careers,2026-10-11,151,0,0
@@ -4423,6 +4563,8 @@ CIEN,,workday,wd5/ciena/careers,2026-11-26,186,0,0
 CIEN,,workday,wd5/ciena/careers,2026-11-27,192,0,0
 CIEN,,workday,wd5/ciena/careers,2026-11-28,193,0,0
 CIEN,,workday,wd5/ciena/careers,2026-11-29,193,0,0
+CIEN,,workday,wd5/ciena/careers,2026-11-30,196,0,0
+CIEN,,workday,wd5/ciena/careers,2026-12-01,186,0,0
 CLX,,workday,wd1/clorox/Clorox,2026-10-02,201,0,0
 CLX,,workday,wd1/clorox/Clorox,2026-10-03,194,0,0
 CLX,,workday,wd1/clorox/Clorox,2026-10-04,194,0,0
@@ -4479,6 +4621,8 @@ CLX,,workday,wd1/clorox/Clorox,2026-11-26,183,0,0
 CLX,,workday,wd1/clorox/Clorox,2026-11-27,183,0,0
 CLX,,workday,wd1/clorox/Clorox,2026-11-28,183,0,0
 CLX,,workday,wd1/clorox/Clorox,2026-11-29,183,0,0
+CLX,,workday,wd1/clorox/Clorox,2026-11-30,194,0,0
+CLX,,workday,wd1/clorox/Clorox,2026-12-01,202,0,0
 CMCSA,subsidiary,workday,wd3/sky/sky_careers,2026-09-15,37,0,0
 CMCSA,subsidiary,workday,wd3/sky/sky_careers,2026-09-16,36,0,0
 CMCSA,subsidiary,workday,wd3/sky/sky_careers,2026-09-17,35,0,0
@@ -4551,6 +4695,8 @@ CMCSA,subsidiary,workday,wd3/sky/sky_careers,2026-11-26,26,0,0
 CMCSA,subsidiary,workday,wd3/sky/sky_careers,2026-11-27,27,0,0
 CMCSA,subsidiary,workday,wd3/sky/sky_careers,2026-11-28,24,0,0
 CMCSA,subsidiary,workday,wd3/sky/sky_careers,2026-11-29,24,0,0
+CMCSA,subsidiary,workday,wd3/sky/sky_careers,2026-11-30,24,0,0
+CMCSA,subsidiary,workday,wd3/sky/sky_careers,2026-12-01,24,0,0
 CME,,workday,wd1/cmegroup/cme_careers,2026-09-15,36,0,0
 CME,,workday,wd1/cmegroup/cme_careers,2026-09-16,42,0,0
 CME,,workday,wd1/cmegroup/cme_careers,2026-09-17,45,0,0
@@ -4623,6 +4769,8 @@ CME,,workday,wd1/cmegroup/cme_careers,2026-11-26,75,0,0
 CME,,workday,wd1/cmegroup/cme_careers,2026-11-27,76,0,0
 CME,,workday,wd1/cmegroup/cme_careers,2026-11-28,75,0,0
 CME,,workday,wd1/cmegroup/cme_careers,2026-11-29,75,0,0
+CME,,workday,wd1/cmegroup/cme_careers,2026-11-30,75,0,0
+CME,,workday,wd1/cmegroup/cme_careers,2026-12-01,74,0,0
 CMG,,workday,wd5/chipotle/chipotlecareers,2026-10-09,219,0,0
 CMG,,workday,wd5/chipotle/chipotlecareers,2026-10-10,216,0,0
 CMG,,workday,wd5/chipotle/chipotlecareers,2026-10-11,217,0,0
@@ -4673,6 +4821,8 @@ CMG,,workday,wd5/chipotle/chipotlecareers,2026-11-26,190,0,0
 CMG,,workday,wd5/chipotle/chipotlecareers,2026-11-27,190,0,0
 CMG,,workday,wd5/chipotle/chipotlecareers,2026-11-28,190,0,0
 CMG,,workday,wd5/chipotle/chipotlecareers,2026-11-29,189,0,0
+CMG,,workday,wd5/chipotle/chipotlecareers,2026-11-30,180,0,0
+CMG,,workday,wd5/chipotle/chipotlecareers,2026-12-01,203,0,0
 CMI,,oracle,fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-10-31,1194,0,0
 CMI,,oracle,fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-01,1190,0,0
 CMI,,oracle,fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-02,1190,0,0
@@ -4701,6 +4851,8 @@ CMI,,oracle,fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-26,1153,0,0
 CMI,,oracle,fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-27,1154,0,0
 CMI,,oracle,fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-28,1143,0,0
 CMI,,oracle,fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-29,1138,0,0
+CMI,,oracle,fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-30,1077,0,0
+CMI,,oracle,fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-12-01,1069,0,0
 CNC,,workday,wd5/centene/centene_external,2026-10-02,349,0,0
 CNC,,workday,wd5/centene/centene_external,2026-10-03,347,0,0
 CNC,,workday,wd5/centene/centene_external,2026-10-04,327,0,0
@@ -4757,6 +4909,8 @@ CNC,,workday,wd5/centene/centene_external,2026-11-26,434,0,0
 CNC,,workday,wd5/centene/centene_external,2026-11-27,432,0,0
 CNC,,workday,wd5/centene/centene_external,2026-11-28,425,0,0
 CNC,,workday,wd5/centene/centene_external,2026-11-29,,1,0
+CNC,,workday,wd5/centene/centene_external,2026-11-30,423,0,0
+CNC,,workday,wd5/centene/centene_external,2026-12-01,419,0,0
 COF,,workday,wd12/capitalone/capital_one,2026-10-09,1950,0,0
 COF,,workday,wd12/capitalone/capital_one,2026-10-10,1958,0,0
 COF,,workday,wd12/capitalone/capital_one,2026-10-11,1957,0,0
@@ -4807,6 +4961,8 @@ COF,,workday,wd12/capitalone/capital_one,2026-11-26,2052,0,0
 COF,,workday,wd12/capitalone/capital_one,2026-11-27,2058,0,0
 COF,,workday,wd12/capitalone/capital_one,2026-11-28,2053,0,0
 COF,,workday,wd12/capitalone/capital_one,2026-11-29,,1,0
+COF,,workday,wd12/capitalone/capital_one,2026-11-30,2054,0,0
+COF,,workday,wd12/capitalone/capital_one,2026-12-01,2028,0,0
 COHR,,oracle,hcwp.fa.us2.oraclecloud.com/CX_1,2026-10-31,328,0,0
 COHR,,oracle,hcwp.fa.us2.oraclecloud.com/CX_1,2026-11-01,328,0,0
 COHR,,oracle,hcwp.fa.us2.oraclecloud.com/CX_1,2026-11-02,328,0,0
@@ -4835,6 +4991,8 @@ COHR,,oracle,hcwp.fa.us2.oraclecloud.com/CX_1,2026-11-26,261,0,0
 COHR,,oracle,hcwp.fa.us2.oraclecloud.com/CX_1,2026-11-27,261,0,0
 COHR,,oracle,hcwp.fa.us2.oraclecloud.com/CX_1,2026-11-28,261,0,0
 COHR,,oracle,hcwp.fa.us2.oraclecloud.com/CX_1,2026-11-29,261,0,0
+COHR,,oracle,hcwp.fa.us2.oraclecloud.com/CX_1,2026-11-30,263,0,0
+COHR,,oracle,hcwp.fa.us2.oraclecloud.com/CX_1,2026-12-01,258,0,0
 COIN,,greenhouse,coinbase,2026-08-29,179,0,0
 COIN,,greenhouse,coinbase,2026-08-30,179,0,0
 COIN,,greenhouse,coinbase,2026-08-31,180,0,0
@@ -4922,6 +5080,8 @@ COIN,,greenhouse,coinbase,2026-11-26,257,0,0
 COIN,,greenhouse,coinbase,2026-11-27,256,0,0
 COIN,,greenhouse,coinbase,2026-11-28,256,0,0
 COIN,,greenhouse,coinbase,2026-11-29,257,0,0
+COIN,,greenhouse,coinbase,2026-11-30,257,0,0
+COIN,,greenhouse,coinbase,2026-12-01,252,0,0
 COP,,workday,wd1/conocophillips/External,2026-10-02,51,0,0
 COP,,workday,wd1/conocophillips/External,2026-10-03,51,0,0
 COP,,workday,wd1/conocophillips/External,2026-10-04,51,0,0
@@ -4978,6 +5138,8 @@ COP,,workday,wd1/conocophillips/External,2026-11-26,21,0,0
 COP,,workday,wd1/conocophillips/External,2026-11-27,18,0,0
 COP,,workday,wd1/conocophillips/External,2026-11-28,18,0,0
 COP,,workday,wd1/conocophillips/External,2026-11-29,17,0,0
+COP,,workday,wd1/conocophillips/External,2026-11-30,14,0,0
+COP,,workday,wd1/conocophillips/External,2026-12-01,17,0,0
 COR,,workday,wd5/myhrabc/Global,2026-09-15,947,0,0
 COR,,workday,wd5/myhrabc/Global,2026-09-16,950,0,0
 COR,,workday,wd5/myhrabc/Global,2026-09-17,982,0,0
@@ -5050,6 +5212,8 @@ COR,,workday,wd5/myhrabc/Global,2026-11-26,1040,0,0
 COR,,workday,wd5/myhrabc/Global,2026-11-27,1029,0,0
 COR,,workday,wd5/myhrabc/Global,2026-11-28,1021,0,0
 COR,,workday,wd5/myhrabc/Global,2026-11-29,1021,0,0
+COR,,workday,wd5/myhrabc/Global,2026-11-30,995,0,0
+COR,,workday,wd5/myhrabc/Global,2026-12-01,1012,0,0
 CPAY,,workday,wd103/corpay/Ext_001,2026-10-02,112,0,0
 CPAY,,workday,wd103/corpay/Ext_001,2026-10-03,113,0,0
 CPAY,,workday,wd103/corpay/Ext_001,2026-10-04,113,0,0
@@ -5106,6 +5270,8 @@ CPAY,,workday,wd103/corpay/Ext_001,2026-11-26,161,0,0
 CPAY,,workday,wd103/corpay/Ext_001,2026-11-27,161,0,0
 CPAY,,workday,wd103/corpay/Ext_001,2026-11-28,161,0,0
 CPAY,,workday,wd103/corpay/Ext_001,2026-11-29,,1,0
+CPAY,,workday,wd103/corpay/Ext_001,2026-11-30,159,0,0
+CPAY,,workday,wd103/corpay/Ext_001,2026-12-01,158,0,0
 CPRT,,workday,wd12/copart/Copart,2026-09-15,403,0,0
 CPRT,,workday,wd12/copart/Copart,2026-09-16,392,0,0
 CPRT,,workday,wd12/copart/Copart,2026-09-17,394,0,0
@@ -5178,6 +5344,8 @@ CPRT,,workday,wd12/copart/Copart,2026-11-26,441,0,0
 CPRT,,workday,wd12/copart/Copart,2026-11-27,441,0,0
 CPRT,,workday,wd12/copart/Copart,2026-11-28,440,0,0
 CPRT,,workday,wd12/copart/Copart,2026-11-29,440,0,0
+CPRT,,workday,wd12/copart/Copart,2026-11-30,438,0,0
+CPRT,,workday,wd12/copart/Copart,2026-12-01,444,0,0
 CRL,,successfactors,careers.criver.com,2026-10-04,293,0,0
 CRL,,successfactors,careers.criver.com,2026-10-05,295,0,0
 CRL,,successfactors,careers.criver.com,2026-10-06,300,0,0
@@ -5232,6 +5400,8 @@ CRL,,successfactors,careers.criver.com,2026-11-26,380,0,0
 CRL,,successfactors,careers.criver.com,2026-11-27,382,0,0
 CRL,,successfactors,careers.criver.com,2026-11-28,380,0,0
 CRL,,successfactors,careers.criver.com,2026-11-29,380,0,0
+CRL,,successfactors,careers.criver.com,2026-11-30,377,0,0
+CRL,,successfactors,careers.criver.com,2026-12-01,370,0,0
 CRM,,workday,wd12/salesforce/Mulesoft_Careersite,2026-10-09,16,0,0
 CRM,,workday,wd12/salesforce/Mulesoft_Careersite,2026-10-10,16,0,0
 CRM,,workday,wd12/salesforce/Mulesoft_Careersite,2026-10-11,16,0,0
@@ -5282,6 +5452,8 @@ CRM,,workday,wd12/salesforce/Mulesoft_Careersite,2026-11-26,22,0,0
 CRM,,workday,wd12/salesforce/Mulesoft_Careersite,2026-11-27,22,0,0
 CRM,,workday,wd12/salesforce/Mulesoft_Careersite,2026-11-28,22,0,0
 CRM,,workday,wd12/salesforce/Mulesoft_Careersite,2026-11-29,22,0,0
+CRM,,workday,wd12/salesforce/Mulesoft_Careersite,2026-11-30,22,0,0
+CRM,,workday,wd12/salesforce/Mulesoft_Careersite,2026-12-01,22,0,0
 CRM,,workday,wd12/salesforce/external_career_site,2026-10-09,1546,0,0
 CRM,,workday,wd12/salesforce/external_career_site,2026-10-10,1535,0,0
 CRM,,workday,wd12/salesforce/external_career_site,2026-10-11,1534,0,0
@@ -5332,6 +5504,8 @@ CRM,,workday,wd12/salesforce/external_career_site,2026-11-26,1599,0,0
 CRM,,workday,wd12/salesforce/external_career_site,2026-11-27,1576,0,0
 CRM,,workday,wd12/salesforce/external_career_site,2026-11-28,1578,0,0
 CRM,,workday,wd12/salesforce/external_career_site,2026-11-29,,1,0
+CRM,,workday,wd12/salesforce/external_career_site,2026-11-30,1554,0,0
+CRM,,workday,wd12/salesforce/external_career_site,2026-12-01,1560,0,0
 CRM,,workday,wd12/salesforce/slack,2026-10-09,18,0,0
 CRM,,workday,wd12/salesforce/slack,2026-10-10,18,0,0
 CRM,,workday,wd12/salesforce/slack,2026-10-11,18,0,0
@@ -5382,6 +5556,8 @@ CRM,,workday,wd12/salesforce/slack,2026-11-26,19,0,0
 CRM,,workday,wd12/salesforce/slack,2026-11-27,19,0,0
 CRM,,workday,wd12/salesforce/slack,2026-11-28,18,0,0
 CRM,,workday,wd12/salesforce/slack,2026-11-29,18,0,0
+CRM,,workday,wd12/salesforce/slack,2026-11-30,18,0,0
+CRM,,workday,wd12/salesforce/slack,2026-12-01,19,0,0
 CRWD,,workday,wd5/crowdstrike/crowdstrikecareers,2026-10-02,361,0,0
 CRWD,,workday,wd5/crowdstrike/crowdstrikecareers,2026-10-03,356,0,0
 CRWD,,workday,wd5/crowdstrike/crowdstrikecareers,2026-10-04,356,0,0
@@ -5438,6 +5614,8 @@ CRWD,,workday,wd5/crowdstrike/crowdstrikecareers,2026-11-26,377,0,0
 CRWD,,workday,wd5/crowdstrike/crowdstrikecareers,2026-11-27,373,0,0
 CRWD,,workday,wd5/crowdstrike/crowdstrikecareers,2026-11-28,371,0,0
 CRWD,,workday,wd5/crowdstrike/crowdstrikecareers,2026-11-29,371,0,0
+CRWD,,workday,wd5/crowdstrike/crowdstrikecareers,2026-11-30,454,0,0
+CRWD,,workday,wd5/crowdstrike/crowdstrikecareers,2026-12-01,446,0,0
 CSCO,,workday,wd5/cisco/Cisco_Careers,2026-10-02,1325,0,0
 CSCO,,workday,wd5/cisco/Cisco_Careers,2026-10-03,1341,0,0
 CSCO,,workday,wd5/cisco/Cisco_Careers,2026-10-04,1338,0,0
@@ -5494,6 +5672,8 @@ CSCO,,workday,wd5/cisco/Cisco_Careers,2026-11-26,1379,0,0
 CSCO,,workday,wd5/cisco/Cisco_Careers,2026-11-27,1351,0,0
 CSCO,,workday,wd5/cisco/Cisco_Careers,2026-11-28,1349,0,0
 CSCO,,workday,wd5/cisco/Cisco_Careers,2026-11-29,1339,0,0
+CSCO,,workday,wd5/cisco/Cisco_Careers,2026-11-30,1274,0,0
+CSCO,,workday,wd5/cisco/Cisco_Careers,2026-12-01,1318,0,0
 CSGP,,workday,wd1/costar/CoStarCareers,2026-09-15,402,0,0
 CSGP,,workday,wd1/costar/CoStarCareers,2026-09-16,402,0,0
 CSGP,,workday,wd1/costar/CoStarCareers,2026-09-17,400,0,0
@@ -5566,6 +5746,8 @@ CSGP,,workday,wd1/costar/CoStarCareers,2026-11-26,389,0,0
 CSGP,,workday,wd1/costar/CoStarCareers,2026-11-27,387,0,0
 CSGP,,workday,wd1/costar/CoStarCareers,2026-11-28,386,0,0
 CSGP,,workday,wd1/costar/CoStarCareers,2026-11-29,386,0,0
+CSGP,,workday,wd1/costar/CoStarCareers,2026-11-30,386,0,0
+CSGP,,workday,wd1/costar/CoStarCareers,2026-12-01,382,0,0
 CSX,,oracle,fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/CSXCareers,2026-10-31,81,0,0
 CSX,,oracle,fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/CSXCareers,2026-11-01,80,0,0
 CSX,,oracle,fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/CSXCareers,2026-11-02,78,0,0
@@ -5594,6 +5776,8 @@ CSX,,oracle,fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/CSXCareers,2026-11-26,88,
 CSX,,oracle,fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/CSXCareers,2026-11-27,85,0,0
 CSX,,oracle,fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/CSXCareers,2026-11-28,84,0,0
 CSX,,oracle,fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/CSXCareers,2026-11-29,86,0,0
+CSX,,oracle,fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/CSXCareers,2026-11-30,74,0,0
+CSX,,oracle,fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/CSXCareers,2026-12-01,72,0,0
 CVNA,,greenhouse,carvana,2026-08-29,1553,0,0
 CVNA,,greenhouse,carvana,2026-08-30,1553,0,0
 CVNA,,greenhouse,carvana,2026-08-31,1547,0,0
@@ -5681,6 +5865,8 @@ CVNA,,greenhouse,carvana,2026-11-26,1547,0,0
 CVNA,,greenhouse,carvana,2026-11-27,1547,0,0
 CVNA,,greenhouse,carvana,2026-11-28,1552,0,0
 CVNA,,greenhouse,carvana,2026-11-29,1552,0,0
+CVNA,,greenhouse,carvana,2026-11-30,1552,0,0
+CVNA,,greenhouse,carvana,2026-12-01,1547,0,0
 CVS,,workday,wd1/cvshealth/CVS_Health_Careers,2026-09-15,9988,0,0
 CVS,,workday,wd1/cvshealth/CVS_Health_Careers,2026-09-16,9997,0,0
 CVS,,workday,wd1/cvshealth/CVS_Health_Careers,2026-09-17,10020,0,0
@@ -5753,6 +5939,8 @@ CVS,,workday,wd1/cvshealth/CVS_Health_Careers,2026-11-26,10019,0,0
 CVS,,workday,wd1/cvshealth/CVS_Health_Careers,2026-11-27,10017,0,0
 CVS,,workday,wd1/cvshealth/CVS_Health_Careers,2026-11-28,9115,0,0
 CVS,,workday,wd1/cvshealth/CVS_Health_Careers,2026-11-29,10020,0,0
+CVS,,workday,wd1/cvshealth/CVS_Health_Careers,2026-11-30,10020,0,0
+CVS,,workday,wd1/cvshealth/CVS_Health_Careers,2026-12-01,10020,0,0
 CVX,,workday,wd5/chevron/jobs,2026-10-02,124,0,0
 CVX,,workday,wd5/chevron/jobs,2026-10-03,125,0,0
 CVX,,workday,wd5/chevron/jobs,2026-10-04,123,0,0
@@ -5809,6 +5997,8 @@ CVX,,workday,wd5/chevron/jobs,2026-11-26,145,0,0
 CVX,,workday,wd5/chevron/jobs,2026-11-27,141,0,0
 CVX,,workday,wd5/chevron/jobs,2026-11-28,126,0,0
 CVX,,workday,wd5/chevron/jobs,2026-11-29,,1,0
+CVX,,workday,wd5/chevron/jobs,2026-11-30,105,0,0
+CVX,,workday,wd5/chevron/jobs,2026-12-01,104,0,0
 D,,successfactors,careers.dominionenergy.com,2026-10-04,148,0,0
 D,,successfactors,careers.dominionenergy.com,2026-10-05,145,0,0
 D,,successfactors,careers.dominionenergy.com,2026-10-06,149,0,0
@@ -5863,6 +6053,8 @@ D,,successfactors,careers.dominionenergy.com,2026-11-26,85,0,0
 D,,successfactors,careers.dominionenergy.com,2026-11-27,84,0,0
 D,,successfactors,careers.dominionenergy.com,2026-11-28,77,0,0
 D,,successfactors,careers.dominionenergy.com,2026-11-29,76,0,0
+D,,successfactors,careers.dominionenergy.com,2026-11-30,68,0,0
+D,,successfactors,careers.dominionenergy.com,2026-12-01,62,0,0
 DASH,,greenhouse,doordashusa,2026-09-15,455,0,0
 DASH,,greenhouse,doordashusa,2026-09-16,465,0,0
 DASH,,greenhouse,doordashusa,2026-09-17,466,0,0
@@ -5935,6 +6127,8 @@ DASH,,greenhouse,doordashusa,2026-11-26,402,0,0
 DASH,,greenhouse,doordashusa,2026-11-27,402,0,0
 DASH,,greenhouse,doordashusa,2026-11-28,401,0,0
 DASH,,greenhouse,doordashusa,2026-11-29,401,0,0
+DASH,,greenhouse,doordashusa,2026-11-30,400,0,0
+DASH,,greenhouse,doordashusa,2026-12-01,392,0,0
 DD,,workday,wd5/dupont/Jobs,2026-10-02,204,0,0
 DD,,workday,wd5/dupont/Jobs,2026-10-03,201,0,0
 DD,,workday,wd5/dupont/Jobs,2026-10-04,201,0,0
@@ -5991,6 +6185,8 @@ DD,,workday,wd5/dupont/Jobs,2026-11-26,203,0,0
 DD,,workday,wd5/dupont/Jobs,2026-11-27,200,0,0
 DD,,workday,wd5/dupont/Jobs,2026-11-28,200,0,0
 DD,,workday,wd5/dupont/Jobs,2026-11-29,200,0,0
+DD,,workday,wd5/dupont/Jobs,2026-11-30,199,0,0
+DD,,workday,wd5/dupont/Jobs,2026-12-01,199,0,0
 DDOG,,greenhouse,datadog,2026-08-29,420,0,0
 DDOG,,greenhouse,datadog,2026-08-30,420,0,0
 DDOG,,greenhouse,datadog,2026-08-31,417,0,0
@@ -6078,6 +6274,8 @@ DDOG,,greenhouse,datadog,2026-11-26,391,0,0
 DDOG,,greenhouse,datadog,2026-11-27,391,0,0
 DDOG,,greenhouse,datadog,2026-11-28,392,0,0
 DDOG,,greenhouse,datadog,2026-11-29,392,0,0
+DDOG,,greenhouse,datadog,2026-11-30,390,0,0
+DDOG,,greenhouse,datadog,2026-12-01,389,0,0
 DECK,,workday,wd5/deckers/Deckers,2026-10-02,415,0,0
 DECK,,workday,wd5/deckers/Deckers,2026-10-03,418,0,0
 DECK,,workday,wd5/deckers/Deckers,2026-10-04,418,0,0
@@ -6134,6 +6332,8 @@ DECK,,workday,wd5/deckers/Deckers,2026-11-26,333,0,0
 DECK,,workday,wd5/deckers/Deckers,2026-11-27,336,0,0
 DECK,,workday,wd5/deckers/Deckers,2026-11-28,334,0,0
 DECK,,workday,wd5/deckers/Deckers,2026-11-29,334,0,0
+DECK,,workday,wd5/deckers/Deckers,2026-11-30,327,0,0
+DECK,,workday,wd5/deckers/Deckers,2026-12-01,306,0,0
 DHI,,taleo,drhorton.taleo.net/2/101430233,2026-10-31,,1,0
 DHI,,taleo,drhorton.taleo.net/2/101430233,2026-11-01,562,0,0
 DHI,,taleo,drhorton.taleo.net/2/101430233,2026-11-02,569,0,0
@@ -6162,6 +6362,8 @@ DHI,,taleo,drhorton.taleo.net/2/101430233,2026-11-26,565,0,0
 DHI,,taleo,drhorton.taleo.net/2/101430233,2026-11-27,566,0,0
 DHI,,taleo,drhorton.taleo.net/2/101430233,2026-11-28,566,0,0
 DHI,,taleo,drhorton.taleo.net/2/101430233,2026-11-29,566,0,0
+DHI,,taleo,drhorton.taleo.net/2/101430233,2026-11-30,561,0,0
+DHI,,taleo,drhorton.taleo.net/2/101430233,2026-12-01,563,0,0
 DHR,,workday,wd1/danaher/DanaherJobs,2026-10-02,1426,0,0
 DHR,,workday,wd1/danaher/DanaherJobs,2026-10-03,1420,0,0
 DHR,,workday,wd1/danaher/DanaherJobs,2026-10-04,1417,0,0
@@ -6218,6 +6420,8 @@ DHR,,workday,wd1/danaher/DanaherJobs,2026-11-26,1518,0,0
 DHR,,workday,wd1/danaher/DanaherJobs,2026-11-27,1510,0,0
 DHR,,workday,wd1/danaher/DanaherJobs,2026-11-28,1504,0,0
 DHR,,workday,wd1/danaher/DanaherJobs,2026-11-29,1503,0,0
+DHR,,workday,wd1/danaher/DanaherJobs,2026-11-30,1502,0,0
+DHR,,workday,wd1/danaher/DanaherJobs,2026-12-01,1488,0,0
 DIS,,workday,wd5/disney/disneycareer,2026-10-02,606,0,0
 DIS,,workday,wd5/disney/disneycareer,2026-10-03,604,0,0
 DIS,,workday,wd5/disney/disneycareer,2026-10-04,601,0,0
@@ -6274,6 +6478,8 @@ DIS,,workday,wd5/disney/disneycareer,2026-11-26,6,0,0
 DIS,,workday,wd5/disney/disneycareer,2026-11-27,6,0,0
 DIS,,workday,wd5/disney/disneycareer,2026-11-28,6,0,0
 DIS,,workday,wd5/disney/disneycareer,2026-11-29,6,0,0
+DIS,,workday,wd5/disney/disneycareer,2026-11-30,5,0,0
+DIS,,workday,wd5/disney/disneycareer,2026-12-01,5,0,0
 DLR,,oracle,hdep.fa.us2.oraclecloud.com/CX,2026-10-29,167,0,0
 DLR,,oracle,hdep.fa.us2.oraclecloud.com/CX,2026-10-30,171,0,0
 DLR,,oracle,hdep.fa.us2.oraclecloud.com/CX,2026-10-31,171,0,0
@@ -6304,6 +6510,8 @@ DLR,,oracle,hdep.fa.us2.oraclecloud.com/CX,2026-11-26,176,0,0
 DLR,,oracle,hdep.fa.us2.oraclecloud.com/CX,2026-11-27,178,0,0
 DLR,,oracle,hdep.fa.us2.oraclecloud.com/CX,2026-11-28,180,0,0
 DLR,,oracle,hdep.fa.us2.oraclecloud.com/CX,2026-11-29,180,0,0
+DLR,,oracle,hdep.fa.us2.oraclecloud.com/CX,2026-11-30,178,0,0
+DLR,,oracle,hdep.fa.us2.oraclecloud.com/CX,2026-12-01,178,0,0
 DLTR,,workday,wd5/dollartree/dollartreeus,2026-10-02,10017,0,0
 DLTR,,workday,wd5/dollartree/dollartreeus,2026-10-03,10016,0,0
 DLTR,,workday,wd5/dollartree/dollartreeus,2026-10-04,10020,0,0
@@ -6360,6 +6568,8 @@ DLTR,,workday,wd5/dollartree/dollartreeus,2026-11-26,10020,0,0
 DLTR,,workday,wd5/dollartree/dollartreeus,2026-11-27,10020,0,0
 DLTR,,workday,wd5/dollartree/dollartreeus,2026-11-28,10020,0,0
 DLTR,,workday,wd5/dollartree/dollartreeus,2026-11-29,10020,0,0
+DLTR,,workday,wd5/dollartree/dollartreeus,2026-11-30,10020,0,0
+DLTR,,workday,wd5/dollartree/dollartreeus,2026-12-01,10020,0,0
 DOV,,workday,wd103/dover/Dover,2026-10-02,621,0,0
 DOV,,workday,wd103/dover/Dover,2026-10-03,623,0,0
 DOV,,workday,wd103/dover/Dover,2026-10-04,622,0,0
@@ -6416,6 +6626,8 @@ DOV,,workday,wd103/dover/Dover,2026-11-26,782,0,0
 DOV,,workday,wd103/dover/Dover,2026-11-27,770,0,0
 DOV,,workday,wd103/dover/Dover,2026-11-28,769,0,0
 DOV,,workday,wd103/dover/Dover,2026-11-29,,1,0
+DOV,,workday,wd103/dover/Dover,2026-11-30,728,0,0
+DOV,,workday,wd103/dover/Dover,2026-12-01,713,0,0
 DOW,,workday,wd1/dow/ExternalCareers,2026-09-15,153,0,0
 DOW,,workday,wd1/dow/ExternalCareers,2026-09-16,156,0,0
 DOW,,workday,wd1/dow/ExternalCareers,2026-09-17,164,0,0
@@ -6488,6 +6700,8 @@ DOW,,workday,wd1/dow/ExternalCareers,2026-11-26,229,0,0
 DOW,,workday,wd1/dow/ExternalCareers,2026-11-27,219,0,0
 DOW,,workday,wd1/dow/ExternalCareers,2026-11-28,209,0,0
 DOW,,workday,wd1/dow/ExternalCareers,2026-11-29,208,0,0
+DOW,,workday,wd1/dow/ExternalCareers,2026-11-30,189,0,0
+DOW,,workday,wd1/dow/ExternalCareers,2026-12-01,176,0,0
 DUK,,workday,wd1/dukeenergy/search,2026-09-15,98,0,0
 DUK,,workday,wd1/dukeenergy/search,2026-09-16,101,0,0
 DUK,,workday,wd1/dukeenergy/search,2026-09-17,102,0,0
@@ -6560,6 +6774,8 @@ DUK,,workday,wd1/dukeenergy/search,2026-11-26,71,0,0
 DUK,,workday,wd1/dukeenergy/search,2026-11-27,64,0,0
 DUK,,workday,wd1/dukeenergy/search,2026-11-28,61,0,0
 DUK,,workday,wd1/dukeenergy/search,2026-11-29,57,0,0
+DUK,,workday,wd1/dukeenergy/search,2026-11-30,48,0,0
+DUK,,workday,wd1/dukeenergy/search,2026-12-01,51,0,0
 DVA,,workday,wd1/davita/DKC_External,2026-09-15,3300,0,0
 DVA,,workday,wd1/davita/DKC_External,2026-09-16,3349,0,0
 DVA,,workday,wd1/davita/DKC_External,2026-09-17,3399,0,0
@@ -6632,6 +6848,8 @@ DVA,,workday,wd1/davita/DKC_External,2026-11-26,3286,0,0
 DVA,,workday,wd1/davita/DKC_External,2026-11-27,3252,0,0
 DVA,,workday,wd1/davita/DKC_External,2026-11-28,3244,0,0
 DVA,,workday,wd1/davita/DKC_External,2026-11-29,3235,0,0
+DVA,,workday,wd1/davita/DKC_External,2026-11-30,3221,0,0
+DVA,,workday,wd1/davita/DKC_External,2026-12-01,3186,0,0
 DVN,,workday,wd5/devonenergy/Careers,2026-10-02,48,0,0
 DVN,,workday,wd5/devonenergy/Careers,2026-10-03,48,0,0
 DVN,,workday,wd5/devonenergy/Careers,2026-10-04,48,0,0
@@ -6688,6 +6906,8 @@ DVN,,workday,wd5/devonenergy/Careers,2026-11-26,50,0,0
 DVN,,workday,wd5/devonenergy/Careers,2026-11-27,50,0,0
 DVN,,workday,wd5/devonenergy/Careers,2026-11-28,50,0,0
 DVN,,workday,wd5/devonenergy/Careers,2026-11-29,50,0,0
+DVN,,workday,wd5/devonenergy/Careers,2026-11-30,50,0,0
+DVN,,workday,wd5/devonenergy/Careers,2026-12-01,49,0,0
 DXCM,,workday,wd1/dexcom/Dexcom,2026-09-15,305,0,0
 DXCM,,workday,wd1/dexcom/Dexcom,2026-09-16,298,0,0
 DXCM,,workday,wd1/dexcom/Dexcom,2026-09-17,292,0,0
@@ -6760,6 +6980,8 @@ DXCM,,workday,wd1/dexcom/Dexcom,2026-11-26,285,0,0
 DXCM,,workday,wd1/dexcom/Dexcom,2026-11-27,283,0,0
 DXCM,,workday,wd1/dexcom/Dexcom,2026-11-28,282,0,0
 DXCM,,workday,wd1/dexcom/Dexcom,2026-11-29,283,0,0
+DXCM,,workday,wd1/dexcom/Dexcom,2026-11-30,285,0,0
+DXCM,,workday,wd1/dexcom/Dexcom,2026-12-01,291,0,0
 EBAY,,workday,wd5/ebay/apply,2026-10-02,297,0,0
 EBAY,,workday,wd5/ebay/apply,2026-10-03,294,0,0
 EBAY,,workday,wd5/ebay/apply,2026-10-04,294,0,0
@@ -6816,6 +7038,8 @@ EBAY,,workday,wd5/ebay/apply,2026-11-26,308,0,0
 EBAY,,workday,wd5/ebay/apply,2026-11-27,302,0,0
 EBAY,,workday,wd5/ebay/apply,2026-11-28,303,0,0
 EBAY,,workday,wd5/ebay/apply,2026-11-29,302,0,0
+EBAY,,workday,wd5/ebay/apply,2026-11-30,270,0,0
+EBAY,,workday,wd5/ebay/apply,2026-12-01,275,0,0
 ECL,,workday,wd1/ecolab/Ecolab_External,2026-09-15,821,0,0
 ECL,,workday,wd1/ecolab/Ecolab_External,2026-09-16,838,0,0
 ECL,,workday,wd1/ecolab/Ecolab_External,2026-09-17,842,0,0
@@ -6888,6 +7112,8 @@ ECL,,workday,wd1/ecolab/Ecolab_External,2026-11-26,1056,0,0
 ECL,,workday,wd1/ecolab/Ecolab_External,2026-11-27,1055,0,0
 ECL,,workday,wd1/ecolab/Ecolab_External,2026-11-28,1058,0,0
 ECL,,workday,wd1/ecolab/Ecolab_External,2026-11-29,1053,0,0
+ECL,,workday,wd1/ecolab/Ecolab_External,2026-11-30,1048,0,0
+ECL,,workday,wd1/ecolab/Ecolab_External,2026-12-01,1050,0,0
 ED,,oracle,ejcu.fa.us6.oraclecloud.com/CX_1033,2026-10-29,63,0,0
 ED,,oracle,ejcu.fa.us6.oraclecloud.com/CX_1033,2026-10-30,64,0,0
 ED,,oracle,ejcu.fa.us6.oraclecloud.com/CX_1033,2026-10-31,66,0,0
@@ -6918,6 +7144,8 @@ ED,,oracle,ejcu.fa.us6.oraclecloud.com/CX_1033,2026-11-26,57,0,0
 ED,,oracle,ejcu.fa.us6.oraclecloud.com/CX_1033,2026-11-27,55,0,0
 ED,,oracle,ejcu.fa.us6.oraclecloud.com/CX_1033,2026-11-28,49,0,0
 ED,,oracle,ejcu.fa.us6.oraclecloud.com/CX_1033,2026-11-29,46,0,0
+ED,,oracle,ejcu.fa.us6.oraclecloud.com/CX_1033,2026-11-30,46,0,0
+ED,,oracle,ejcu.fa.us6.oraclecloud.com/CX_1033,2026-12-01,47,0,0
 EFX,,workday,wd5/equifax/external,2026-10-09,228,0,0
 EFX,,workday,wd5/equifax/external,2026-10-10,215,0,0
 EFX,,workday,wd5/equifax/external,2026-10-11,214,0,0
@@ -6968,6 +7196,8 @@ EFX,,workday,wd5/equifax/external,2026-11-26,180,0,0
 EFX,,workday,wd5/equifax/external,2026-11-27,178,0,0
 EFX,,workday,wd5/equifax/external,2026-11-28,174,0,0
 EFX,,workday,wd5/equifax/external,2026-11-29,174,0,0
+EFX,,workday,wd5/equifax/external,2026-11-30,167,0,0
+EFX,,workday,wd5/equifax/external,2026-12-01,162,0,0
 EG,,workday,wd5/everestre/careers,2026-10-02,51,0,0
 EG,,workday,wd5/everestre/careers,2026-10-03,51,0,0
 EG,,workday,wd5/everestre/careers,2026-10-04,51,0,0
@@ -7024,6 +7254,8 @@ EG,,workday,wd5/everestre/careers,2026-11-26,67,0,0
 EG,,workday,wd5/everestre/careers,2026-11-27,67,0,0
 EG,,workday,wd5/everestre/careers,2026-11-28,67,0,0
 EG,,workday,wd5/everestre/careers,2026-11-29,67,0,0
+EG,,workday,wd5/everestre/careers,2026-11-30,67,0,0
+EG,,workday,wd5/everestre/careers,2026-12-01,66,0,0
 EL,,eightfold,careers.elcompanies.com/elcompanies.com/pcsx,2026-10-03,1954,0,0
 EL,,eightfold,careers.elcompanies.com/elcompanies.com/pcsx,2026-10-04,1971,0,0
 EL,,eightfold,careers.elcompanies.com/elcompanies.com/pcsx,2026-10-05,2000,0,0
@@ -7079,6 +7311,8 @@ EL,,eightfold,careers.elcompanies.com/elcompanies.com/pcsx,2026-11-26,1781,0,0
 EL,,eightfold,careers.elcompanies.com/elcompanies.com/pcsx,2026-11-27,1791,0,0
 EL,,eightfold,careers.elcompanies.com/elcompanies.com/pcsx,2026-11-28,1806,0,0
 EL,,eightfold,careers.elcompanies.com/elcompanies.com/pcsx,2026-11-29,1807,0,0
+EL,,eightfold,careers.elcompanies.com/elcompanies.com/pcsx,2026-11-30,1809,0,0
+EL,,eightfold,careers.elcompanies.com/elcompanies.com/pcsx,2026-12-01,1733,0,0
 ELV,,workday,wd1/elevancehealth/ANT,2026-09-15,290,0,0
 ELV,,workday,wd1/elevancehealth/ANT,2026-09-16,300,0,0
 ELV,,workday,wd1/elevancehealth/ANT,2026-09-17,312,0,0
@@ -7151,6 +7385,8 @@ ELV,,workday,wd1/elevancehealth/ANT,2026-11-26,260,0,0
 ELV,,workday,wd1/elevancehealth/ANT,2026-11-27,235,0,0
 ELV,,workday,wd1/elevancehealth/ANT,2026-11-28,216,0,0
 ELV,,workday,wd1/elevancehealth/ANT,2026-11-29,205,0,0
+ELV,,workday,wd1/elevancehealth/ANT,2026-11-30,179,0,0
+ELV,,workday,wd1/elevancehealth/ANT,2026-12-01,210,0,0
 EME,,icims,careers-emcorgroup.icims.com,2026-10-29,1505,0,0
 EME,,icims,careers-emcorgroup.icims.com,2026-10-30,1511,0,0
 EME,,icims,careers-emcorgroup.icims.com,2026-10-31,1502,0,0
@@ -7181,6 +7417,8 @@ EME,,icims,careers-emcorgroup.icims.com,2026-11-26,1516,0,0
 EME,,icims,careers-emcorgroup.icims.com,2026-11-27,1516,0,0
 EME,,icims,careers-emcorgroup.icims.com,2026-11-28,1514,0,0
 EME,,icims,careers-emcorgroup.icims.com,2026-11-29,1514,0,0
+EME,,icims,careers-emcorgroup.icims.com,2026-11-30,1513,0,0
+EME,,icims,careers-emcorgroup.icims.com,2026-12-01,1508,0,0
 EMR,,oracle,hdjq.fa.us2.oraclecloud.com/CX_1,2026-10-29,1137,0,0
 EMR,,oracle,hdjq.fa.us2.oraclecloud.com/CX_1,2026-10-30,1133,0,0
 EMR,,oracle,hdjq.fa.us2.oraclecloud.com/CX_1,2026-10-31,1118,0,0
@@ -7211,6 +7449,8 @@ EMR,,oracle,hdjq.fa.us2.oraclecloud.com/CX_1,2026-11-26,1207,0,0
 EMR,,oracle,hdjq.fa.us2.oraclecloud.com/CX_1,2026-11-27,1231,0,0
 EMR,,oracle,hdjq.fa.us2.oraclecloud.com/CX_1,2026-11-28,1224,0,0
 EMR,,oracle,hdjq.fa.us2.oraclecloud.com/CX_1,2026-11-29,1226,0,0
+EMR,,oracle,hdjq.fa.us2.oraclecloud.com/CX_1,2026-11-30,1195,0,0
+EMR,,oracle,hdjq.fa.us2.oraclecloud.com/CX_1,2026-12-01,1215,0,0
 EQIX,,workday,wd1/equinix/external,2026-10-09,274,0,0
 EQIX,,workday,wd1/equinix/external,2026-10-10,277,0,0
 EQIX,,workday,wd1/equinix/external,2026-10-11,277,0,0
@@ -7261,6 +7501,8 @@ EQIX,,workday,wd1/equinix/external,2026-11-26,346,0,0
 EQIX,,workday,wd1/equinix/external,2026-11-27,349,0,0
 EQIX,,workday,wd1/equinix/external,2026-11-28,346,0,0
 EQIX,,workday,wd1/equinix/external,2026-11-29,346,0,0
+EQIX,,workday,wd1/equinix/external,2026-11-30,337,0,0
+EQIX,,workday,wd1/equinix/external,2026-12-01,330,0,0
 ERIE,,successfactors,jobs.erieinsurance.com,2026-10-04,59,0,0
 ERIE,,successfactors,jobs.erieinsurance.com,2026-10-05,58,0,0
 ERIE,,successfactors,jobs.erieinsurance.com,2026-10-06,56,0,0
@@ -7315,6 +7557,8 @@ ERIE,,successfactors,jobs.erieinsurance.com,2026-11-26,44,0,0
 ERIE,,successfactors,jobs.erieinsurance.com,2026-11-27,44,0,0
 ERIE,,successfactors,jobs.erieinsurance.com,2026-11-28,44,0,0
 ERIE,,successfactors,jobs.erieinsurance.com,2026-11-29,44,0,0
+ERIE,,successfactors,jobs.erieinsurance.com,2026-11-30,44,0,0
+ERIE,,successfactors,jobs.erieinsurance.com,2026-12-01,34,0,0
 ES,,workday,wd1/eversource/externalsite,2026-10-09,247,0,0
 ES,,workday,wd1/eversource/externalsite,2026-10-10,253,0,0
 ES,,workday,wd1/eversource/externalsite,2026-10-11,253,0,0
@@ -7365,6 +7609,8 @@ ES,,workday,wd1/eversource/externalsite,2026-11-26,221,0,0
 ES,,workday,wd1/eversource/externalsite,2026-11-27,220,0,0
 ES,,workday,wd1/eversource/externalsite,2026-11-28,216,0,0
 ES,,workday,wd1/eversource/externalsite,2026-11-29,215,0,0
+ES,,workday,wd1/eversource/externalsite,2026-11-30,208,0,0
+ES,,workday,wd1/eversource/externalsite,2026-12-01,202,0,0
 ESS,,workday,wd5/essex/essexcareers,2026-10-09,71,0,0
 ESS,,workday,wd5/essex/essexcareers,2026-10-10,74,0,0
 ESS,,workday,wd5/essex/essexcareers,2026-10-11,74,0,0
@@ -7415,6 +7661,8 @@ ESS,,workday,wd5/essex/essexcareers,2026-11-26,70,0,0
 ESS,,workday,wd5/essex/essexcareers,2026-11-27,70,0,0
 ESS,,workday,wd5/essex/essexcareers,2026-11-28,70,0,0
 ESS,,workday,wd5/essex/essexcareers,2026-11-29,70,0,0
+ESS,,workday,wd5/essex/essexcareers,2026-11-30,71,0,0
+ESS,,workday,wd5/essex/essexcareers,2026-12-01,71,0,0
 ETN,,eightfold,eaton.eightfold.ai/eaton.com/pcsx,2026-10-03,2348,0,0
 ETN,,eightfold,eaton.eightfold.ai/eaton.com/pcsx,2026-10-04,2329,0,0
 ETN,,eightfold,eaton.eightfold.ai/eaton.com/pcsx,2026-10-05,2323,0,0
@@ -7470,6 +7718,8 @@ ETN,,eightfold,eaton.eightfold.ai/eaton.com/pcsx,2026-11-26,2310,0,0
 ETN,,eightfold,eaton.eightfold.ai/eaton.com/pcsx,2026-11-27,2297,0,0
 ETN,,eightfold,eaton.eightfold.ai/eaton.com/pcsx,2026-11-28,2283,0,0
 ETN,,eightfold,eaton.eightfold.ai/eaton.com/pcsx,2026-11-29,2276,0,0
+ETN,,eightfold,eaton.eightfold.ai/eaton.com/pcsx,2026-11-30,2275,0,0
+ETN,,eightfold,eaton.eightfold.ai/eaton.com/pcsx,2026-12-01,2259,0,0
 EW,,workday,wd5/edwards/edwardscareers,2026-10-09,392,0,0
 EW,,workday,wd5/edwards/edwardscareers,2026-10-10,397,0,0
 EW,,workday,wd5/edwards/edwardscareers,2026-10-11,394,0,0
@@ -7520,6 +7770,8 @@ EW,,workday,wd5/edwards/edwardscareers,2026-11-26,387,0,0
 EW,,workday,wd5/edwards/edwardscareers,2026-11-27,384,0,0
 EW,,workday,wd5/edwards/edwardscareers,2026-11-28,383,0,0
 EW,,workday,wd5/edwards/edwardscareers,2026-11-29,383,0,0
+EW,,workday,wd5/edwards/edwardscareers,2026-11-30,378,0,0
+EW,,workday,wd5/edwards/edwardscareers,2026-12-01,379,0,0
 EXPE,,workday,wd108/expedia/search,2026-09-15,153,0,0
 EXPE,,workday,wd108/expedia/search,2026-09-16,161,0,0
 EXPE,,workday,wd108/expedia/search,2026-09-17,172,0,0
@@ -7592,6 +7844,8 @@ EXPE,,workday,wd108/expedia/search,2026-11-26,139,0,0
 EXPE,,workday,wd108/expedia/search,2026-11-27,128,0,0
 EXPE,,workday,wd108/expedia/search,2026-11-28,127,0,0
 EXPE,,workday,wd108/expedia/search,2026-11-29,,1,0
+EXPE,,workday,wd108/expedia/search,2026-11-30,106,0,0
+EXPE,,workday,wd108/expedia/search,2026-12-01,112,0,0
 EXR,,workday,wd5/extraspace/ESS_Acquisitions,2026-10-09,50,0,0
 EXR,,workday,wd5/extraspace/ESS_Acquisitions,2026-10-10,51,0,0
 EXR,,workday,wd5/extraspace/ESS_Acquisitions,2026-10-11,51,0,0
@@ -7642,6 +7896,8 @@ EXR,,workday,wd5/extraspace/ESS_Acquisitions,2026-11-26,54,0,0
 EXR,,workday,wd5/extraspace/ESS_Acquisitions,2026-11-27,54,0,0
 EXR,,workday,wd5/extraspace/ESS_Acquisitions,2026-11-28,54,0,0
 EXR,,workday,wd5/extraspace/ESS_Acquisitions,2026-11-29,54,0,0
+EXR,,workday,wd5/extraspace/ESS_Acquisitions,2026-11-30,54,0,0
+EXR,,workday,wd5/extraspace/ESS_Acquisitions,2026-12-01,51,0,0
 EXR,,workday,wd5/extraspace/ESS_External,2026-10-09,545,0,0
 EXR,,workday,wd5/extraspace/ESS_External,2026-10-10,558,0,0
 EXR,,workday,wd5/extraspace/ESS_External,2026-10-11,558,0,0
@@ -7692,6 +7948,8 @@ EXR,,workday,wd5/extraspace/ESS_External,2026-11-26,462,0,0
 EXR,,workday,wd5/extraspace/ESS_External,2026-11-27,462,0,0
 EXR,,workday,wd5/extraspace/ESS_External,2026-11-28,462,0,0
 EXR,,workday,wd5/extraspace/ESS_External,2026-11-29,462,0,0
+EXR,,workday,wd5/extraspace/ESS_External,2026-11-30,463,0,0
+EXR,,workday,wd5/extraspace/ESS_External,2026-12-01,466,0,0
 F,,oracle,efds.fa.em5.oraclecloud.com/CX_1,2026-10-31,880,0,0
 F,,oracle,efds.fa.em5.oraclecloud.com/CX_1,2026-11-01,876,0,0
 F,,oracle,efds.fa.em5.oraclecloud.com/CX_1,2026-11-02,870,0,0
@@ -7720,6 +7978,8 @@ F,,oracle,efds.fa.em5.oraclecloud.com/CX_1,2026-11-26,890,0,0
 F,,oracle,efds.fa.em5.oraclecloud.com/CX_1,2026-11-27,870,0,0
 F,,oracle,efds.fa.em5.oraclecloud.com/CX_1,2026-11-28,863,0,0
 F,,oracle,efds.fa.em5.oraclecloud.com/CX_1,2026-11-29,859,0,0
+F,,oracle,efds.fa.em5.oraclecloud.com/CX_1,2026-11-30,812,0,0
+F,,oracle,efds.fa.em5.oraclecloud.com/CX_1,2026-12-01,822,0,0
 FANG,,workday,wd12/diamondbackenergy/dbe,2026-10-09,30,0,0
 FANG,,workday,wd12/diamondbackenergy/dbe,2026-10-10,30,0,0
 FANG,,workday,wd12/diamondbackenergy/dbe,2026-10-11,30,0,0
@@ -7770,6 +8030,8 @@ FANG,,workday,wd12/diamondbackenergy/dbe,2026-11-26,35,0,0
 FANG,,workday,wd12/diamondbackenergy/dbe,2026-11-27,35,0,0
 FANG,,workday,wd12/diamondbackenergy/dbe,2026-11-28,35,0,0
 FANG,,workday,wd12/diamondbackenergy/dbe,2026-11-29,35,0,0
+FANG,,workday,wd12/diamondbackenergy/dbe,2026-11-30,35,0,0
+FANG,,workday,wd12/diamondbackenergy/dbe,2026-12-01,35,0,0
 FDS,,workday,wd108/factset/factsetcareers,2026-10-09,92,0,0
 FDS,,workday,wd108/factset/factsetcareers,2026-10-10,94,0,0
 FDS,,workday,wd108/factset/factsetcareers,2026-10-11,93,0,0
@@ -7820,6 +8082,8 @@ FDS,,workday,wd108/factset/factsetcareers,2026-11-26,103,0,0
 FDS,,workday,wd108/factset/factsetcareers,2026-11-27,103,0,0
 FDS,,workday,wd108/factset/factsetcareers,2026-11-28,103,0,0
 FDS,,workday,wd108/factset/factsetcareers,2026-11-29,103,0,0
+FDS,,workday,wd108/factset/factsetcareers,2026-11-30,102,0,0
+FDS,,workday,wd108/factset/factsetcareers,2026-12-01,100,0,0
 FDX,,workday,wd1/fedex/FXE-EU_External,2026-09-15,361,0,0
 FDX,,workday,wd1/fedex/FXE-EU_External,2026-09-16,366,0,0
 FDX,,workday,wd1/fedex/FXE-EU_External,2026-09-17,381,0,0
@@ -7892,6 +8156,8 @@ FDX,,workday,wd1/fedex/FXE-EU_External,2026-11-26,378,0,0
 FDX,,workday,wd1/fedex/FXE-EU_External,2026-11-27,369,0,0
 FDX,,workday,wd1/fedex/FXE-EU_External,2026-11-28,364,0,0
 FDX,,workday,wd1/fedex/FXE-EU_External,2026-11-29,359,0,0
+FDX,,workday,wd1/fedex/FXE-EU_External,2026-11-30,293,0,0
+FDX,,workday,wd1/fedex/FXE-EU_External,2026-12-01,310,0,0
 FDXF,,workday,wd108/freight/FXF_External_Career_Site,2026-11-01,629,0,0
 FDXF,,workday,wd108/freight/FXF_External_Career_Site,2026-11-02,639,0,0
 FDXF,,workday,wd108/freight/FXF_External_Career_Site,2026-11-03,642,0,0
@@ -7919,6 +8185,8 @@ FDXF,,workday,wd108/freight/FXF_External_Career_Site,2026-11-26,577,0,0
 FDXF,,workday,wd108/freight/FXF_External_Career_Site,2026-11-27,563,0,0
 FDXF,,workday,wd108/freight/FXF_External_Career_Site,2026-11-28,552,0,0
 FDXF,,workday,wd108/freight/FXF_External_Career_Site,2026-11-29,,1,0
+FDXF,,workday,wd108/freight/FXF_External_Career_Site,2026-11-30,543,0,0
+FDXF,,workday,wd108/freight/FXF_External_Career_Site,2026-12-01,,1,0
 FE,,oracle,fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/FirstEnergyCareers,2026-10-31,313,0,0
 FE,,oracle,fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/FirstEnergyCareers,2026-11-01,310,0,0
 FE,,oracle,fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/FirstEnergyCareers,2026-11-02,308,0,0
@@ -7947,6 +8215,8 @@ FE,,oracle,fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/FirstEnergyCareers,2026-11
 FE,,oracle,fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/FirstEnergyCareers,2026-11-27,349,0,0
 FE,,oracle,fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/FirstEnergyCareers,2026-11-28,351,0,0
 FE,,oracle,fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/FirstEnergyCareers,2026-11-29,336,0,0
+FE,,oracle,fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/FirstEnergyCareers,2026-11-30,328,0,0
+FE,,oracle,fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/FirstEnergyCareers,2026-12-01,317,0,0
 FERG,,workday,wd1/ferguson/Ferguson_Experienced,2026-09-15,474,0,0
 FERG,,workday,wd1/ferguson/Ferguson_Experienced,2026-09-16,476,0,0
 FERG,,workday,wd1/ferguson/Ferguson_Experienced,2026-09-17,469,0,0
@@ -8019,6 +8289,8 @@ FERG,,workday,wd1/ferguson/Ferguson_Experienced,2026-11-26,442,0,0
 FERG,,workday,wd1/ferguson/Ferguson_Experienced,2026-11-27,442,0,0
 FERG,,workday,wd1/ferguson/Ferguson_Experienced,2026-11-28,440,0,0
 FERG,,workday,wd1/ferguson/Ferguson_Experienced,2026-11-29,440,0,0
+FERG,,workday,wd1/ferguson/Ferguson_Experienced,2026-11-30,439,0,0
+FERG,,workday,wd1/ferguson/Ferguson_Experienced,2026-12-01,430,0,0
 FFIV,,workday,wd5/ffive/f5jobs,2026-10-02,211,0,0
 FFIV,,workday,wd5/ffive/f5jobs,2026-10-03,210,0,0
 FFIV,,workday,wd5/ffive/f5jobs,2026-10-04,210,0,0
@@ -8075,6 +8347,8 @@ FFIV,,workday,wd5/ffive/f5jobs,2026-11-26,300,0,0
 FFIV,,workday,wd5/ffive/f5jobs,2026-11-27,302,0,0
 FFIV,,workday,wd5/ffive/f5jobs,2026-11-28,302,0,0
 FFIV,,workday,wd5/ffive/f5jobs,2026-11-29,302,0,0
+FFIV,,workday,wd5/ffive/f5jobs,2026-11-30,301,0,0
+FFIV,,workday,wd5/ffive/f5jobs,2026-12-01,297,0,0
 FICO,,workday,wd1/fico/External,2026-09-15,90,0,0
 FICO,,workday,wd1/fico/External,2026-09-16,86,0,0
 FICO,,workday,wd1/fico/External,2026-09-17,85,0,0
@@ -8147,6 +8421,8 @@ FICO,,workday,wd1/fico/External,2026-11-26,80,0,0
 FICO,,workday,wd1/fico/External,2026-11-27,80,0,0
 FICO,,workday,wd1/fico/External,2026-11-28,80,0,0
 FICO,,workday,wd1/fico/External,2026-11-29,79,0,0
+FICO,,workday,wd1/fico/External,2026-11-30,78,0,0
+FICO,,workday,wd1/fico/External,2026-12-01,75,0,0
 FIS,,workday,wd5/fis/SearchJobs,2026-10-02,504,0,0
 FIS,,workday,wd5/fis/SearchJobs,2026-10-03,503,0,0
 FIS,,workday,wd5/fis/SearchJobs,2026-10-04,503,0,0
@@ -8203,6 +8479,8 @@ FIS,,workday,wd5/fis/SearchJobs,2026-11-26,538,0,0
 FIS,,workday,wd5/fis/SearchJobs,2026-11-27,537,0,0
 FIS,,workday,wd5/fis/SearchJobs,2026-11-28,536,0,0
 FIS,,workday,wd5/fis/SearchJobs,2026-11-29,535,0,0
+FIS,,workday,wd5/fis/SearchJobs,2026-11-30,525,0,0
+FIS,,workday,wd5/fis/SearchJobs,2026-12-01,529,0,0
 FISV,,workday,wd5/fiserv/EXT,2026-10-02,265,0,0
 FISV,,workday,wd5/fiserv/EXT,2026-10-03,279,0,0
 FISV,,workday,wd5/fiserv/EXT,2026-10-04,275,0,0
@@ -8259,6 +8537,8 @@ FISV,,workday,wd5/fiserv/EXT,2026-11-26,434,0,0
 FISV,,workday,wd5/fiserv/EXT,2026-11-27,434,0,0
 FISV,,workday,wd5/fiserv/EXT,2026-11-28,434,0,0
 FISV,,workday,wd5/fiserv/EXT,2026-11-29,429,0,0
+FISV,,workday,wd5/fiserv/EXT,2026-11-30,372,0,0
+FISV,,workday,wd5/fiserv/EXT,2026-12-01,395,0,0
 FITB,,workday,wd5/fifththird/53careers,2026-10-09,993,0,0
 FITB,,workday,wd5/fifththird/53careers,2026-10-10,987,0,0
 FITB,,workday,wd5/fifththird/53careers,2026-10-11,986,0,0
@@ -8309,6 +8589,8 @@ FITB,,workday,wd5/fifththird/53careers,2026-11-26,1019,0,0
 FITB,,workday,wd5/fifththird/53careers,2026-11-27,972,0,0
 FITB,,workday,wd5/fifththird/53careers,2026-11-28,970,0,0
 FITB,,workday,wd5/fifththird/53careers,2026-11-29,969,0,0
+FITB,,workday,wd5/fifththird/53careers,2026-11-30,797,0,0
+FITB,,workday,wd5/fifththird/53careers,2026-12-01,853,0,0
 FITB,,workday,wd5/fifththird/Dividendcareers,2026-10-09,3,0,0
 FITB,,workday,wd5/fifththird/Dividendcareers,2026-10-10,3,0,0
 FITB,,workday,wd5/fifththird/Dividendcareers,2026-10-11,3,0,0
@@ -8359,6 +8641,8 @@ FITB,,workday,wd5/fifththird/Dividendcareers,2026-11-26,,1,0
 FITB,,workday,wd5/fifththird/Dividendcareers,2026-11-27,,1,0
 FITB,,workday,wd5/fifththird/Dividendcareers,2026-11-28,,1,0
 FITB,,workday,wd5/fifththird/Dividendcareers,2026-11-29,,1,0
+FITB,,workday,wd5/fifththird/Dividendcareers,2026-11-30,,1,0
+FITB,,workday,wd5/fifththird/Dividendcareers,2026-12-01,,1,0
 FITB,,workday,wd5/fifththird/Providecareers,2026-10-09,1,0,0
 FITB,,workday,wd5/fifththird/Providecareers,2026-10-10,1,0,0
 FITB,,workday,wd5/fifththird/Providecareers,2026-10-11,1,0,0
@@ -8409,6 +8693,8 @@ FITB,,workday,wd5/fifththird/Providecareers,2026-11-26,0,0,0
 FITB,,workday,wd5/fifththird/Providecareers,2026-11-27,0,0,0
 FITB,,workday,wd5/fifththird/Providecareers,2026-11-28,0,0,0
 FITB,,workday,wd5/fifththird/Providecareers,2026-11-29,0,0,0
+FITB,,workday,wd5/fifththird/Providecareers,2026-11-30,0,0,0
+FITB,,workday,wd5/fifththird/Providecareers,2026-12-01,1,0,0
 FIX,,workday,wd1/comfortsystemsusa/CUSASW,2026-09-15,39,0,0
 FIX,,workday,wd1/comfortsystemsusa/CUSASW,2026-09-16,39,0,0
 FIX,,workday,wd1/comfortsystemsusa/CUSASW,2026-09-17,39,0,0
@@ -8481,6 +8767,8 @@ FIX,,workday,wd1/comfortsystemsusa/CUSASW,2026-11-26,41,0,0
 FIX,,workday,wd1/comfortsystemsusa/CUSASW,2026-11-27,41,0,0
 FIX,,workday,wd1/comfortsystemsusa/CUSASW,2026-11-28,41,0,0
 FIX,,workday,wd1/comfortsystemsusa/CUSASW,2026-11-29,41,0,0
+FIX,,workday,wd1/comfortsystemsusa/CUSASW,2026-11-30,41,0,0
+FIX,,workday,wd1/comfortsystemsusa/CUSASW,2026-12-01,41,0,0
 FLEX,,workday,wd1/flextronics/Careers,2026-09-15,1606,0,0
 FLEX,,workday,wd1/flextronics/Careers,2026-09-16,1632,0,0
 FLEX,,workday,wd1/flextronics/Careers,2026-09-17,1618,0,0
@@ -8553,6 +8841,8 @@ FLEX,,workday,wd1/flextronics/Careers,2026-11-26,760,0,0
 FLEX,,workday,wd1/flextronics/Careers,2026-11-27,615,0,0
 FLEX,,workday,wd1/flextronics/Careers,2026-11-28,622,0,0
 FLEX,,workday,wd1/flextronics/Careers,2026-11-29,619,0,0
+FLEX,,workday,wd1/flextronics/Careers,2026-11-30,582,0,0
+FLEX,,workday,wd1/flextronics/Careers,2026-12-01,604,0,0
 FOX,,workday,wd1/fox/Domestic,2026-09-15,318,0,0
 FOX,,workday,wd1/fox/Domestic,2026-09-16,317,0,0
 FOX,,workday,wd1/fox/Domestic,2026-09-17,313,0,0
@@ -8625,6 +8915,8 @@ FOX,,workday,wd1/fox/Domestic,2026-11-26,294,0,0
 FOX,,workday,wd1/fox/Domestic,2026-11-27,293,0,0
 FOX,,workday,wd1/fox/Domestic,2026-11-28,293,0,0
 FOX,,workday,wd1/fox/Domestic,2026-11-29,293,0,0
+FOX,,workday,wd1/fox/Domestic,2026-11-30,293,0,0
+FOX,,workday,wd1/fox/Domestic,2026-12-01,296,0,0
 FRT,,icims,careers-federalrealty.icims.com,2026-10-31,13,0,0
 FRT,,icims,careers-federalrealty.icims.com,2026-11-01,13,0,0
 FRT,,icims,careers-federalrealty.icims.com,2026-11-02,13,0,0
@@ -8653,6 +8945,8 @@ FRT,,icims,careers-federalrealty.icims.com,2026-11-26,12,0,0
 FRT,,icims,careers-federalrealty.icims.com,2026-11-27,12,0,0
 FRT,,icims,careers-federalrealty.icims.com,2026-11-28,12,0,0
 FRT,,icims,careers-federalrealty.icims.com,2026-11-29,12,0,0
+FRT,,icims,careers-federalrealty.icims.com,2026-11-30,12,0,0
+FRT,,icims,careers-federalrealty.icims.com,2026-12-01,10,0,0
 FSLR,,oracle,fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-10-29,266,0,0
 FSLR,,oracle,fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-10-30,264,0,0
 FSLR,,oracle,fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-10-31,268,0,0
@@ -8683,6 +8977,8 @@ FSLR,,oracle,fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-26,273,0,0
 FSLR,,oracle,fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-27,267,0,0
 FSLR,,oracle,fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-28,256,0,0
 FSLR,,oracle,fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-29,256,0,0
+FSLR,,oracle,fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-30,248,0,0
+FSLR,,oracle,fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-12-01,242,0,0
 FTV,,eightfold,fortive.eightfold.ai/fortive.com/pcsx,2026-10-03,269,0,0
 FTV,,eightfold,fortive.eightfold.ai/fortive.com/pcsx,2026-10-04,269,0,0
 FTV,,eightfold,fortive.eightfold.ai/fortive.com/pcsx,2026-10-05,270,0,0
@@ -8738,6 +9034,8 @@ FTV,,eightfold,fortive.eightfold.ai/fortive.com/pcsx,2026-11-26,275,0,0
 FTV,,eightfold,fortive.eightfold.ai/fortive.com/pcsx,2026-11-27,268,0,0
 FTV,,eightfold,fortive.eightfold.ai/fortive.com/pcsx,2026-11-28,267,0,0
 FTV,,eightfold,fortive.eightfold.ai/fortive.com/pcsx,2026-11-29,267,0,0
+FTV,,eightfold,fortive.eightfold.ai/fortive.com/pcsx,2026-11-30,267,0,0
+FTV,,eightfold,fortive.eightfold.ai/fortive.com/pcsx,2026-12-01,273,0,0
 GD,subsidiary,workday,wd5/gdit/External_Career_Site,2026-09-15,1195,0,0
 GD,subsidiary,workday,wd5/gdit/External_Career_Site,2026-09-16,1199,0,0
 GD,subsidiary,workday,wd5/gdit/External_Career_Site,2026-09-17,1206,0,0
@@ -8810,6 +9108,8 @@ GD,subsidiary,workday,wd5/gdit/External_Career_Site,2026-11-26,1340,0,0
 GD,subsidiary,workday,wd5/gdit/External_Career_Site,2026-11-27,1367,0,0
 GD,subsidiary,workday,wd5/gdit/External_Career_Site,2026-11-28,1378,0,0
 GD,subsidiary,workday,wd5/gdit/External_Career_Site,2026-11-29,1380,0,0
+GD,subsidiary,workday,wd5/gdit/External_Career_Site,2026-11-30,1379,0,0
+GD,subsidiary,workday,wd5/gdit/External_Career_Site,2026-12-01,1349,0,0
 GDDY,,greenhouse,godaddy,2026-08-29,34,0,0
 GDDY,,greenhouse,godaddy,2026-08-30,34,0,0
 GDDY,,greenhouse,godaddy,2026-08-31,36,0,0
@@ -8897,6 +9197,8 @@ GDDY,,greenhouse,godaddy,2026-11-26,27,0,0
 GDDY,,greenhouse,godaddy,2026-11-27,26,0,0
 GDDY,,greenhouse,godaddy,2026-11-28,27,0,0
 GDDY,,greenhouse,godaddy,2026-11-29,28,0,0
+GDDY,,greenhouse,godaddy,2026-11-30,27,0,0
+GDDY,,greenhouse,godaddy,2026-12-01,19,0,0
 GE,,workday,wd5/geaerospace/ge_externalsite,2026-09-15,501,0,0
 GE,,workday,wd5/geaerospace/ge_externalsite,2026-09-16,496,0,0
 GE,,workday,wd5/geaerospace/ge_externalsite,2026-09-17,504,0,0
@@ -8969,6 +9271,8 @@ GE,,workday,wd5/geaerospace/ge_externalsite,2026-11-26,612,0,0
 GE,,workday,wd5/geaerospace/ge_externalsite,2026-11-27,610,0,0
 GE,,workday,wd5/geaerospace/ge_externalsite,2026-11-28,604,0,0
 GE,,workday,wd5/geaerospace/ge_externalsite,2026-11-29,601,0,0
+GE,,workday,wd5/geaerospace/ge_externalsite,2026-11-30,583,0,0
+GE,,workday,wd5/geaerospace/ge_externalsite,2026-12-01,586,0,0
 GEHC,,workday,wd5/gehc/GEHC_ExternalSite,2026-09-15,981,0,0
 GEHC,,workday,wd5/gehc/GEHC_ExternalSite,2026-09-16,987,0,0
 GEHC,,workday,wd5/gehc/GEHC_ExternalSite,2026-09-17,984,0,0
@@ -9041,6 +9345,8 @@ GEHC,,workday,wd5/gehc/GEHC_ExternalSite,2026-11-26,1104,0,0
 GEHC,,workday,wd5/gehc/GEHC_ExternalSite,2026-11-27,1117,0,0
 GEHC,,workday,wd5/gehc/GEHC_ExternalSite,2026-11-28,1116,0,0
 GEHC,,workday,wd5/gehc/GEHC_ExternalSite,2026-11-29,1114,0,0
+GEHC,,workday,wd5/gehc/GEHC_ExternalSite,2026-11-30,1090,0,0
+GEHC,,workday,wd5/gehc/GEHC_ExternalSite,2026-12-01,1097,0,0
 GEN,,ashby,gen-digital,2026-08-29,120,0,0
 GEN,,ashby,gen-digital,2026-08-30,120,0,0
 GEN,,ashby,gen-digital,2026-08-31,121,0,0
@@ -9128,6 +9434,8 @@ GEN,,ashby,gen-digital,2026-11-26,89,0,0
 GEN,,ashby,gen-digital,2026-11-27,88,0,0
 GEN,,ashby,gen-digital,2026-11-28,88,0,0
 GEN,,ashby,gen-digital,2026-11-29,88,0,0
+GEN,,ashby,gen-digital,2026-11-30,87,0,0
+GEN,,ashby,gen-digital,2026-12-01,87,0,0
 GEV,,workday,wd5/gevernova/Vernova_ExternalSite,2026-09-15,2119,0,0
 GEV,,workday,wd5/gevernova/Vernova_ExternalSite,2026-09-16,2135,0,0
 GEV,,workday,wd5/gevernova/Vernova_ExternalSite,2026-09-17,2161,0,0
@@ -9200,6 +9508,8 @@ GEV,,workday,wd5/gevernova/Vernova_ExternalSite,2026-11-26,2267,0,0
 GEV,,workday,wd5/gevernova/Vernova_ExternalSite,2026-11-27,2217,0,0
 GEV,,workday,wd5/gevernova/Vernova_ExternalSite,2026-11-28,2203,0,0
 GEV,,workday,wd5/gevernova/Vernova_ExternalSite,2026-11-29,,1,0
+GEV,,workday,wd5/gevernova/Vernova_ExternalSite,2026-11-30,2133,0,0
+GEV,,workday,wd5/gevernova/Vernova_ExternalSite,2026-12-01,2131,0,0
 GILD,,workday,wd1/gilead/gileadcareers,2026-09-15,483,0,0
 GILD,,workday,wd1/gilead/gileadcareers,2026-09-16,478,0,0
 GILD,,workday,wd1/gilead/gileadcareers,2026-09-17,488,0,0
@@ -9272,6 +9582,8 @@ GILD,,workday,wd1/gilead/gileadcareers,2026-11-26,401,0,0
 GILD,,workday,wd1/gilead/gileadcareers,2026-11-27,402,0,0
 GILD,,workday,wd1/gilead/gileadcareers,2026-11-28,400,0,0
 GILD,,workday,wd1/gilead/gileadcareers,2026-11-29,400,0,0
+GILD,,workday,wd1/gilead/gileadcareers,2026-11-30,406,0,0
+GILD,,workday,wd1/gilead/gileadcareers,2026-12-01,396,0,0
 GIS,,workday,wd1/genmills/GMI_External_Careers,2026-10-02,353,0,0
 GIS,,workday,wd1/genmills/GMI_External_Careers,2026-10-03,361,0,0
 GIS,,workday,wd1/genmills/GMI_External_Careers,2026-10-04,360,0,0
@@ -9328,6 +9640,8 @@ GIS,,workday,wd1/genmills/GMI_External_Careers,2026-11-26,368,0,0
 GIS,,workday,wd1/genmills/GMI_External_Careers,2026-11-27,369,0,0
 GIS,,workday,wd1/genmills/GMI_External_Careers,2026-11-28,368,0,0
 GIS,,workday,wd1/genmills/GMI_External_Careers,2026-11-29,367,0,0
+GIS,,workday,wd1/genmills/GMI_External_Careers,2026-11-30,365,0,0
+GIS,,workday,wd1/genmills/GMI_External_Careers,2026-12-01,368,0,0
 GL,,workday,wd5/globelife/Globe-Life-Careers,2026-09-15,27,0,0
 GL,,workday,wd5/globelife/Globe-Life-Careers,2026-09-16,30,0,0
 GL,,workday,wd5/globelife/Globe-Life-Careers,2026-09-17,30,0,0
@@ -9400,6 +9714,8 @@ GL,,workday,wd5/globelife/Globe-Life-Careers,2026-11-26,29,0,0
 GL,,workday,wd5/globelife/Globe-Life-Careers,2026-11-27,29,0,0
 GL,,workday,wd5/globelife/Globe-Life-Careers,2026-11-28,29,0,0
 GL,,workday,wd5/globelife/Globe-Life-Careers,2026-11-29,28,0,0
+GL,,workday,wd5/globelife/Globe-Life-Careers,2026-11-30,28,0,0
+GL,,workday,wd5/globelife/Globe-Life-Careers,2026-12-01,27,0,0
 GM,,workday,wd5/generalmotors/Careers_GM,2026-09-15,831,0,0
 GM,,workday,wd5/generalmotors/Careers_GM,2026-09-16,839,0,0
 GM,,workday,wd5/generalmotors/Careers_GM,2026-09-17,852,0,0
@@ -9472,6 +9788,8 @@ GM,,workday,wd5/generalmotors/Careers_GM,2026-11-26,619,0,0
 GM,,workday,wd5/generalmotors/Careers_GM,2026-11-27,602,0,0
 GM,,workday,wd5/generalmotors/Careers_GM,2026-11-28,607,0,0
 GM,,workday,wd5/generalmotors/Careers_GM,2026-11-29,585,0,0
+GM,,workday,wd5/generalmotors/Careers_GM,2026-11-30,526,0,0
+GM,,workday,wd5/generalmotors/Careers_GM,2026-12-01,516,0,0
 GNRC,,workday,wd5/generac/External,2026-10-02,442,0,0
 GNRC,,workday,wd5/generac/External,2026-10-03,451,0,0
 GNRC,,workday,wd5/generac/External,2026-10-04,451,0,0
@@ -9528,6 +9846,8 @@ GNRC,,workday,wd5/generac/External,2026-11-26,509,0,0
 GNRC,,workday,wd5/generac/External,2026-11-27,509,0,0
 GNRC,,workday,wd5/generac/External,2026-11-28,508,0,0
 GNRC,,workday,wd5/generac/External,2026-11-29,508,0,0
+GNRC,,workday,wd5/generac/External,2026-11-30,508,0,0
+GNRC,,workday,wd5/generac/External,2026-12-01,492,0,0
 GNRC,,workday,wd5/generac/ExternalCareers,2026-10-02,55,0,0
 GNRC,,workday,wd5/generac/ExternalCareers,2026-10-03,55,0,0
 GNRC,,workday,wd5/generac/ExternalCareers,2026-10-04,55,0,0
@@ -9584,6 +9904,8 @@ GNRC,,workday,wd5/generac/ExternalCareers,2026-11-26,85,0,0
 GNRC,,workday,wd5/generac/ExternalCareers,2026-11-27,80,0,0
 GNRC,,workday,wd5/generac/ExternalCareers,2026-11-28,80,0,0
 GNRC,,workday,wd5/generac/ExternalCareers,2026-11-29,80,0,0
+GNRC,,workday,wd5/generac/ExternalCareers,2026-11-30,81,0,0
+GNRC,,workday,wd5/generac/ExternalCareers,2026-12-01,83,0,0
 GOOGL,subsidiary,greenhouse,waymo,2026-08-29,350,0,0
 GOOGL,subsidiary,greenhouse,waymo,2026-08-30,348,0,0
 GOOGL,subsidiary,greenhouse,waymo,2026-08-31,347,0,0
@@ -9671,6 +9993,8 @@ GOOGL,subsidiary,greenhouse,waymo,2026-11-26,356,0,0
 GOOGL,subsidiary,greenhouse,waymo,2026-11-27,356,0,0
 GOOGL,subsidiary,greenhouse,waymo,2026-11-28,352,0,0
 GOOGL,subsidiary,greenhouse,waymo,2026-11-29,352,0,0
+GOOGL,subsidiary,greenhouse,waymo,2026-11-30,351,0,0
+GOOGL,subsidiary,greenhouse,waymo,2026-12-01,353,0,0
 GOOGL,subsidiary,greenhouse,wizinc,2026-09-15,132,0,0
 GOOGL,subsidiary,greenhouse,wizinc,2026-09-16,134,0,0
 GOOGL,subsidiary,greenhouse,wizinc,2026-09-17,139,0,0
@@ -9743,6 +10067,8 @@ GOOGL,subsidiary,greenhouse,wizinc,2026-11-26,100,0,0
 GOOGL,subsidiary,greenhouse,wizinc,2026-11-27,98,0,0
 GOOGL,subsidiary,greenhouse,wizinc,2026-11-28,100,0,0
 GOOGL,subsidiary,greenhouse,wizinc,2026-11-29,99,0,0
+GOOGL,subsidiary,greenhouse,wizinc,2026-11-30,100,0,0
+GOOGL,subsidiary,greenhouse,wizinc,2026-12-01,99,0,0
 GPC,,workday,wd1/genpt/Careers,2026-09-15,2000,0,1
 GPC,,workday,wd1/genpt/Careers,2026-09-16,2000,0,1
 GPC,,workday,wd1/genpt/Careers,2026-09-17,2000,0,1
@@ -9815,6 +10141,8 @@ GPC,,workday,wd1/genpt/Careers,2026-11-26,2642,0,0
 GPC,,workday,wd1/genpt/Careers,2026-11-27,,1,0
 GPC,,workday,wd1/genpt/Careers,2026-11-28,2624,0,0
 GPC,,workday,wd1/genpt/Careers,2026-11-29,2623,0,0
+GPC,,workday,wd1/genpt/Careers,2026-11-30,2572,0,0
+GPC,,workday,wd1/genpt/Careers,2026-12-01,2586,0,0
 GPN,,workday,wd1/tsys/TSYS,2026-09-15,301,0,0
 GPN,,workday,wd1/tsys/TSYS,2026-09-16,304,0,0
 GPN,,workday,wd1/tsys/TSYS,2026-09-17,316,0,0
@@ -9887,6 +10215,8 @@ GPN,,workday,wd1/tsys/TSYS,2026-11-26,505,0,0
 GPN,,workday,wd1/tsys/TSYS,2026-11-27,509,0,0
 GPN,,workday,wd1/tsys/TSYS,2026-11-28,507,0,0
 GPN,,workday,wd1/tsys/TSYS,2026-11-29,505,0,0
+GPN,,workday,wd1/tsys/TSYS,2026-11-30,494,0,0
+GPN,,workday,wd1/tsys/TSYS,2026-12-01,508,0,0
 GWW,,successfactors,jobs.grainger.com,2026-10-04,333,0,0
 GWW,,successfactors,jobs.grainger.com,2026-10-05,333,0,0
 GWW,,successfactors,jobs.grainger.com,2026-10-06,326,0,0
@@ -9941,6 +10271,8 @@ GWW,,successfactors,jobs.grainger.com,2026-11-26,325,0,0
 GWW,,successfactors,jobs.grainger.com,2026-11-27,325,0,0
 GWW,,successfactors,jobs.grainger.com,2026-11-28,320,0,0
 GWW,,successfactors,jobs.grainger.com,2026-11-29,320,0,0
+GWW,,successfactors,jobs.grainger.com,2026-11-30,320,0,0
+GWW,,successfactors,jobs.grainger.com,2026-12-01,328,0,0
 HAS,,greenhouse,hasbro,2026-08-29,159,0,0
 HAS,,greenhouse,hasbro,2026-08-30,159,0,0
 HAS,,greenhouse,hasbro,2026-08-31,159,0,0
@@ -10028,6 +10360,8 @@ HAS,,greenhouse,hasbro,2026-11-26,93,0,0
 HAS,,greenhouse,hasbro,2026-11-27,95,0,0
 HAS,,greenhouse,hasbro,2026-11-28,95,0,0
 HAS,,greenhouse,hasbro,2026-11-29,95,0,0
+HAS,,greenhouse,hasbro,2026-11-30,95,0,0
+HAS,,greenhouse,hasbro,2026-12-01,93,0,0
 HBAN,,workday,wd12/huntington/HNBcareers,2026-09-15,635,0,0
 HBAN,,workday,wd12/huntington/HNBcareers,2026-09-16,630,0,0
 HBAN,,workday,wd12/huntington/HNBcareers,2026-09-17,645,0,0
@@ -10100,6 +10434,8 @@ HBAN,,workday,wd12/huntington/HNBcareers,2026-11-26,740,0,0
 HBAN,,workday,wd12/huntington/HNBcareers,2026-11-27,734,0,0
 HBAN,,workday,wd12/huntington/HNBcareers,2026-11-28,730,0,0
 HBAN,,workday,wd12/huntington/HNBcareers,2026-11-29,,1,0
+HBAN,,workday,wd12/huntington/HNBcareers,2026-11-30,720,0,0
+HBAN,,workday,wd12/huntington/HNBcareers,2026-12-01,749,0,0
 HD,,workday,wd5/homedepot/careerdepot,2026-09-15,1079,0,0
 HD,,workday,wd5/homedepot/careerdepot,2026-09-16,1079,0,0
 HD,,workday,wd5/homedepot/careerdepot,2026-09-17,1067,0,0
@@ -10172,6 +10508,8 @@ HD,,workday,wd5/homedepot/careerdepot,2026-11-26,957,0,0
 HD,,workday,wd5/homedepot/careerdepot,2026-11-27,956,0,0
 HD,,workday,wd5/homedepot/careerdepot,2026-11-28,961,0,0
 HD,,workday,wd5/homedepot/careerdepot,2026-11-29,959,0,0
+HD,,workday,wd5/homedepot/careerdepot,2026-11-30,954,0,0
+HD,,workday,wd5/homedepot/careerdepot,2026-12-01,952,0,0
 HIG,,workday,wd5/thehartford/Careers_External,2026-09-15,234,0,0
 HIG,,workday,wd5/thehartford/Careers_External,2026-09-16,233,0,0
 HIG,,workday,wd5/thehartford/Careers_External,2026-09-17,239,0,0
@@ -10244,6 +10582,8 @@ HIG,,workday,wd5/thehartford/Careers_External,2026-11-26,211,0,0
 HIG,,workday,wd5/thehartford/Careers_External,2026-11-27,208,0,0
 HIG,,workday,wd5/thehartford/Careers_External,2026-11-28,200,0,0
 HIG,,workday,wd5/thehartford/Careers_External,2026-11-29,200,0,0
+HIG,,workday,wd5/thehartford/Careers_External,2026-11-30,197,0,0
+HIG,,workday,wd5/thehartford/Careers_External,2026-12-01,199,0,0
 HII,,successfactors,careers.huntingtoningalls.com,2026-10-04,373,0,0
 HII,,successfactors,careers.huntingtoningalls.com,2026-10-05,331,0,0
 HII,,successfactors,careers.huntingtoningalls.com,2026-10-06,368,0,0
@@ -10298,6 +10638,8 @@ HII,,successfactors,careers.huntingtoningalls.com,2026-11-26,330,0,0
 HII,,successfactors,careers.huntingtoningalls.com,2026-11-27,324,0,0
 HII,,successfactors,careers.huntingtoningalls.com,2026-11-28,289,0,0
 HII,,successfactors,careers.huntingtoningalls.com,2026-11-29,276,0,0
+HII,,successfactors,careers.huntingtoningalls.com,2026-11-30,213,0,0
+HII,,successfactors,careers.huntingtoningalls.com,2026-12-01,264,0,0
 HII,,successfactors,jobs.hii-tsd.com,2026-10-04,640,0,0
 HII,,successfactors,jobs.hii-tsd.com,2026-10-05,638,0,0
 HII,,successfactors,jobs.hii-tsd.com,2026-10-06,644,0,0
@@ -10352,6 +10694,8 @@ HII,,successfactors,jobs.hii-tsd.com,2026-11-26,628,0,0
 HII,,successfactors,jobs.hii-tsd.com,2026-11-27,628,0,0
 HII,,successfactors,jobs.hii-tsd.com,2026-11-28,626,0,0
 HII,,successfactors,jobs.hii-tsd.com,2026-11-29,626,0,0
+HII,,successfactors,jobs.hii-tsd.com,2026-11-30,627,0,0
+HII,,successfactors,jobs.hii-tsd.com,2026-12-01,627,0,0
 HOOD,,greenhouse,robinhood,2026-08-29,129,0,0
 HOOD,,greenhouse,robinhood,2026-08-30,129,0,0
 HOOD,,greenhouse,robinhood,2026-08-31,128,0,0
@@ -10439,6 +10783,8 @@ HOOD,,greenhouse,robinhood,2026-11-26,163,0,0
 HOOD,,greenhouse,robinhood,2026-11-27,161,0,0
 HOOD,,greenhouse,robinhood,2026-11-28,162,0,0
 HOOD,,greenhouse,robinhood,2026-11-29,162,0,0
+HOOD,,greenhouse,robinhood,2026-11-30,162,0,0
+HOOD,,greenhouse,robinhood,2026-12-01,179,0,0
 HPE,,workday,wd5/hpe/Jobsathpe,2026-09-15,1183,0,0
 HPE,,workday,wd5/hpe/Jobsathpe,2026-09-16,1164,0,0
 HPE,,workday,wd5/hpe/Jobsathpe,2026-09-17,1177,0,0
@@ -10511,6 +10857,8 @@ HPE,,workday,wd5/hpe/Jobsathpe,2026-11-26,1739,0,0
 HPE,,workday,wd5/hpe/Jobsathpe,2026-11-27,1733,0,0
 HPE,,workday,wd5/hpe/Jobsathpe,2026-11-28,1736,0,0
 HPE,,workday,wd5/hpe/Jobsathpe,2026-11-29,1738,0,0
+HPE,,workday,wd5/hpe/Jobsathpe,2026-11-30,1731,0,0
+HPE,,workday,wd5/hpe/Jobsathpe,2026-12-01,1727,0,0
 HPQ,,workday,wd5/hp/ExternalCareerSite,2026-09-15,839,0,0
 HPQ,,workday,wd5/hp/ExternalCareerSite,2026-09-16,845,0,0
 HPQ,,workday,wd5/hp/ExternalCareerSite,2026-09-17,864,0,0
@@ -10583,6 +10931,8 @@ HPQ,,workday,wd5/hp/ExternalCareerSite,2026-11-26,902,0,0
 HPQ,,workday,wd5/hp/ExternalCareerSite,2026-11-27,900,0,0
 HPQ,,workday,wd5/hp/ExternalCareerSite,2026-11-28,900,0,0
 HPQ,,workday,wd5/hp/ExternalCareerSite,2026-11-29,900,0,0
+HPQ,,workday,wd5/hp/ExternalCareerSite,2026-11-30,903,0,0
+HPQ,,workday,wd5/hp/ExternalCareerSite,2026-12-01,897,0,0
 HRL,,oracle,ekkh.fa.us2.oraclecloud.com/CX,2026-10-29,245,0,0
 HRL,,oracle,ekkh.fa.us2.oraclecloud.com/CX,2026-10-30,237,0,0
 HRL,,oracle,ekkh.fa.us2.oraclecloud.com/CX,2026-10-31,233,0,0
@@ -10613,6 +10963,8 @@ HRL,,oracle,ekkh.fa.us2.oraclecloud.com/CX,2026-11-26,214,0,0
 HRL,,oracle,ekkh.fa.us2.oraclecloud.com/CX,2026-11-27,212,0,0
 HRL,,oracle,ekkh.fa.us2.oraclecloud.com/CX,2026-11-28,213,0,0
 HRL,,oracle,ekkh.fa.us2.oraclecloud.com/CX,2026-11-29,213,0,0
+HRL,,oracle,ekkh.fa.us2.oraclecloud.com/CX,2026-11-30,196,0,0
+HRL,,oracle,ekkh.fa.us2.oraclecloud.com/CX,2026-12-01,202,0,0
 HSIC,,workday,wd1/henryschein/External_Careers,2026-09-15,262,0,0
 HSIC,,workday,wd1/henryschein/External_Careers,2026-09-16,255,0,0
 HSIC,,workday,wd1/henryschein/External_Careers,2026-09-17,256,0,0
@@ -10685,6 +11037,8 @@ HSIC,,workday,wd1/henryschein/External_Careers,2026-11-26,262,0,0
 HSIC,,workday,wd1/henryschein/External_Careers,2026-11-27,261,0,0
 HSIC,,workday,wd1/henryschein/External_Careers,2026-11-28,261,0,0
 HSIC,,workday,wd1/henryschein/External_Careers,2026-11-29,261,0,0
+HSIC,,workday,wd1/henryschein/External_Careers,2026-11-30,259,0,0
+HSIC,,workday,wd1/henryschein/External_Careers,2026-12-01,257,0,0
 HST,,workday,wd5/hosthotels/hosthotels,2026-10-09,5,0,0
 HST,,workday,wd5/hosthotels/hosthotels,2026-10-10,5,0,0
 HST,,workday,wd5/hosthotels/hosthotels,2026-10-11,5,0,0
@@ -10735,6 +11089,8 @@ HST,,workday,wd5/hosthotels/hosthotels,2026-11-26,2,0,0
 HST,,workday,wd5/hosthotels/hosthotels,2026-11-27,2,0,0
 HST,,workday,wd5/hosthotels/hosthotels,2026-11-28,2,0,0
 HST,,workday,wd5/hosthotels/hosthotels,2026-11-29,2,0,0
+HST,,workday,wd5/hosthotels/hosthotels,2026-11-30,2,0,0
+HST,,workday,wd5/hosthotels/hosthotels,2026-12-01,2,0,0
 HSY,,successfactors,careers.thehersheycompany.com,2026-10-04,314,0,0
 HSY,,successfactors,careers.thehersheycompany.com,2026-10-05,314,0,0
 HSY,,successfactors,careers.thehersheycompany.com,2026-10-06,320,0,0
@@ -10789,6 +11145,8 @@ HSY,,successfactors,careers.thehersheycompany.com,2026-11-26,322,0,0
 HSY,,successfactors,careers.thehersheycompany.com,2026-11-27,325,0,0
 HSY,,successfactors,careers.thehersheycompany.com,2026-11-28,322,0,0
 HSY,,successfactors,careers.thehersheycompany.com,2026-11-29,322,0,0
+HSY,,successfactors,careers.thehersheycompany.com,2026-11-30,322,0,0
+HSY,,successfactors,careers.thehersheycompany.com,2026-12-01,321,0,0
 HUM,,workday,wd5/humana/Humana_External_Career_Site,2026-09-15,368,0,0
 HUM,,workday,wd5/humana/Humana_External_Career_Site,2026-09-16,394,0,0
 HUM,,workday,wd5/humana/Humana_External_Career_Site,2026-09-17,388,0,0
@@ -10861,6 +11219,8 @@ HUM,,workday,wd5/humana/Humana_External_Career_Site,2026-11-26,338,0,0
 HUM,,workday,wd5/humana/Humana_External_Career_Site,2026-11-27,328,0,0
 HUM,,workday,wd5/humana/Humana_External_Career_Site,2026-11-28,321,0,0
 HUM,,workday,wd5/humana/Humana_External_Career_Site,2026-11-29,320,0,0
+HUM,,workday,wd5/humana/Humana_External_Career_Site,2026-11-30,302,0,0
+HUM,,workday,wd5/humana/Humana_External_Career_Site,2026-12-01,319,0,0
 HWM,,oracle,fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-10-29,768,0,0
 HWM,,oracle,fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-10-30,783,0,0
 HWM,,oracle,fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-10-31,781,0,0
@@ -10891,6 +11251,8 @@ HWM,,oracle,fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-26,823,0,0
 HWM,,oracle,fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-27,824,0,0
 HWM,,oracle,fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-28,825,0,0
 HWM,,oracle,fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-29,825,0,0
+HWM,,oracle,fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-11-30,823,0,0
+HWM,,oracle,fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1,2026-12-01,829,0,0
 IBM,subsidiary,workday,wd5/redhat/jobs,2026-10-31,128,0,0
 IBM,subsidiary,workday,wd5/redhat/jobs,2026-11-01,127,0,0
 IBM,subsidiary,workday,wd5/redhat/jobs,2026-11-02,134,0,0
@@ -10919,6 +11281,8 @@ IBM,subsidiary,workday,wd5/redhat/jobs,2026-11-26,163,0,0
 IBM,subsidiary,workday,wd5/redhat/jobs,2026-11-27,151,0,0
 IBM,subsidiary,workday,wd5/redhat/jobs,2026-11-28,151,0,0
 IBM,subsidiary,workday,wd5/redhat/jobs,2026-11-29,150,0,0
+IBM,subsidiary,workday,wd5/redhat/jobs,2026-11-30,128,0,0
+IBM,subsidiary,workday,wd5/redhat/jobs,2026-12-01,134,0,0
 IDXX,,workday,wd115/idexx/IDEXX,2026-10-02,177,0,0
 IDXX,,workday,wd115/idexx/IDEXX,2026-10-03,177,0,0
 IDXX,,workday,wd115/idexx/IDEXX,2026-10-04,177,0,0
@@ -10975,6 +11339,8 @@ IDXX,,workday,wd115/idexx/IDEXX,2026-11-26,210,0,0
 IDXX,,workday,wd115/idexx/IDEXX,2026-11-27,208,0,0
 IDXX,,workday,wd115/idexx/IDEXX,2026-11-28,208,0,0
 IDXX,,workday,wd115/idexx/IDEXX,2026-11-29,207,0,0
+IDXX,,workday,wd115/idexx/IDEXX,2026-11-30,206,0,0
+IDXX,,workday,wd115/idexx/IDEXX,2026-12-01,209,0,0
 IEX,,workday,wd5/idexcorp/IDEX_Careers,2026-10-31,221,0,0
 IEX,,workday,wd5/idexcorp/IDEX_Careers,2026-11-01,222,0,0
 IEX,,workday,wd5/idexcorp/IDEX_Careers,2026-11-02,221,0,0
@@ -11003,6 +11369,8 @@ IEX,,workday,wd5/idexcorp/IDEX_Careers,2026-11-26,264,0,0
 IEX,,workday,wd5/idexcorp/IDEX_Careers,2026-11-27,263,0,0
 IEX,,workday,wd5/idexcorp/IDEX_Careers,2026-11-28,263,0,0
 IEX,,workday,wd5/idexcorp/IDEX_Careers,2026-11-29,263,0,0
+IEX,,workday,wd5/idexcorp/IDEX_Careers,2026-11-30,256,0,0
+IEX,,workday,wd5/idexcorp/IDEX_Careers,2026-12-01,258,0,0
 IFF,,workday,wd5/iff/IFF_Careers,2026-09-15,403,0,0
 IFF,,workday,wd5/iff/IFF_Careers,2026-09-16,411,0,0
 IFF,,workday,wd5/iff/IFF_Careers,2026-09-17,396,0,0
@@ -11075,6 +11443,8 @@ IFF,,workday,wd5/iff/IFF_Careers,2026-11-26,350,0,0
 IFF,,workday,wd5/iff/IFF_Careers,2026-11-27,348,0,0
 IFF,,workday,wd5/iff/IFF_Careers,2026-11-28,335,0,0
 IFF,,workday,wd5/iff/IFF_Careers,2026-11-29,322,0,0
+IFF,,workday,wd5/iff/IFF_Careers,2026-11-30,262,0,0
+IFF,,workday,wd5/iff/IFF_Careers,2026-12-01,261,0,0
 ILMN,,workday,wd1/illumina/illumina-careers,2026-09-15,139,0,0
 ILMN,,workday,wd1/illumina/illumina-careers,2026-09-16,141,0,0
 ILMN,,workday,wd1/illumina/illumina-careers,2026-09-17,140,0,0
@@ -11147,6 +11517,8 @@ ILMN,,workday,wd1/illumina/illumina-careers,2026-11-26,169,0,0
 ILMN,,workday,wd1/illumina/illumina-careers,2026-11-27,170,0,0
 ILMN,,workday,wd1/illumina/illumina-careers,2026-11-28,170,0,0
 ILMN,,workday,wd1/illumina/illumina-careers,2026-11-29,170,0,0
+ILMN,,workday,wd1/illumina/illumina-careers,2026-11-30,171,0,0
+ILMN,,workday,wd1/illumina/illumina-careers,2026-12-01,170,0,0
 INTC,,workday,wd1/intel/External,2026-09-15,593,0,0
 INTC,,workday,wd1/intel/External,2026-09-16,597,0,0
 INTC,,workday,wd1/intel/External,2026-09-17,601,0,0
@@ -11219,6 +11591,8 @@ INTC,,workday,wd1/intel/External,2026-11-26,954,0,0
 INTC,,workday,wd1/intel/External,2026-11-27,957,0,0
 INTC,,workday,wd1/intel/External,2026-11-28,957,0,0
 INTC,,workday,wd1/intel/External,2026-11-29,955,0,0
+INTC,,workday,wd1/intel/External,2026-11-30,947,0,0
+INTC,,workday,wd1/intel/External,2026-12-01,942,0,0
 INVH,,workday,wd503/invitationhomes/INVH,2026-09-15,62,0,0
 INVH,,workday,wd503/invitationhomes/INVH,2026-09-16,57,0,0
 INVH,,workday,wd503/invitationhomes/INVH,2026-09-17,57,0,0
@@ -11291,6 +11665,8 @@ INVH,,workday,wd503/invitationhomes/INVH,2026-11-26,47,0,0
 INVH,,workday,wd503/invitationhomes/INVH,2026-11-27,47,0,0
 INVH,,workday,wd503/invitationhomes/INVH,2026-11-28,47,0,0
 INVH,,workday,wd503/invitationhomes/INVH,2026-11-29,47,0,0
+INVH,,workday,wd503/invitationhomes/INVH,2026-11-30,47,0,0
+INVH,,workday,wd503/invitationhomes/INVH,2026-12-01,49,0,0
 IP,subsidiary,workday,wd3/dssmith/careers,2026-09-15,231,0,0
 IP,subsidiary,workday,wd3/dssmith/careers,2026-09-16,231,0,0
 IP,subsidiary,workday,wd3/dssmith/careers,2026-09-17,227,0,0
@@ -11363,6 +11739,8 @@ IP,subsidiary,workday,wd3/dssmith/careers,2026-11-26,192,0,0
 IP,subsidiary,workday,wd3/dssmith/careers,2026-11-27,188,0,0
 IP,subsidiary,workday,wd3/dssmith/careers,2026-11-28,191,0,0
 IP,subsidiary,workday,wd3/dssmith/careers,2026-11-29,,1,0
+IP,subsidiary,workday,wd3/dssmith/careers,2026-11-30,193,0,0
+IP,subsidiary,workday,wd3/dssmith/careers,2026-12-01,195,0,0
 IQV,,workday,wd1/iqvia/IQVIA,2026-09-15,1930,0,0
 IQV,,workday,wd1/iqvia/IQVIA,2026-09-16,1936,0,0
 IQV,,workday,wd1/iqvia/IQVIA,2026-09-17,1940,0,0
@@ -11435,6 +11813,8 @@ IQV,,workday,wd1/iqvia/IQVIA,2026-11-26,1932,0,0
 IQV,,workday,wd1/iqvia/IQVIA,2026-11-27,1901,0,0
 IQV,,workday,wd1/iqvia/IQVIA,2026-11-28,1922,0,0
 IQV,,workday,wd1/iqvia/IQVIA,2026-11-29,1927,0,0
+IQV,,workday,wd1/iqvia/IQVIA,2026-11-30,1901,0,0
+IQV,,workday,wd1/iqvia/IQVIA,2026-12-01,1925,0,0
 IR,,successfactors,careers.irco.com,2026-10-04,267,0,0
 IR,,successfactors,careers.irco.com,2026-10-05,270,0,0
 IR,,successfactors,careers.irco.com,2026-10-06,264,0,0
@@ -11489,6 +11869,8 @@ IR,,successfactors,careers.irco.com,2026-11-26,264,0,0
 IR,,successfactors,careers.irco.com,2026-11-27,264,0,0
 IR,,successfactors,careers.irco.com,2026-11-28,262,0,0
 IR,,successfactors,careers.irco.com,2026-11-29,262,0,0
+IR,,successfactors,careers.irco.com,2026-11-30,263,0,0
+IR,,successfactors,careers.irco.com,2026-12-01,265,0,0
 IRM,,workday,wd5/ironmountain/iron-mountain-jobs,2026-09-15,366,0,0
 IRM,,workday,wd5/ironmountain/iron-mountain-jobs,2026-09-16,378,0,0
 IRM,,workday,wd5/ironmountain/iron-mountain-jobs,2026-09-17,366,0,0
@@ -11561,6 +11943,8 @@ IRM,,workday,wd5/ironmountain/iron-mountain-jobs,2026-11-26,346,0,0
 IRM,,workday,wd5/ironmountain/iron-mountain-jobs,2026-11-27,337,0,0
 IRM,,workday,wd5/ironmountain/iron-mountain-jobs,2026-11-28,337,0,0
 IRM,,workday,wd5/ironmountain/iron-mountain-jobs,2026-11-29,338,0,0
+IRM,,workday,wd5/ironmountain/iron-mountain-jobs,2026-11-30,330,0,0
+IRM,,workday,wd5/ironmountain/iron-mountain-jobs,2026-12-01,323,0,0
 IT,,workday,wd5/gartner/EXT,2026-09-15,763,0,0
 IT,,workday,wd5/gartner/EXT,2026-09-16,750,0,0
 IT,,workday,wd5/gartner/EXT,2026-09-17,740,0,0
@@ -11633,6 +12017,8 @@ IT,,workday,wd5/gartner/EXT,2026-11-26,798,0,0
 IT,,workday,wd5/gartner/EXT,2026-11-27,809,0,0
 IT,,workday,wd5/gartner/EXT,2026-11-28,811,0,0
 IT,,workday,wd5/gartner/EXT,2026-11-29,809,0,0
+IT,,workday,wd5/gartner/EXT,2026-11-30,797,0,0
+IT,,workday,wd5/gartner/EXT,2026-12-01,800,0,0
 ITW,,workday,wd5/itw/external,2026-09-15,782,0,0
 ITW,,workday,wd5/itw/external,2026-09-16,789,0,0
 ITW,,workday,wd5/itw/external,2026-09-17,799,0,0
@@ -11705,6 +12091,8 @@ ITW,,workday,wd5/itw/external,2026-11-26,745,0,0
 ITW,,workday,wd5/itw/external,2026-11-27,743,0,0
 ITW,,workday,wd5/itw/external,2026-11-28,743,0,0
 ITW,,workday,wd5/itw/external,2026-11-29,742,0,0
+ITW,,workday,wd5/itw/external,2026-11-30,736,0,0
+ITW,,workday,wd5/itw/external,2026-12-01,728,0,0
 IVZ,,workday,wd1/invesco/IVZ,2026-09-15,241,0,0
 IVZ,,workday,wd1/invesco/IVZ,2026-09-16,248,0,0
 IVZ,,workday,wd1/invesco/IVZ,2026-09-17,248,0,0
@@ -11777,6 +12165,8 @@ IVZ,,workday,wd1/invesco/IVZ,2026-11-26,210,0,0
 IVZ,,workday,wd1/invesco/IVZ,2026-11-27,208,0,0
 IVZ,,workday,wd1/invesco/IVZ,2026-11-28,208,0,0
 IVZ,,workday,wd1/invesco/IVZ,2026-11-29,207,0,0
+IVZ,,workday,wd1/invesco/IVZ,2026-11-30,192,0,0
+IVZ,,workday,wd1/invesco/IVZ,2026-12-01,195,0,0
 JBHT,,workday,wd501/jbhunt/Careers,2026-09-15,466,0,0
 JBHT,,workday,wd501/jbhunt/Careers,2026-09-16,478,0,0
 JBHT,,workday,wd501/jbhunt/Careers,2026-09-17,492,0,0
@@ -11849,6 +12239,8 @@ JBHT,,workday,wd501/jbhunt/Careers,2026-11-26,401,0,0
 JBHT,,workday,wd501/jbhunt/Careers,2026-11-27,403,0,0
 JBHT,,workday,wd501/jbhunt/Careers,2026-11-28,405,0,0
 JBHT,,workday,wd501/jbhunt/Careers,2026-11-29,405,0,0
+JBHT,,workday,wd501/jbhunt/Careers,2026-11-30,404,0,0
+JBHT,,workday,wd501/jbhunt/Careers,2026-12-01,407,0,0
 JBL,,workday,wd5/jabil/Jabil_Careers,2026-09-15,2000,0,1
 JBL,,workday,wd5/jabil/Jabil_Careers,2026-09-16,2000,0,1
 JBL,,workday,wd5/jabil/Jabil_Careers,2026-09-17,2000,0,1
@@ -11921,6 +12313,8 @@ JBL,,workday,wd5/jabil/Jabil_Careers,2026-11-26,2373,0,0
 JBL,,workday,wd5/jabil/Jabil_Careers,2026-11-27,2370,0,0
 JBL,,workday,wd5/jabil/Jabil_Careers,2026-11-28,2372,0,0
 JBL,,workday,wd5/jabil/Jabil_Careers,2026-11-29,2370,0,0
+JBL,,workday,wd5/jabil/Jabil_Careers,2026-11-30,2321,0,0
+JBL,,workday,wd5/jabil/Jabil_Careers,2026-12-01,2354,0,0
 JCI,,workday,wd5/jci/JCI,2026-09-15,2642,0,0
 JCI,,workday,wd5/jci/JCI,2026-09-16,2686,0,0
 JCI,,workday,wd5/jci/JCI,2026-09-17,2693,0,0
@@ -11993,6 +12387,8 @@ JCI,,workday,wd5/jci/JCI,2026-11-26,2918,0,0
 JCI,,workday,wd5/jci/JCI,2026-11-27,2906,0,0
 JCI,,workday,wd5/jci/JCI,2026-11-28,2882,0,0
 JCI,,workday,wd5/jci/JCI,2026-11-29,2880,0,0
+JCI,,workday,wd5/jci/JCI,2026-11-30,2892,0,0
+JCI,,workday,wd5/jci/JCI,2026-12-01,2884,0,0
 JNJ,,workday,wd5/jj/JJ,2026-09-15,1771,0,0
 JNJ,,workday,wd5/jj/JJ,2026-09-16,1834,0,0
 JNJ,,workday,wd5/jj/JJ,2026-09-17,1874,0,0
@@ -12065,6 +12461,8 @@ JNJ,,workday,wd5/jj/JJ,2026-11-26,1819,0,0
 JNJ,,workday,wd5/jj/JJ,2026-11-27,1744,0,0
 JNJ,,workday,wd5/jj/JJ,2026-11-28,1754,0,0
 JNJ,,workday,wd5/jj/JJ,2026-11-29,1723,0,0
+JNJ,,workday,wd5/jj/JJ,2026-11-30,1482,0,0
+JNJ,,workday,wd5/jj/JJ,2026-12-01,1505,0,0
 KDP,,eightfold,kdrp.eightfold.ai/kdrp.com/pcsx,2026-10-03,738,0,0
 KDP,,eightfold,kdrp.eightfold.ai/kdrp.com/pcsx,2026-10-04,737,0,0
 KDP,,eightfold,kdrp.eightfold.ai/kdrp.com/pcsx,2026-10-05,737,0,0
@@ -12120,6 +12518,8 @@ KDP,,eightfold,kdrp.eightfold.ai/kdrp.com/pcsx,2026-11-26,735,0,0
 KDP,,eightfold,kdrp.eightfold.ai/kdrp.com/pcsx,2026-11-27,733,0,0
 KDP,,eightfold,kdrp.eightfold.ai/kdrp.com/pcsx,2026-11-28,733,0,0
 KDP,,eightfold,kdrp.eightfold.ai/kdrp.com/pcsx,2026-11-29,733,0,0
+KDP,,eightfold,kdrp.eightfold.ai/kdrp.com/pcsx,2026-11-30,731,0,0
+KDP,,eightfold,kdrp.eightfold.ai/kdrp.com/pcsx,2026-12-01,733,0,0
 KEY,,workday,wd5/keybank/External_Career_Site,2026-09-15,603,0,0
 KEY,,workday,wd5/keybank/External_Career_Site,2026-09-16,596,0,0
 KEY,,workday,wd5/keybank/External_Career_Site,2026-09-17,613,0,0
@@ -12192,6 +12592,8 @@ KEY,,workday,wd5/keybank/External_Career_Site,2026-11-26,625,0,0
 KEY,,workday,wd5/keybank/External_Career_Site,2026-11-27,613,0,0
 KEY,,workday,wd5/keybank/External_Career_Site,2026-11-28,598,0,0
 KEY,,workday,wd5/keybank/External_Career_Site,2026-11-29,597,0,0
+KEY,,workday,wd5/keybank/External_Career_Site,2026-11-30,562,0,0
+KEY,,workday,wd5/keybank/External_Career_Site,2026-12-01,563,0,0
 KHC,,workday,wd1/heinz/KraftHeinz_Careers,2026-09-15,921,0,0
 KHC,,workday,wd1/heinz/KraftHeinz_Careers,2026-09-16,917,0,0
 KHC,,workday,wd1/heinz/KraftHeinz_Careers,2026-09-17,920,0,0
@@ -12264,6 +12666,8 @@ KHC,,workday,wd1/heinz/KraftHeinz_Careers,2026-11-26,956,0,0
 KHC,,workday,wd1/heinz/KraftHeinz_Careers,2026-11-27,947,0,0
 KHC,,workday,wd1/heinz/KraftHeinz_Careers,2026-11-28,949,0,0
 KHC,,workday,wd1/heinz/KraftHeinz_Careers,2026-11-29,950,0,0
+KHC,,workday,wd1/heinz/KraftHeinz_Careers,2026-11-30,945,0,0
+KHC,,workday,wd1/heinz/KraftHeinz_Careers,2026-12-01,944,0,0
 KIM,,workday,wd503/kimcorealty/kimcocareers,2026-10-09,11,0,0
 KIM,,workday,wd503/kimcorealty/kimcocareers,2026-10-10,16,0,0
 KIM,,workday,wd503/kimcorealty/kimcocareers,2026-10-11,16,0,0
@@ -12314,6 +12718,8 @@ KIM,,workday,wd503/kimcorealty/kimcocareers,2026-11-26,20,0,0
 KIM,,workday,wd503/kimcorealty/kimcocareers,2026-11-27,20,0,0
 KIM,,workday,wd503/kimcorealty/kimcocareers,2026-11-28,20,0,0
 KIM,,workday,wd503/kimcorealty/kimcocareers,2026-11-29,20,0,0
+KIM,,workday,wd503/kimcorealty/kimcocareers,2026-11-30,21,0,0
+KIM,,workday,wd503/kimcorealty/kimcocareers,2026-12-01,21,0,0
 KLAC,,workday,wd1/kla/Search,2026-09-15,1009,0,0
 KLAC,,workday,wd1/kla/Search,2026-09-16,1008,0,0
 KLAC,,workday,wd1/kla/Search,2026-09-17,1013,0,0
@@ -12386,6 +12792,8 @@ KLAC,,workday,wd1/kla/Search,2026-11-26,1180,0,0
 KLAC,,workday,wd1/kla/Search,2026-11-27,1203,0,0
 KLAC,,workday,wd1/kla/Search,2026-11-28,1203,0,0
 KLAC,,workday,wd1/kla/Search,2026-11-29,1202,0,0
+KLAC,,workday,wd1/kla/Search,2026-11-30,1199,0,0
+KLAC,,workday,wd1/kla/Search,2026-12-01,1190,0,0
 KMB,,workday,wd1/kimberlyclark/GLOBAL,2026-09-15,178,0,0
 KMB,,workday,wd1/kimberlyclark/GLOBAL,2026-09-16,175,0,0
 KMB,,workday,wd1/kimberlyclark/GLOBAL,2026-09-17,180,0,0
@@ -12458,6 +12866,8 @@ KMB,,workday,wd1/kimberlyclark/GLOBAL,2026-11-26,137,0,0
 KMB,,workday,wd1/kimberlyclark/GLOBAL,2026-11-27,134,0,0
 KMB,,workday,wd1/kimberlyclark/GLOBAL,2026-11-28,135,0,0
 KMB,,workday,wd1/kimberlyclark/GLOBAL,2026-11-29,135,0,0
+KMB,,workday,wd1/kimberlyclark/GLOBAL,2026-11-30,132,0,0
+KMB,,workday,wd1/kimberlyclark/GLOBAL,2026-12-01,132,0,0
 KO,,workday,wd1/coke/coca-cola-careers,2026-09-15,188,0,0
 KO,,workday,wd1/coke/coca-cola-careers,2026-09-16,205,0,0
 KO,,workday,wd1/coke/coca-cola-careers,2026-09-17,210,0,0
@@ -12530,6 +12940,8 @@ KO,,workday,wd1/coke/coca-cola-careers,2026-11-26,183,0,0
 KO,,workday,wd1/coke/coca-cola-careers,2026-11-27,173,0,0
 KO,,workday,wd1/coke/coca-cola-careers,2026-11-28,156,0,0
 KO,,workday,wd1/coke/coca-cola-careers,2026-11-29,153,0,0
+KO,,workday,wd1/coke/coca-cola-careers,2026-11-30,137,0,0
+KO,,workday,wd1/coke/coca-cola-careers,2026-12-01,137,0,0
 KR,,oracle,eluq.fa.us2.oraclecloud.com/CX_2001,2026-10-31,10000,0,0
 KR,,oracle,eluq.fa.us2.oraclecloud.com/CX_2001,2026-11-01,10000,0,0
 KR,,oracle,eluq.fa.us2.oraclecloud.com/CX_2001,2026-11-02,10000,0,0
@@ -12558,6 +12970,8 @@ KR,,oracle,eluq.fa.us2.oraclecloud.com/CX_2001,2026-11-26,10000,0,0
 KR,,oracle,eluq.fa.us2.oraclecloud.com/CX_2001,2026-11-27,10000,0,0
 KR,,oracle,eluq.fa.us2.oraclecloud.com/CX_2001,2026-11-28,10000,0,0
 KR,,oracle,eluq.fa.us2.oraclecloud.com/CX_2001,2026-11-29,10000,0,0
+KR,,oracle,eluq.fa.us2.oraclecloud.com/CX_2001,2026-11-30,9997,0,0
+KR,,oracle,eluq.fa.us2.oraclecloud.com/CX_2001,2026-12-01,9998,0,0
 L,,workday,wd1/loewscorp/loewscorp,2026-09-15,2,0,0
 L,,workday,wd1/loewscorp/loewscorp,2026-09-16,2,0,0
 L,,workday,wd1/loewscorp/loewscorp,2026-09-17,2,0,0
@@ -12630,6 +13044,8 @@ L,,workday,wd1/loewscorp/loewscorp,2026-11-26,2,0,0
 L,,workday,wd1/loewscorp/loewscorp,2026-11-27,2,0,0
 L,,workday,wd1/loewscorp/loewscorp,2026-11-28,2,0,0
 L,,workday,wd1/loewscorp/loewscorp,2026-11-29,2,0,0
+L,,workday,wd1/loewscorp/loewscorp,2026-11-30,2,0,0
+L,,workday,wd1/loewscorp/loewscorp,2026-12-01,2,0,0
 L,subsidiary,workday,wd5/loewshotels/loewshotels,2026-09-15,293,0,0
 L,subsidiary,workday,wd5/loewshotels/loewshotels,2026-09-16,288,0,0
 L,subsidiary,workday,wd5/loewshotels/loewshotels,2026-09-17,282,0,0
@@ -12702,6 +13118,8 @@ L,subsidiary,workday,wd5/loewshotels/loewshotels,2026-11-26,282,0,0
 L,subsidiary,workday,wd5/loewshotels/loewshotels,2026-11-27,281,0,0
 L,subsidiary,workday,wd5/loewshotels/loewshotels,2026-11-28,282,0,0
 L,subsidiary,workday,wd5/loewshotels/loewshotels,2026-11-29,281,0,0
+L,subsidiary,workday,wd5/loewshotels/loewshotels,2026-11-30,280,0,0
+L,subsidiary,workday,wd5/loewshotels/loewshotels,2026-12-01,278,0,0
 LDOS,,workday,wd5/leidos/External,2026-09-15,1999,0,1
 LDOS,,workday,wd5/leidos/External,2026-09-16,1998,0,1
 LDOS,,workday,wd5/leidos/External,2026-09-17,1999,0,1
@@ -12774,6 +13192,8 @@ LDOS,,workday,wd5/leidos/External,2026-11-26,2257,0,0
 LDOS,,workday,wd5/leidos/External,2026-11-27,2260,0,0
 LDOS,,workday,wd5/leidos/External,2026-11-28,2259,0,0
 LDOS,,workday,wd5/leidos/External,2026-11-29,2259,0,0
+LDOS,,workday,wd5/leidos/External,2026-11-30,2259,0,0
+LDOS,,workday,wd5/leidos/External,2026-12-01,2254,0,0
 LEN,,workday,wd1/lennar/Lennar_Jobs,2026-09-15,324,0,0
 LEN,,workday,wd1/lennar/Lennar_Jobs,2026-09-16,319,0,0
 LEN,,workday,wd1/lennar/Lennar_Jobs,2026-09-17,318,0,0
@@ -12846,6 +13266,8 @@ LEN,,workday,wd1/lennar/Lennar_Jobs,2026-11-26,206,0,0
 LEN,,workday,wd1/lennar/Lennar_Jobs,2026-11-27,206,0,0
 LEN,,workday,wd1/lennar/Lennar_Jobs,2026-11-28,206,0,0
 LEN,,workday,wd1/lennar/Lennar_Jobs,2026-11-29,206,0,0
+LEN,,workday,wd1/lennar/Lennar_Jobs,2026-11-30,206,0,0
+LEN,,workday,wd1/lennar/Lennar_Jobs,2026-12-01,202,0,0
 LH,,workday,wd1/labcorp/External,2026-09-15,1814,0,0
 LH,,workday,wd1/labcorp/External,2026-09-16,1856,0,0
 LH,,workday,wd1/labcorp/External,2026-09-17,1839,0,0
@@ -12918,6 +13340,8 @@ LH,,workday,wd1/labcorp/External,2026-11-26,1683,0,0
 LH,,workday,wd1/labcorp/External,2026-11-27,1650,0,0
 LH,,workday,wd1/labcorp/External,2026-11-28,1643,0,0
 LH,,workday,wd1/labcorp/External,2026-11-29,1643,0,0
+LH,,workday,wd1/labcorp/External,2026-11-30,1605,0,0
+LH,,workday,wd1/labcorp/External,2026-12-01,1577,0,0
 LITE,,workday,wd5/lumentum/LITE,2026-10-02,256,0,0
 LITE,,workday,wd5/lumentum/LITE,2026-10-03,257,0,0
 LITE,,workday,wd5/lumentum/LITE,2026-10-04,257,0,0
@@ -12974,6 +13398,8 @@ LITE,,workday,wd5/lumentum/LITE,2026-11-26,281,0,0
 LITE,,workday,wd5/lumentum/LITE,2026-11-27,280,0,0
 LITE,,workday,wd5/lumentum/LITE,2026-11-28,279,0,0
 LITE,,workday,wd5/lumentum/LITE,2026-11-29,279,0,0
+LITE,,workday,wd5/lumentum/LITE,2026-11-30,280,0,0
+LITE,,workday,wd5/lumentum/LITE,2026-12-01,280,0,0
 LLY,,workday,wd115/lilly/LLY,2026-09-15,659,0,0
 LLY,,workday,wd115/lilly/LLY,2026-09-16,678,0,0
 LLY,,workday,wd115/lilly/LLY,2026-09-17,675,0,0
@@ -13046,6 +13472,8 @@ LLY,,workday,wd115/lilly/LLY,2026-11-26,699,0,0
 LLY,,workday,wd115/lilly/LLY,2026-11-27,690,0,0
 LLY,,workday,wd115/lilly/LLY,2026-11-28,692,0,0
 LLY,,workday,wd115/lilly/LLY,2026-11-29,692,0,0
+LLY,,workday,wd115/lilly/LLY,2026-11-30,668,0,0
+LLY,,workday,wd115/lilly/LLY,2026-12-01,672,0,0
 LNT,,workday,wd1/alliantenergy/alliant,2026-09-15,41,0,0
 LNT,,workday,wd1/alliantenergy/alliant,2026-09-16,41,0,0
 LNT,,workday,wd1/alliantenergy/alliant,2026-09-17,45,0,0
@@ -13118,6 +13546,8 @@ LNT,,workday,wd1/alliantenergy/alliant,2026-11-26,17,0,0
 LNT,,workday,wd1/alliantenergy/alliant,2026-11-27,17,0,0
 LNT,,workday,wd1/alliantenergy/alliant,2026-11-28,17,0,0
 LNT,,workday,wd1/alliantenergy/alliant,2026-11-29,13,0,0
+LNT,,workday,wd1/alliantenergy/alliant,2026-11-30,13,0,0
+LNT,,workday,wd1/alliantenergy/alliant,2026-12-01,13,0,0
 LOW,,workday,wd5/lowes/lws_external_cs,2026-09-15,10019,0,0
 LOW,,workday,wd5/lowes/lws_external_cs,2026-09-16,10014,0,0
 LOW,,workday,wd5/lowes/lws_external_cs,2026-09-17,10014,0,0
@@ -13190,6 +13620,8 @@ LOW,,workday,wd5/lowes/lws_external_cs,2026-11-26,12788,0,0
 LOW,,workday,wd5/lowes/lws_external_cs,2026-11-27,12722,0,0
 LOW,,workday,wd5/lowes/lws_external_cs,2026-11-28,12682,0,0
 LOW,,workday,wd5/lowes/lws_external_cs,2026-11-29,,1,0
+LOW,,workday,wd5/lowes/lws_external_cs,2026-11-30,12646,0,0
+LOW,,workday,wd5/lowes/lws_external_cs,2026-12-01,10017,0,0
 LUV,,phenom,careers.southwestair.com/us/en,2026-10-04,52,0,0
 LUV,,phenom,careers.southwestair.com/us/en,2026-10-05,49,0,0
 LUV,,phenom,careers.southwestair.com/us/en,2026-10-06,57,0,0
@@ -13244,6 +13676,8 @@ LUV,,phenom,careers.southwestair.com/us/en,2026-11-26,19,0,0
 LUV,,phenom,careers.southwestair.com/us/en,2026-11-27,20,0,0
 LUV,,phenom,careers.southwestair.com/us/en,2026-11-28,15,0,0
 LUV,,phenom,careers.southwestair.com/us/en,2026-11-29,15,0,0
+LUV,,phenom,careers.southwestair.com/us/en,2026-11-30,10,0,0
+LUV,,phenom,careers.southwestair.com/us/en,2026-12-01,23,0,0
 LVS,subsidiary,workday,wd102/marinabaysands/External,2026-09-15,349,0,0
 LVS,subsidiary,workday,wd102/marinabaysands/External,2026-09-16,351,0,0
 LVS,subsidiary,workday,wd102/marinabaysands/External,2026-09-17,352,0,0
@@ -13316,6 +13750,8 @@ LVS,subsidiary,workday,wd102/marinabaysands/External,2026-11-26,338,0,0
 LVS,subsidiary,workday,wd102/marinabaysands/External,2026-11-27,339,0,0
 LVS,subsidiary,workday,wd102/marinabaysands/External,2026-11-28,339,0,0
 LVS,subsidiary,workday,wd102/marinabaysands/External,2026-11-29,339,0,0
+LVS,subsidiary,workday,wd102/marinabaysands/External,2026-11-30,340,0,0
+LVS,subsidiary,workday,wd102/marinabaysands/External,2026-12-01,340,0,0
 LYV,,workday,wd503/livenation/LNExternalSite,2026-10-02,1425,0,0
 LYV,,workday,wd503/livenation/LNExternalSite,2026-10-03,1424,0,0
 LYV,,workday,wd503/livenation/LNExternalSite,2026-10-04,1423,0,0
@@ -13372,6 +13808,8 @@ LYV,,workday,wd503/livenation/LNExternalSite,2026-11-26,1131,0,0
 LYV,,workday,wd503/livenation/LNExternalSite,2026-11-27,1131,0,0
 LYV,,workday,wd503/livenation/LNExternalSite,2026-11-28,1131,0,0
 LYV,,workday,wd503/livenation/LNExternalSite,2026-11-29,1131,0,0
+LYV,,workday,wd503/livenation/LNExternalSite,2026-11-30,1141,0,0
+LYV,,workday,wd503/livenation/LNExternalSite,2026-12-01,1154,0,0
 MA,,workday,wd1/mastercard/CorporateCareers,2026-09-15,1065,0,0
 MA,,workday,wd1/mastercard/CorporateCareers,2026-09-16,1072,0,0
 MA,,workday,wd1/mastercard/CorporateCareers,2026-09-17,1063,0,0
@@ -13444,6 +13882,8 @@ MA,,workday,wd1/mastercard/CorporateCareers,2026-11-26,709,0,0
 MA,,workday,wd1/mastercard/CorporateCareers,2026-11-27,677,0,0
 MA,,workday,wd1/mastercard/CorporateCareers,2026-11-28,652,0,0
 MA,,workday,wd1/mastercard/CorporateCareers,2026-11-29,649,0,0
+MA,,workday,wd1/mastercard/CorporateCareers,2026-11-30,615,0,0
+MA,,workday,wd1/mastercard/CorporateCareers,2026-12-01,517,0,0
 MAS,,workday,wd1/masco/Masco,2026-10-02,176,0,0
 MAS,,workday,wd1/masco/Masco,2026-10-03,178,0,0
 MAS,,workday,wd1/masco/Masco,2026-10-04,178,0,0
@@ -13500,6 +13940,8 @@ MAS,,workday,wd1/masco/Masco,2026-11-26,149,0,0
 MAS,,workday,wd1/masco/Masco,2026-11-27,147,0,0
 MAS,,workday,wd1/masco/Masco,2026-11-28,145,0,0
 MAS,,workday,wd1/masco/Masco,2026-11-29,145,0,0
+MAS,,workday,wd1/masco/Masco,2026-11-30,145,0,0
+MAS,,workday,wd1/masco/Masco,2026-12-01,147,0,0
 MCD,,successfactors,jobs.mcdonalds.com,2026-10-04,207,0,0
 MCD,,successfactors,jobs.mcdonalds.com,2026-10-05,207,0,0
 MCD,,successfactors,jobs.mcdonalds.com,2026-10-06,205,0,0
@@ -13554,6 +13996,8 @@ MCD,,successfactors,jobs.mcdonalds.com,2026-11-26,212,0,0
 MCD,,successfactors,jobs.mcdonalds.com,2026-11-27,206,0,0
 MCD,,successfactors,jobs.mcdonalds.com,2026-11-28,204,0,0
 MCD,,successfactors,jobs.mcdonalds.com,2026-11-29,203,0,0
+MCD,,successfactors,jobs.mcdonalds.com,2026-11-30,203,0,0
+MCD,,successfactors,jobs.mcdonalds.com,2026-12-01,199,0,0
 MCHP,,workday,wd5/microchiphr/external,2026-10-09,495,0,0
 MCHP,,workday,wd5/microchiphr/external,2026-10-10,496,0,0
 MCHP,,workday,wd5/microchiphr/external,2026-10-11,495,0,0
@@ -13604,6 +14048,8 @@ MCHP,,workday,wd5/microchiphr/external,2026-11-26,516,0,0
 MCHP,,workday,wd5/microchiphr/external,2026-11-27,515,0,0
 MCHP,,workday,wd5/microchiphr/external,2026-11-28,515,0,0
 MCHP,,workday,wd5/microchiphr/external,2026-11-29,515,0,0
+MCHP,,workday,wd5/microchiphr/external,2026-11-30,507,0,0
+MCHP,,workday,wd5/microchiphr/external,2026-12-01,504,0,0
 MCK,,workday,wd3/mckesson/External_Careers,2026-09-15,484,0,0
 MCK,,workday,wd3/mckesson/External_Careers,2026-09-16,489,0,0
 MCK,,workday,wd3/mckesson/External_Careers,2026-09-17,503,0,0
@@ -13676,6 +14122,8 @@ MCK,,workday,wd3/mckesson/External_Careers,2026-11-26,695,0,0
 MCK,,workday,wd3/mckesson/External_Careers,2026-11-27,693,0,0
 MCK,,workday,wd3/mckesson/External_Careers,2026-11-28,693,0,0
 MCK,,workday,wd3/mckesson/External_Careers,2026-11-29,,1,0
+MCK,,workday,wd3/mckesson/External_Careers,2026-11-30,687,0,0
+MCK,,workday,wd3/mckesson/External_Careers,2026-12-01,671,0,0
 MDLZ,,workday,wd3/mdlz/External,2026-10-02,1267,0,0
 MDLZ,,workday,wd3/mdlz/External,2026-10-03,1246,0,0
 MDLZ,,workday,wd3/mdlz/External,2026-10-04,1238,0,0
@@ -13732,6 +14180,8 @@ MDLZ,,workday,wd3/mdlz/External,2026-11-26,1428,0,0
 MDLZ,,workday,wd3/mdlz/External,2026-11-27,1406,0,0
 MDLZ,,workday,wd3/mdlz/External,2026-11-28,1404,0,0
 MDLZ,,workday,wd3/mdlz/External,2026-11-29,,1,0
+MDLZ,,workday,wd3/mdlz/External,2026-11-30,1350,0,0
+MDLZ,,workday,wd3/mdlz/External,2026-12-01,1349,0,0
 MDT,,workday,wd1/medtronic/MedtronicCareers,2026-09-15,1090,0,0
 MDT,,workday,wd1/medtronic/MedtronicCareers,2026-09-16,1138,0,0
 MDT,,workday,wd1/medtronic/MedtronicCareers,2026-09-17,1150,0,0
@@ -13804,6 +14254,8 @@ MDT,,workday,wd1/medtronic/MedtronicCareers,2026-11-26,895,0,0
 MDT,,workday,wd1/medtronic/MedtronicCareers,2026-11-27,867,0,0
 MDT,,workday,wd1/medtronic/MedtronicCareers,2026-11-28,846,0,0
 MDT,,workday,wd1/medtronic/MedtronicCareers,2026-11-29,838,0,0
+MDT,,workday,wd1/medtronic/MedtronicCareers,2026-11-30,741,0,0
+MDT,,workday,wd1/medtronic/MedtronicCareers,2026-12-01,781,0,0
 MET,subsidiary,lever,metlife,2026-08-29,39,0,0
 MET,subsidiary,lever,metlife,2026-08-30,39,0,0
 MET,subsidiary,lever,metlife,2026-08-31,39,0,0
@@ -13891,6 +14343,8 @@ MET,subsidiary,lever,metlife,2026-11-26,,1,0
 MET,subsidiary,lever,metlife,2026-11-27,,1,0
 MET,subsidiary,lever,metlife,2026-11-28,,1,0
 MET,subsidiary,lever,metlife,2026-11-29,,1,0
+MET,subsidiary,lever,metlife,2026-11-30,,1,0
+MET,subsidiary,lever,metlife,2026-12-01,,1,0
 MGM,,workday,wd5/mgmresorts/MGMCareers,2026-10-02,442,0,0
 MGM,,workday,wd5/mgmresorts/MGMCareers,2026-10-03,440,0,0
 MGM,,workday,wd5/mgmresorts/MGMCareers,2026-10-04,442,0,0
@@ -13947,6 +14401,8 @@ MGM,,workday,wd5/mgmresorts/MGMCareers,2026-11-26,506,0,0
 MGM,,workday,wd5/mgmresorts/MGMCareers,2026-11-27,503,0,0
 MGM,,workday,wd5/mgmresorts/MGMCareers,2026-11-28,498,0,0
 MGM,,workday,wd5/mgmresorts/MGMCareers,2026-11-29,499,0,0
+MGM,,workday,wd5/mgmresorts/MGMCareers,2026-11-30,501,0,0
+MGM,,workday,wd5/mgmresorts/MGMCareers,2026-12-01,496,0,0
 MMM,,workday,wd1/3m/Search,2026-09-15,689,0,0
 MMM,,workday,wd1/3m/Search,2026-09-16,681,0,0
 MMM,,workday,wd1/3m/Search,2026-09-17,687,0,0
@@ -14019,6 +14475,8 @@ MMM,,workday,wd1/3m/Search,2026-11-26,807,0,0
 MMM,,workday,wd1/3m/Search,2026-11-27,801,0,0
 MMM,,workday,wd1/3m/Search,2026-11-28,802,0,0
 MMM,,workday,wd1/3m/Search,2026-11-29,802,0,0
+MMM,,workday,wd1/3m/Search,2026-11-30,797,0,0
+MMM,,workday,wd1/3m/Search,2026-12-01,795,0,0
 MNST,,greenhouse,monsterenergy,2026-09-15,136,0,0
 MNST,,greenhouse,monsterenergy,2026-09-16,138,0,0
 MNST,,greenhouse,monsterenergy,2026-09-17,138,0,0
@@ -14091,6 +14549,8 @@ MNST,,greenhouse,monsterenergy,2026-11-26,168,0,0
 MNST,,greenhouse,monsterenergy,2026-11-27,168,0,0
 MNST,,greenhouse,monsterenergy,2026-11-28,168,0,0
 MNST,,greenhouse,monsterenergy,2026-11-29,168,0,0
+MNST,,greenhouse,monsterenergy,2026-11-30,168,0,0
+MNST,,greenhouse,monsterenergy,2026-12-01,158,0,0
 MOS,,workday,wd5/mosaic/mosaic,2026-09-15,119,0,0
 MOS,,workday,wd5/mosaic/mosaic,2026-09-16,121,0,0
 MOS,,workday,wd5/mosaic/mosaic,2026-09-17,121,0,0
@@ -14163,6 +14623,8 @@ MOS,,workday,wd5/mosaic/mosaic,2026-11-26,90,0,0
 MOS,,workday,wd5/mosaic/mosaic,2026-11-27,93,0,0
 MOS,,workday,wd5/mosaic/mosaic,2026-11-28,94,0,0
 MOS,,workday,wd5/mosaic/mosaic,2026-11-29,94,0,0
+MOS,,workday,wd5/mosaic/mosaic,2026-11-30,94,0,0
+MOS,,workday,wd5/mosaic/mosaic,2026-12-01,95,0,0
 MPC,,workday,wd1/mpc/MPCCareers,2026-09-15,126,0,0
 MPC,,workday,wd1/mpc/MPCCareers,2026-09-16,132,0,0
 MPC,,workday,wd1/mpc/MPCCareers,2026-09-17,130,0,0
@@ -14235,6 +14697,8 @@ MPC,,workday,wd1/mpc/MPCCareers,2026-11-26,104,0,0
 MPC,,workday,wd1/mpc/MPCCareers,2026-11-27,104,0,0
 MPC,,workday,wd1/mpc/MPCCareers,2026-11-28,100,0,0
 MPC,,workday,wd1/mpc/MPCCareers,2026-11-29,100,0,0
+MPC,,workday,wd1/mpc/MPCCareers,2026-11-30,92,0,0
+MPC,,workday,wd1/mpc/MPCCareers,2026-12-01,98,0,0
 MPWR,,workday,wd12/monolithicpower/MPS_Careers,2026-09-15,247,0,0
 MPWR,,workday,wd12/monolithicpower/MPS_Careers,2026-09-16,249,0,0
 MPWR,,workday,wd12/monolithicpower/MPS_Careers,2026-09-17,250,0,0
@@ -14307,6 +14771,8 @@ MPWR,,workday,wd12/monolithicpower/MPS_Careers,2026-11-26,245,0,0
 MPWR,,workday,wd12/monolithicpower/MPS_Careers,2026-11-27,251,0,0
 MPWR,,workday,wd12/monolithicpower/MPS_Careers,2026-11-28,249,0,0
 MPWR,,workday,wd12/monolithicpower/MPS_Careers,2026-11-29,,1,0
+MPWR,,workday,wd12/monolithicpower/MPS_Careers,2026-11-30,249,0,0
+MPWR,,workday,wd12/monolithicpower/MPS_Careers,2026-12-01,251,0,0
 MRK,,workday,wd5/msd/SearchJobs,2026-09-15,1177,0,0
 MRK,,workday,wd5/msd/SearchJobs,2026-09-16,1114,0,0
 MRK,,workday,wd5/msd/SearchJobs,2026-09-17,1107,0,0
@@ -14379,6 +14845,8 @@ MRK,,workday,wd5/msd/SearchJobs,2026-11-26,821,0,0
 MRK,,workday,wd5/msd/SearchJobs,2026-11-27,793,0,0
 MRK,,workday,wd5/msd/SearchJobs,2026-11-28,779,0,0
 MRK,,workday,wd5/msd/SearchJobs,2026-11-29,765,0,0
+MRK,,workday,wd5/msd/SearchJobs,2026-11-30,668,0,0
+MRK,,workday,wd5/msd/SearchJobs,2026-12-01,690,0,0
 MRNA,,workday,wd1/modernatx/M_tx,2026-09-15,189,0,0
 MRNA,,workday,wd1/modernatx/M_tx,2026-09-16,183,0,0
 MRNA,,workday,wd1/modernatx/M_tx,2026-09-17,193,0,0
@@ -14451,6 +14919,8 @@ MRNA,,workday,wd1/modernatx/M_tx,2026-11-26,235,0,0
 MRNA,,workday,wd1/modernatx/M_tx,2026-11-27,235,0,0
 MRNA,,workday,wd1/modernatx/M_tx,2026-11-28,236,0,0
 MRNA,,workday,wd1/modernatx/M_tx,2026-11-29,240,0,0
+MRNA,,workday,wd1/modernatx/M_tx,2026-11-30,240,0,0
+MRNA,,workday,wd1/modernatx/M_tx,2026-12-01,239,0,0
 MRSH,,workday,wd1/mmc/mmc,2026-09-15,1973,0,0
 MRSH,,workday,wd1/mmc/mmc,2026-09-16,1980,0,0
 MRSH,,workday,wd1/mmc/mmc,2026-09-17,1981,0,0
@@ -14523,6 +14993,8 @@ MRSH,,workday,wd1/mmc/mmc,2026-11-26,2007,0,0
 MRSH,,workday,wd1/mmc/mmc,2026-11-27,1986,0,0
 MRSH,,workday,wd1/mmc/mmc,2026-11-28,1983,0,0
 MRSH,,workday,wd1/mmc/mmc,2026-11-29,1980,0,0
+MRSH,,workday,wd1/mmc/mmc,2026-11-30,1962,0,0
+MRSH,,workday,wd1/mmc/mmc,2026-12-01,1965,0,0
 MRVL,,workday,wd1/marvell/MarvellCareers,2026-09-15,179,0,0
 MRVL,,workday,wd1/marvell/MarvellCareers,2026-09-16,194,0,0
 MRVL,,workday,wd1/marvell/MarvellCareers,2026-09-17,196,0,0
@@ -14595,6 +15067,8 @@ MRVL,,workday,wd1/marvell/MarvellCareers,2026-11-26,426,0,0
 MRVL,,workday,wd1/marvell/MarvellCareers,2026-11-27,421,0,0
 MRVL,,workday,wd1/marvell/MarvellCareers,2026-11-28,422,0,0
 MRVL,,workday,wd1/marvell/MarvellCareers,2026-11-29,422,0,0
+MRVL,,workday,wd1/marvell/MarvellCareers,2026-11-30,421,0,0
+MRVL,,workday,wd1/marvell/MarvellCareers,2026-12-01,421,0,0
 MS,,workday,wd5/ms/External,2026-09-15,1291,0,0
 MS,,workday,wd5/ms/External,2026-09-16,1334,0,0
 MS,,workday,wd5/ms/External,2026-09-17,1332,0,0
@@ -14667,6 +15141,8 @@ MS,,workday,wd5/ms/External,2026-11-26,1127,0,0
 MS,,workday,wd5/ms/External,2026-11-27,1111,0,0
 MS,,workday,wd5/ms/External,2026-11-28,1096,0,0
 MS,,workday,wd5/ms/External,2026-11-29,1095,0,0
+MS,,workday,wd5/ms/External,2026-11-30,1092,0,0
+MS,,workday,wd5/ms/External,2026-12-01,1097,0,0
 MSFT,subsidiary,workday,wd1/xboxgaming/Blizzard_External_Careers,2026-09-15,49,0,0
 MSFT,subsidiary,workday,wd1/xboxgaming/Blizzard_External_Careers,2026-09-16,46,0,0
 MSFT,subsidiary,workday,wd1/xboxgaming/Blizzard_External_Careers,2026-09-17,45,0,0
@@ -14739,6 +15215,8 @@ MSFT,subsidiary,workday,wd1/xboxgaming/Blizzard_External_Careers,2026-11-26,44,0
 MSFT,subsidiary,workday,wd1/xboxgaming/Blizzard_External_Careers,2026-11-27,44,0,0
 MSFT,subsidiary,workday,wd1/xboxgaming/Blizzard_External_Careers,2026-11-28,44,0,0
 MSFT,subsidiary,workday,wd1/xboxgaming/Blizzard_External_Careers,2026-11-29,44,0,0
+MSFT,subsidiary,workday,wd1/xboxgaming/Blizzard_External_Careers,2026-11-30,44,0,0
+MSFT,subsidiary,workday,wd1/xboxgaming/Blizzard_External_Careers,2026-12-01,49,0,0
 MSI,,workday,wd5/motorolasolutions/Careers,2026-09-15,868,0,0
 MSI,,workday,wd5/motorolasolutions/Careers,2026-09-16,860,0,0
 MSI,,workday,wd5/motorolasolutions/Careers,2026-09-17,867,0,0
@@ -14811,6 +15289,8 @@ MSI,,workday,wd5/motorolasolutions/Careers,2026-11-26,866,0,0
 MSI,,workday,wd5/motorolasolutions/Careers,2026-11-27,872,0,0
 MSI,,workday,wd5/motorolasolutions/Careers,2026-11-28,870,0,0
 MSI,,workday,wd5/motorolasolutions/Careers,2026-11-29,869,0,0
+MSI,,workday,wd5/motorolasolutions/Careers,2026-11-30,866,0,0
+MSI,,workday,wd5/motorolasolutions/Careers,2026-12-01,864,0,0
 MTB,,workday,wd5/mtb/MTB,2026-09-15,879,0,0
 MTB,,workday,wd5/mtb/MTB,2026-09-16,876,0,0
 MTB,,workday,wd5/mtb/MTB,2026-09-17,863,0,0
@@ -14883,6 +15363,8 @@ MTB,,workday,wd5/mtb/MTB,2026-11-26,733,0,0
 MTB,,workday,wd5/mtb/MTB,2026-11-27,732,0,0
 MTB,,workday,wd5/mtb/MTB,2026-11-28,723,0,0
 MTB,,workday,wd5/mtb/MTB,2026-11-29,723,0,0
+MTB,,workday,wd5/mtb/MTB,2026-11-30,724,0,0
+MTB,,workday,wd5/mtb/MTB,2026-12-01,740,0,0
 MU,,workday,wd1/micron/External,2026-09-15,2998,0,0
 MU,,workday,wd1/micron/External,2026-09-16,3032,0,0
 MU,,workday,wd1/micron/External,2026-09-17,3042,0,0
@@ -14955,6 +15437,8 @@ MU,,workday,wd1/micron/External,2026-11-26,2909,0,0
 MU,,workday,wd1/micron/External,2026-11-27,2924,0,0
 MU,,workday,wd1/micron/External,2026-11-28,2922,0,0
 MU,,workday,wd1/micron/External,2026-11-29,2922,0,0
+MU,,workday,wd1/micron/External,2026-11-30,2915,0,0
+MU,,workday,wd1/micron/External,2026-12-01,2907,0,0
 NCLH,,workday,wd108/nclh/NCL_Shoreside_Careers,2026-10-09,95,0,0
 NCLH,,workday,wd108/nclh/NCL_Shoreside_Careers,2026-10-10,95,0,0
 NCLH,,workday,wd108/nclh/NCL_Shoreside_Careers,2026-10-11,95,0,0
@@ -15005,6 +15489,8 @@ NCLH,,workday,wd108/nclh/NCL_Shoreside_Careers,2026-11-26,102,0,0
 NCLH,,workday,wd108/nclh/NCL_Shoreside_Careers,2026-11-27,102,0,0
 NCLH,,workday,wd108/nclh/NCL_Shoreside_Careers,2026-11-28,102,0,0
 NCLH,,workday,wd108/nclh/NCL_Shoreside_Careers,2026-11-29,102,0,0
+NCLH,,workday,wd108/nclh/NCL_Shoreside_Careers,2026-11-30,102,0,0
+NCLH,,workday,wd108/nclh/NCL_Shoreside_Careers,2026-12-01,101,0,0
 NCLH,,workday,wd108/nclh/nclh_careers,2026-10-09,17,0,0
 NCLH,,workday,wd108/nclh/nclh_careers,2026-10-10,18,0,0
 NCLH,,workday,wd108/nclh/nclh_careers,2026-10-11,17,0,0
@@ -15055,6 +15541,8 @@ NCLH,,workday,wd108/nclh/nclh_careers,2026-11-26,12,0,0
 NCLH,,workday,wd108/nclh/nclh_careers,2026-11-27,11,0,0
 NCLH,,workday,wd108/nclh/nclh_careers,2026-11-28,11,0,0
 NCLH,,workday,wd108/nclh/nclh_careers,2026-11-29,11,0,0
+NCLH,,workday,wd108/nclh/nclh_careers,2026-11-30,11,0,0
+NCLH,,workday,wd108/nclh/nclh_careers,2026-12-01,9,0,0
 NDAQ,,workday,wd1/nasdaq/Global_External_Site,2026-09-15,173,0,0
 NDAQ,,workday,wd1/nasdaq/Global_External_Site,2026-09-16,180,0,0
 NDAQ,,workday,wd1/nasdaq/Global_External_Site,2026-09-17,186,0,0
@@ -15127,6 +15615,8 @@ NDAQ,,workday,wd1/nasdaq/Global_External_Site,2026-11-26,171,0,0
 NDAQ,,workday,wd1/nasdaq/Global_External_Site,2026-11-27,167,0,0
 NDAQ,,workday,wd1/nasdaq/Global_External_Site,2026-11-28,167,0,0
 NDAQ,,workday,wd1/nasdaq/Global_External_Site,2026-11-29,167,0,0
+NDAQ,,workday,wd1/nasdaq/Global_External_Site,2026-11-30,164,0,0
+NDAQ,,workday,wd1/nasdaq/Global_External_Site,2026-12-01,162,0,0
 NDSN,,workday,wd501/nordsonhcm/nordsoncareers,2026-10-02,256,0,0
 NDSN,,workday,wd501/nordsonhcm/nordsoncareers,2026-10-03,250,0,0
 NDSN,,workday,wd501/nordsonhcm/nordsoncareers,2026-10-04,250,0,0
@@ -15183,6 +15673,8 @@ NDSN,,workday,wd501/nordsonhcm/nordsoncareers,2026-11-26,223,0,0
 NDSN,,workday,wd501/nordsonhcm/nordsoncareers,2026-11-27,224,0,0
 NDSN,,workday,wd501/nordsonhcm/nordsoncareers,2026-11-28,225,0,0
 NDSN,,workday,wd501/nordsonhcm/nordsoncareers,2026-11-29,225,0,0
+NDSN,,workday,wd501/nordsonhcm/nordsoncareers,2026-11-30,223,0,0
+NDSN,,workday,wd501/nordsonhcm/nordsoncareers,2026-12-01,228,0,0
 NEM,,phenom,jobs.newmont.com/us/en,2026-10-04,96,0,0
 NEM,,phenom,jobs.newmont.com/us/en,2026-10-05,90,0,0
 NEM,,phenom,jobs.newmont.com/us/en,2026-10-06,81,0,0
@@ -15237,6 +15729,8 @@ NEM,,phenom,jobs.newmont.com/us/en,2026-11-26,96,0,0
 NEM,,phenom,jobs.newmont.com/us/en,2026-11-27,95,0,0
 NEM,,phenom,jobs.newmont.com/us/en,2026-11-28,93,0,0
 NEM,,phenom,jobs.newmont.com/us/en,2026-11-29,92,0,0
+NEM,,phenom,jobs.newmont.com/us/en,2026-11-30,91,0,0
+NEM,,phenom,jobs.newmont.com/us/en,2026-12-01,84,0,0
 NFLX,,eightfold,netflix.eightfold.ai/netflix.com/v2,2026-10-03,471,0,0
 NFLX,,eightfold,netflix.eightfold.ai/netflix.com/v2,2026-10-04,471,0,0
 NFLX,,eightfold,netflix.eightfold.ai/netflix.com/v2,2026-10-05,470,0,0
@@ -15292,6 +15786,8 @@ NFLX,,eightfold,netflix.eightfold.ai/netflix.com/v2,2026-11-26,448,0,0
 NFLX,,eightfold,netflix.eightfold.ai/netflix.com/v2,2026-11-27,,1,0
 NFLX,,eightfold,netflix.eightfold.ai/netflix.com/v2,2026-11-28,451,0,0
 NFLX,,eightfold,netflix.eightfold.ai/netflix.com/v2,2026-11-29,450,0,0
+NFLX,,eightfold,netflix.eightfold.ai/netflix.com/v2,2026-11-30,447,0,0
+NFLX,,eightfold,netflix.eightfold.ai/netflix.com/v2,2026-12-01,456,0,0
 NI,,workday,wd1/nisource/NiSource,2026-10-02,77,0,0
 NI,,workday,wd1/nisource/NiSource,2026-10-03,47,0,0
 NI,,workday,wd1/nisource/NiSource,2026-10-04,47,0,0
@@ -15348,6 +15844,8 @@ NI,,workday,wd1/nisource/NiSource,2026-11-26,34,0,0
 NI,,workday,wd1/nisource/NiSource,2026-11-27,34,0,0
 NI,,workday,wd1/nisource/NiSource,2026-11-28,34,0,0
 NI,,workday,wd1/nisource/NiSource,2026-11-29,33,0,0
+NI,,workday,wd1/nisource/NiSource,2026-11-30,28,0,0
+NI,,workday,wd1/nisource/NiSource,2026-12-01,31,0,0
 NKE,,workday,wd1/nike/nke,2026-10-02,811,0,0
 NKE,,workday,wd1/nike/nke,2026-10-03,817,0,0
 NKE,,workday,wd1/nike/nke,2026-10-04,811,0,0
@@ -15404,6 +15902,8 @@ NKE,,workday,wd1/nike/nke,2026-11-26,636,0,0
 NKE,,workday,wd1/nike/nke,2026-11-27,616,0,0
 NKE,,workday,wd1/nike/nke,2026-11-28,616,0,0
 NKE,,workday,wd1/nike/nke,2026-11-29,612,0,0
+NKE,,workday,wd1/nike/nke,2026-11-30,587,0,0
+NKE,,workday,wd1/nike/nke,2026-12-01,587,0,0
 NKE,,workday,wd1/nike/nke2,2026-10-02,419,0,0
 NKE,,workday,wd1/nike/nke2,2026-10-03,420,0,0
 NKE,,workday,wd1/nike/nke2,2026-10-04,421,0,0
@@ -15460,6 +15960,8 @@ NKE,,workday,wd1/nike/nke2,2026-11-26,403,0,0
 NKE,,workday,wd1/nike/nke2,2026-11-27,402,0,0
 NKE,,workday,wd1/nike/nke2,2026-11-28,402,0,0
 NKE,,workday,wd1/nike/nke2,2026-11-29,402,0,0
+NKE,,workday,wd1/nike/nke2,2026-11-30,399,0,0
+NKE,,workday,wd1/nike/nke2,2026-12-01,408,0,0
 NOC,,workday,wd1/ngc/Northrop_Grumman_External_Site,2026-09-15,,1,0
 NOC,,workday,wd1/ngc/Northrop_Grumman_External_Site,2026-09-16,3820,0,0
 NOC,,workday,wd1/ngc/Northrop_Grumman_External_Site,2026-09-17,3835,0,0
@@ -15532,6 +16034,8 @@ NOC,,workday,wd1/ngc/Northrop_Grumman_External_Site,2026-11-26,3721,0,0
 NOC,,workday,wd1/ngc/Northrop_Grumman_External_Site,2026-11-27,3710,0,0
 NOC,,workday,wd1/ngc/Northrop_Grumman_External_Site,2026-11-28,3698,0,0
 NOC,,workday,wd1/ngc/Northrop_Grumman_External_Site,2026-11-29,3683,0,0
+NOC,,workday,wd1/ngc/Northrop_Grumman_External_Site,2026-11-30,3640,0,0
+NOC,,workday,wd1/ngc/Northrop_Grumman_External_Site,2026-12-01,3606,0,0
 NRG,,successfactors,careers.nrgenergy.com,2026-10-29,248,0,0
 NRG,,successfactors,careers.nrgenergy.com,2026-10-30,245,0,0
 NRG,,successfactors,careers.nrgenergy.com,2026-10-31,244,0,0
@@ -15562,6 +16066,8 @@ NRG,,successfactors,careers.nrgenergy.com,2026-11-26,280,0,0
 NRG,,successfactors,careers.nrgenergy.com,2026-11-27,280,0,0
 NRG,,successfactors,careers.nrgenergy.com,2026-11-28,279,0,0
 NRG,,successfactors,careers.nrgenergy.com,2026-11-29,279,0,0
+NRG,,successfactors,careers.nrgenergy.com,2026-11-30,279,0,0
+NRG,,successfactors,careers.nrgenergy.com,2026-12-01,279,0,0
 NTAP,,eightfold,netapp.eightfold.ai/netapp.com/v2,2026-10-03,291,0,0
 NTAP,,eightfold,netapp.eightfold.ai/netapp.com/v2,2026-10-04,292,0,0
 NTAP,,eightfold,netapp.eightfold.ai/netapp.com/v2,2026-10-05,292,0,0
@@ -15617,6 +16123,8 @@ NTAP,,eightfold,netapp.eightfold.ai/netapp.com/v2,2026-11-26,341,0,0
 NTAP,,eightfold,netapp.eightfold.ai/netapp.com/v2,2026-11-27,344,0,0
 NTAP,,eightfold,netapp.eightfold.ai/netapp.com/v2,2026-11-28,345,0,0
 NTAP,,eightfold,netapp.eightfold.ai/netapp.com/v2,2026-11-29,347,0,0
+NTAP,,eightfold,netapp.eightfold.ai/netapp.com/v2,2026-11-30,343,0,0
+NTAP,,eightfold,netapp.eightfold.ai/netapp.com/v2,2026-12-01,344,0,0
 NTRS,,workday,wd1/ntrs/northerntrust,2026-10-02,588,0,0
 NTRS,,workday,wd1/ntrs/northerntrust,2026-10-03,574,0,0
 NTRS,,workday,wd1/ntrs/northerntrust,2026-10-04,575,0,0
@@ -15673,6 +16181,8 @@ NTRS,,workday,wd1/ntrs/northerntrust,2026-11-26,668,0,0
 NTRS,,workday,wd1/ntrs/northerntrust,2026-11-27,670,0,0
 NTRS,,workday,wd1/ntrs/northerntrust,2026-11-28,657,0,0
 NTRS,,workday,wd1/ntrs/northerntrust,2026-11-29,655,0,0
+NTRS,,workday,wd1/ntrs/northerntrust,2026-11-30,619,0,0
+NTRS,,workday,wd1/ntrs/northerntrust,2026-12-01,623,0,0
 NVDA,,workday,wd5/nvidia/NVIDIAExternalCareerSite,2026-09-15,2000,0,1
 NVDA,,workday,wd5/nvidia/NVIDIAExternalCareerSite,2026-09-16,2000,0,1
 NVDA,,workday,wd5/nvidia/NVIDIAExternalCareerSite,2026-09-17,2000,0,1
@@ -15745,6 +16255,8 @@ NVDA,,workday,wd5/nvidia/NVIDIAExternalCareerSite,2026-11-26,2628,0,0
 NVDA,,workday,wd5/nvidia/NVIDIAExternalCareerSite,2026-11-27,2637,0,0
 NVDA,,workday,wd5/nvidia/NVIDIAExternalCareerSite,2026-11-28,2634,0,0
 NVDA,,workday,wd5/nvidia/NVIDIAExternalCareerSite,2026-11-29,2626,0,0
+NVDA,,workday,wd5/nvidia/NVIDIAExternalCareerSite,2026-11-30,2000,0,1
+NVDA,,workday,wd5/nvidia/NVIDIAExternalCareerSite,2026-12-01,2640,0,0
 NWSA,subsidiary,workday,wd1/dowjones/New_York_Post_Careers,2026-09-15,47,0,0
 NWSA,subsidiary,workday,wd1/dowjones/New_York_Post_Careers,2026-09-16,46,0,0
 NWSA,subsidiary,workday,wd1/dowjones/New_York_Post_Careers,2026-09-17,46,0,0
@@ -15817,6 +16329,8 @@ NWSA,subsidiary,workday,wd1/dowjones/New_York_Post_Careers,2026-11-26,39,0,0
 NWSA,subsidiary,workday,wd1/dowjones/New_York_Post_Careers,2026-11-27,39,0,0
 NWSA,subsidiary,workday,wd1/dowjones/New_York_Post_Careers,2026-11-28,39,0,0
 NWSA,subsidiary,workday,wd1/dowjones/New_York_Post_Careers,2026-11-29,39,0,0
+NWSA,subsidiary,workday,wd1/dowjones/New_York_Post_Careers,2026-11-30,39,0,0
+NWSA,subsidiary,workday,wd1/dowjones/New_York_Post_Careers,2026-12-01,37,0,0
 NWSA,,workday,wd1/dowjones/news_corp_careers,2026-10-09,25,0,0
 NWSA,,workday,wd1/dowjones/news_corp_careers,2026-10-10,25,0,0
 NWSA,,workday,wd1/dowjones/news_corp_careers,2026-10-11,25,0,0
@@ -15867,6 +16381,8 @@ NWSA,,workday,wd1/dowjones/news_corp_careers,2026-11-26,22,0,0
 NWSA,,workday,wd1/dowjones/news_corp_careers,2026-11-27,21,0,0
 NWSA,,workday,wd1/dowjones/news_corp_careers,2026-11-28,21,0,0
 NWSA,,workday,wd1/dowjones/news_corp_careers,2026-11-29,21,0,0
+NWSA,,workday,wd1/dowjones/news_corp_careers,2026-11-30,21,0,0
+NWSA,,workday,wd1/dowjones/news_corp_careers,2026-12-01,21,0,0
 NXPI,,workday,wd3/nxp/careers,2026-09-15,762,0,0
 NXPI,,workday,wd3/nxp/careers,2026-09-16,759,0,0
 NXPI,,workday,wd3/nxp/careers,2026-09-17,792,0,0
@@ -15939,6 +16455,8 @@ NXPI,,workday,wd3/nxp/careers,2026-11-26,,1,0
 NXPI,,workday,wd3/nxp/careers,2026-11-27,,1,0
 NXPI,,workday,wd3/nxp/careers,2026-11-28,,1,0
 NXPI,,workday,wd3/nxp/careers,2026-11-29,,1,0
+NXPI,,workday,wd3/nxp/careers,2026-11-30,,1,0
+NXPI,,workday,wd3/nxp/careers,2026-12-01,,1,0
 O,,workday,wd108/realtyincome/realty_income_careers,2026-10-02,11,0,0
 O,,workday,wd108/realtyincome/realty_income_careers,2026-10-03,11,0,0
 O,,workday,wd108/realtyincome/realty_income_careers,2026-10-04,11,0,0
@@ -15995,6 +16513,8 @@ O,,workday,wd108/realtyincome/realty_income_careers,2026-11-26,14,0,0
 O,,workday,wd108/realtyincome/realty_income_careers,2026-11-27,14,0,0
 O,,workday,wd108/realtyincome/realty_income_careers,2026-11-28,14,0,0
 O,,workday,wd108/realtyincome/realty_income_careers,2026-11-29,14,0,0
+O,,workday,wd108/realtyincome/realty_income_careers,2026-11-30,14,0,0
+O,,workday,wd108/realtyincome/realty_income_careers,2026-12-01,15,0,0
 ODFL,,workday,wd1/odfl/ODFL_Careers,2026-10-02,222,0,0
 ODFL,,workday,wd1/odfl/ODFL_Careers,2026-10-03,212,0,0
 ODFL,,workday,wd1/odfl/ODFL_Careers,2026-10-04,210,0,0
@@ -16051,6 +16571,8 @@ ODFL,,workday,wd1/odfl/ODFL_Careers,2026-11-26,178,0,0
 ODFL,,workday,wd1/odfl/ODFL_Careers,2026-11-27,178,0,0
 ODFL,,workday,wd1/odfl/ODFL_Careers,2026-11-28,177,0,0
 ODFL,,workday,wd1/odfl/ODFL_Careers,2026-11-29,176,0,0
+ODFL,,workday,wd1/odfl/ODFL_Careers,2026-11-30,175,0,0
+ODFL,,workday,wd1/odfl/ODFL_Careers,2026-12-01,171,0,0
 OKE,,workday,wd1/oneok/ONEOK,2026-10-02,79,0,0
 OKE,,workday,wd1/oneok/ONEOK,2026-10-03,81,0,0
 OKE,,workday,wd1/oneok/ONEOK,2026-10-04,81,0,0
@@ -16107,6 +16629,8 @@ OKE,,workday,wd1/oneok/ONEOK,2026-11-26,104,0,0
 OKE,,workday,wd1/oneok/ONEOK,2026-11-27,101,0,0
 OKE,,workday,wd1/oneok/ONEOK,2026-11-28,99,0,0
 OKE,,workday,wd1/oneok/ONEOK,2026-11-29,99,0,0
+OKE,,workday,wd1/oneok/ONEOK,2026-11-30,95,0,0
+OKE,,workday,wd1/oneok/ONEOK,2026-12-01,98,0,0
 OKTA,,greenhouse,okta,2026-08-29,318,0,0
 OKTA,,greenhouse,okta,2026-08-30,318,0,0
 OKTA,,greenhouse,okta,2026-08-31,316,0,0
@@ -16194,6 +16718,8 @@ OKTA,,greenhouse,okta,2026-11-26,362,0,0
 OKTA,,greenhouse,okta,2026-11-27,362,0,0
 OKTA,,greenhouse,okta,2026-11-28,360,0,0
 OKTA,,greenhouse,okta,2026-11-29,360,0,0
+OKTA,,greenhouse,okta,2026-11-30,357,0,0
+OKTA,,greenhouse,okta,2026-12-01,359,0,0
 OMC,subsidiary,greenhouse,mediabrands,2026-09-15,213,0,0
 OMC,subsidiary,greenhouse,mediabrands,2026-09-16,214,0,0
 OMC,subsidiary,greenhouse,mediabrands,2026-09-17,217,0,0
@@ -16266,6 +16792,8 @@ OMC,subsidiary,greenhouse,mediabrands,2026-11-26,221,0,0
 OMC,subsidiary,greenhouse,mediabrands,2026-11-27,223,0,0
 OMC,subsidiary,greenhouse,mediabrands,2026-11-28,223,0,0
 OMC,subsidiary,greenhouse,mediabrands,2026-11-29,223,0,0
+OMC,subsidiary,greenhouse,mediabrands,2026-11-30,223,0,0
+OMC,subsidiary,greenhouse,mediabrands,2026-12-01,224,0,0
 ORLY,,phenom,careers.oreillyauto.com/us/en,2026-10-04,18868,0,0
 ORLY,,phenom,careers.oreillyauto.com/us/en,2026-10-05,18862,0,0
 ORLY,,phenom,careers.oreillyauto.com/us/en,2026-10-06,18891,0,0
@@ -16320,6 +16848,8 @@ ORLY,,phenom,careers.oreillyauto.com/us/en,2026-11-26,19352,0,0
 ORLY,,phenom,careers.oreillyauto.com/us/en,2026-11-27,19344,0,0
 ORLY,,phenom,careers.oreillyauto.com/us/en,2026-11-28,19287,0,0
 ORLY,,phenom,careers.oreillyauto.com/us/en,2026-11-29,19266,0,0
+ORLY,,phenom,careers.oreillyauto.com/us/en,2026-11-30,19241,0,0
+ORLY,,phenom,careers.oreillyauto.com/us/en,2026-12-01,19356,0,0
 OTIS,,workday,wd504/otis/REC_Ext_Gateway,2026-10-02,1398,0,0
 OTIS,,workday,wd504/otis/REC_Ext_Gateway,2026-10-03,1392,0,0
 OTIS,,workday,wd504/otis/REC_Ext_Gateway,2026-10-04,1389,0,0
@@ -16376,6 +16906,8 @@ OTIS,,workday,wd504/otis/REC_Ext_Gateway,2026-11-26,1369,0,0
 OTIS,,workday,wd504/otis/REC_Ext_Gateway,2026-11-27,1368,0,0
 OTIS,,workday,wd504/otis/REC_Ext_Gateway,2026-11-28,1370,0,0
 OTIS,,workday,wd504/otis/REC_Ext_Gateway,2026-11-29,1370,0,0
+OTIS,,workday,wd504/otis/REC_Ext_Gateway,2026-11-30,1337,0,0
+OTIS,,workday,wd504/otis/REC_Ext_Gateway,2026-12-01,1358,0,0
 OXY,,workday,wd5/oxy/Corporate,2026-10-02,46,0,0
 OXY,,workday,wd5/oxy/Corporate,2026-10-03,46,0,0
 OXY,,workday,wd5/oxy/Corporate,2026-10-04,46,0,0
@@ -16432,6 +16964,8 @@ OXY,,workday,wd5/oxy/Corporate,2026-11-26,57,0,0
 OXY,,workday,wd5/oxy/Corporate,2026-11-27,57,0,0
 OXY,,workday,wd5/oxy/Corporate,2026-11-28,57,0,0
 OXY,,workday,wd5/oxy/Corporate,2026-11-29,57,0,0
+OXY,,workday,wd5/oxy/Corporate,2026-11-30,57,0,0
+OXY,,workday,wd5/oxy/Corporate,2026-12-01,54,0,0
 OXY,,workday,wd5/oxy/UniversityRelations,2026-10-02,26,0,0
 OXY,,workday,wd5/oxy/UniversityRelations,2026-10-03,26,0,0
 OXY,,workday,wd5/oxy/UniversityRelations,2026-10-04,26,0,0
@@ -16488,6 +17022,8 @@ OXY,,workday,wd5/oxy/UniversityRelations,2026-11-26,9,0,0
 OXY,,workday,wd5/oxy/UniversityRelations,2026-11-27,9,0,0
 OXY,,workday,wd5/oxy/UniversityRelations,2026-11-28,9,0,0
 OXY,,workday,wd5/oxy/UniversityRelations,2026-11-29,9,0,0
+OXY,,workday,wd5/oxy/UniversityRelations,2026-11-30,9,0,0
+OXY,,workday,wd5/oxy/UniversityRelations,2026-12-01,9,0,0
 P,,greenhouse,purestorage,2026-09-15,326,0,0
 P,,greenhouse,purestorage,2026-09-16,335,0,0
 P,,greenhouse,purestorage,2026-09-17,345,0,0
@@ -16560,6 +17096,8 @@ P,,greenhouse,purestorage,2026-11-26,395,0,0
 P,,greenhouse,purestorage,2026-11-27,401,0,0
 P,,greenhouse,purestorage,2026-11-28,401,0,0
 P,,greenhouse,purestorage,2026-11-29,401,0,0
+P,,greenhouse,purestorage,2026-11-30,408,0,0
+P,,greenhouse,purestorage,2026-12-01,417,0,0
 PANW,,workday,wd5/paloaltonetworks/panwexternalcareers,2026-09-15,1514,0,0
 PANW,,workday,wd5/paloaltonetworks/panwexternalcareers,2026-09-16,1513,0,0
 PANW,,workday,wd5/paloaltonetworks/panwexternalcareers,2026-09-17,1517,0,0
@@ -16632,6 +17170,8 @@ PANW,,workday,wd5/paloaltonetworks/panwexternalcareers,2026-11-26,1336,0,0
 PANW,,workday,wd5/paloaltonetworks/panwexternalcareers,2026-11-27,1338,0,0
 PANW,,workday,wd5/paloaltonetworks/panwexternalcareers,2026-11-28,1334,0,0
 PANW,,workday,wd5/paloaltonetworks/panwexternalcareers,2026-11-29,1330,0,0
+PANW,,workday,wd5/paloaltonetworks/panwexternalcareers,2026-11-30,1325,0,0
+PANW,,workday,wd5/paloaltonetworks/panwexternalcareers,2026-12-01,1330,0,0
 PCAR,,successfactors,jobs.paccar.com,2026-10-04,188,0,0
 PCAR,,successfactors,jobs.paccar.com,2026-10-05,191,0,0
 PCAR,,successfactors,jobs.paccar.com,2026-10-06,201,0,0
@@ -16686,6 +17226,8 @@ PCAR,,successfactors,jobs.paccar.com,2026-11-26,291,0,0
 PCAR,,successfactors,jobs.paccar.com,2026-11-27,292,0,0
 PCAR,,successfactors,jobs.paccar.com,2026-11-28,293,0,0
 PCAR,,successfactors,jobs.paccar.com,2026-11-29,293,0,0
+PCAR,,successfactors,jobs.paccar.com,2026-11-30,293,0,0
+PCAR,,successfactors,jobs.paccar.com,2026-12-01,276,0,0
 PFE,,workday,wd1/pfizer/PfizerCareers,2026-09-15,,1,0
 PFE,,workday,wd1/pfizer/PfizerCareers,2026-09-16,548,0,0
 PFE,,workday,wd1/pfizer/PfizerCareers,2026-09-17,542,0,0
@@ -16758,6 +17300,8 @@ PFE,,workday,wd1/pfizer/PfizerCareers,2026-11-26,745,0,0
 PFE,,workday,wd1/pfizer/PfizerCareers,2026-11-27,723,0,0
 PFE,,workday,wd1/pfizer/PfizerCareers,2026-11-28,717,0,0
 PFE,,workday,wd1/pfizer/PfizerCareers,2026-11-29,712,0,0
+PFE,,workday,wd1/pfizer/PfizerCareers,2026-11-30,652,0,0
+PFE,,workday,wd1/pfizer/PfizerCareers,2026-12-01,634,0,0
 PG,,workday,wd5/pg/1000,2026-09-15,792,0,0
 PG,,workday,wd5/pg/1000,2026-09-16,791,0,0
 PG,,workday,wd5/pg/1000,2026-09-17,789,0,0
@@ -16830,6 +17374,8 @@ PG,,workday,wd5/pg/1000,2026-11-26,867,0,0
 PG,,workday,wd5/pg/1000,2026-11-27,861,0,0
 PG,,workday,wd5/pg/1000,2026-11-28,870,0,0
 PG,,workday,wd5/pg/1000,2026-11-29,869,0,0
+PG,,workday,wd5/pg/1000,2026-11-30,865,0,0
+PG,,workday,wd5/pg/1000,2026-12-01,864,0,0
 PHM,,workday,wd1/pultegroup/PGI,2026-10-02,151,0,0
 PHM,,workday,wd1/pultegroup/PGI,2026-10-03,143,0,0
 PHM,,workday,wd1/pultegroup/PGI,2026-10-04,142,0,0
@@ -16886,6 +17432,8 @@ PHM,,workday,wd1/pultegroup/PGI,2026-11-26,111,0,0
 PHM,,workday,wd1/pultegroup/PGI,2026-11-27,111,0,0
 PHM,,workday,wd1/pultegroup/PGI,2026-11-28,111,0,0
 PHM,,workday,wd1/pultegroup/PGI,2026-11-29,111,0,0
+PHM,,workday,wd1/pultegroup/PGI,2026-11-30,110,0,0
+PHM,,workday,wd1/pultegroup/PGI,2026-12-01,111,0,0
 PLD,,workday,wd5/prologis/Prologis_External_Careers,2026-10-02,67,0,0
 PLD,,workday,wd5/prologis/Prologis_External_Careers,2026-10-03,67,0,0
 PLD,,workday,wd5/prologis/Prologis_External_Careers,2026-10-04,67,0,0
@@ -16942,6 +17490,8 @@ PLD,,workday,wd5/prologis/Prologis_External_Careers,2026-11-26,105,0,0
 PLD,,workday,wd5/prologis/Prologis_External_Careers,2026-11-27,105,0,0
 PLD,,workday,wd5/prologis/Prologis_External_Careers,2026-11-28,105,0,0
 PLD,,workday,wd5/prologis/Prologis_External_Careers,2026-11-29,105,0,0
+PLD,,workday,wd5/prologis/Prologis_External_Careers,2026-11-30,104,0,0
+PLD,,workday,wd5/prologis/Prologis_External_Careers,2026-12-01,103,0,0
 PLTR,,lever,palantir,2026-08-29,307,0,0
 PLTR,,lever,palantir,2026-08-30,307,0,0
 PLTR,,lever,palantir,2026-08-31,308,0,0
@@ -17029,6 +17579,8 @@ PLTR,,lever,palantir,2026-11-26,305,0,0
 PLTR,,lever,palantir,2026-11-27,305,0,0
 PLTR,,lever,palantir,2026-11-28,305,0,0
 PLTR,,lever,palantir,2026-11-29,305,0,0
+PLTR,,lever,palantir,2026-11-30,301,0,0
+PLTR,,lever,palantir,2026-12-01,299,0,0
 PM,,phenom,join.pmicareers.com/gb/en,2026-10-31,689,0,0
 PM,,phenom,join.pmicareers.com/gb/en,2026-11-01,675,0,0
 PM,,phenom,join.pmicareers.com/gb/en,2026-11-02,669,0,0
@@ -17057,6 +17609,8 @@ PM,,phenom,join.pmicareers.com/gb/en,2026-11-26,676,0,0
 PM,,phenom,join.pmicareers.com/gb/en,2026-11-27,644,0,0
 PM,,phenom,join.pmicareers.com/gb/en,2026-11-28,650,0,0
 PM,,phenom,join.pmicareers.com/gb/en,2026-11-29,645,0,0
+PM,,phenom,join.pmicareers.com/gb/en,2026-11-30,645,0,0
+PM,,phenom,join.pmicareers.com/gb/en,2026-12-01,617,0,0
 PNC,,workday,wd5/pnc/External,2026-09-15,2000,0,1
 PNC,,workday,wd5/pnc/External,2026-09-16,2000,0,1
 PNC,,workday,wd5/pnc/External,2026-09-17,2000,0,1
@@ -17129,6 +17683,8 @@ PNC,,workday,wd5/pnc/External,2026-11-26,1434,0,0
 PNC,,workday,wd5/pnc/External,2026-11-27,1428,0,0
 PNC,,workday,wd5/pnc/External,2026-11-28,1544,0,0
 PNC,,workday,wd5/pnc/External,2026-11-29,1543,0,0
+PNC,,workday,wd5/pnc/External,2026-11-30,1530,0,0
+PNC,,workday,wd5/pnc/External,2026-12-01,1607,0,0
 PNR,,workday,wd5/pentair/Pentair_Careers,2026-10-02,123,0,0
 PNR,,workday,wd5/pentair/Pentair_Careers,2026-10-03,124,0,0
 PNR,,workday,wd5/pentair/Pentair_Careers,2026-10-04,124,0,0
@@ -17185,6 +17741,8 @@ PNR,,workday,wd5/pentair/Pentair_Careers,2026-11-26,142,0,0
 PNR,,workday,wd5/pentair/Pentair_Careers,2026-11-27,144,0,0
 PNR,,workday,wd5/pentair/Pentair_Careers,2026-11-28,144,0,0
 PNR,,workday,wd5/pentair/Pentair_Careers,2026-11-29,144,0,0
+PNR,,workday,wd5/pentair/Pentair_Careers,2026-11-30,144,0,0
+PNR,,workday,wd5/pentair/Pentair_Careers,2026-12-01,143,0,0
 PODD,,workday,wd5/insulet/insuletcareers,2026-10-09,209,0,0
 PODD,,workday,wd5/insulet/insuletcareers,2026-10-10,209,0,0
 PODD,,workday,wd5/insulet/insuletcareers,2026-10-11,209,0,0
@@ -17235,6 +17793,8 @@ PODD,,workday,wd5/insulet/insuletcareers,2026-11-26,167,0,0
 PODD,,workday,wd5/insulet/insuletcareers,2026-11-27,166,0,0
 PODD,,workday,wd5/insulet/insuletcareers,2026-11-28,157,0,0
 PODD,,workday,wd5/insulet/insuletcareers,2026-11-29,157,0,0
+PODD,,workday,wd5/insulet/insuletcareers,2026-11-30,137,0,0
+PODD,,workday,wd5/insulet/insuletcareers,2026-12-01,138,0,0
 PRU,,workday,wd5/pru/Careers,2026-09-15,179,0,0
 PRU,,workday,wd5/pru/Careers,2026-09-16,184,0,0
 PRU,,workday,wd5/pru/Careers,2026-09-17,180,0,0
@@ -17307,6 +17867,8 @@ PRU,,workday,wd5/pru/Careers,2026-11-26,176,0,0
 PRU,,workday,wd5/pru/Careers,2026-11-27,177,0,0
 PRU,,workday,wd5/pru/Careers,2026-11-28,175,0,0
 PRU,,workday,wd5/pru/Careers,2026-11-29,174,0,0
+PRU,,workday,wd5/pru/Careers,2026-11-30,173,0,0
+PRU,,workday,wd5/pru/Careers,2026-12-01,174,0,0
 PTC,,workday,wd1/ptc/PTC,2026-09-15,174,0,0
 PTC,,workday,wd1/ptc/PTC,2026-09-16,173,0,0
 PTC,,workday,wd1/ptc/PTC,2026-09-17,179,0,0
@@ -17379,6 +17941,8 @@ PTC,,workday,wd1/ptc/PTC,2026-11-26,185,0,0
 PTC,,workday,wd1/ptc/PTC,2026-11-27,183,0,0
 PTC,,workday,wd1/ptc/PTC,2026-11-28,179,0,0
 PTC,,workday,wd1/ptc/PTC,2026-11-29,178,0,0
+PTC,,workday,wd1/ptc/PTC,2026-11-30,179,0,0
+PTC,,workday,wd1/ptc/PTC,2026-12-01,184,0,0
 PWR,,icims,careers-quanta.icims.com,2026-10-29,523,0,0
 PWR,,icims,careers-quanta.icims.com,2026-10-30,522,0,0
 PWR,,icims,careers-quanta.icims.com,2026-10-31,524,0,0
@@ -17409,6 +17973,8 @@ PWR,,icims,careers-quanta.icims.com,2026-11-26,539,0,0
 PWR,,icims,careers-quanta.icims.com,2026-11-27,538,0,0
 PWR,,icims,careers-quanta.icims.com,2026-11-28,538,0,0
 PWR,,icims,careers-quanta.icims.com,2026-11-29,538,0,0
+PWR,,icims,careers-quanta.icims.com,2026-11-30,537,0,0
+PWR,,icims,careers-quanta.icims.com,2026-12-01,535,0,0
 PYPL,,eightfold,paypal.eightfold.ai/paypal.com/pcsx,2026-10-03,288,0,0
 PYPL,,eightfold,paypal.eightfold.ai/paypal.com/pcsx,2026-10-04,288,0,0
 PYPL,,eightfold,paypal.eightfold.ai/paypal.com/pcsx,2026-10-05,285,0,0
@@ -17464,6 +18030,8 @@ PYPL,,eightfold,paypal.eightfold.ai/paypal.com/pcsx,2026-11-26,376,0,0
 PYPL,,eightfold,paypal.eightfold.ai/paypal.com/pcsx,2026-11-27,376,0,0
 PYPL,,eightfold,paypal.eightfold.ai/paypal.com/pcsx,2026-11-28,376,0,0
 PYPL,,eightfold,paypal.eightfold.ai/paypal.com/pcsx,2026-11-29,378,0,0
+PYPL,,eightfold,paypal.eightfold.ai/paypal.com/pcsx,2026-11-30,374,0,0
+PYPL,,eightfold,paypal.eightfold.ai/paypal.com/pcsx,2026-12-01,378,0,0
 Q,,workday,wd503/qnity/Jobs,2026-10-02,427,0,0
 Q,,workday,wd503/qnity/Jobs,2026-10-03,425,0,0
 Q,,workday,wd503/qnity/Jobs,2026-10-04,425,0,0
@@ -17520,6 +18088,8 @@ Q,,workday,wd503/qnity/Jobs,2026-11-26,442,0,0
 Q,,workday,wd503/qnity/Jobs,2026-11-27,442,0,0
 Q,,workday,wd503/qnity/Jobs,2026-11-28,441,0,0
 Q,,workday,wd503/qnity/Jobs,2026-11-29,441,0,0
+Q,,workday,wd503/qnity/Jobs,2026-11-30,439,0,0
+Q,,workday,wd503/qnity/Jobs,2026-12-01,441,0,0
 RDDT,,greenhouse,reddit,2026-08-29,150,0,0
 RDDT,,greenhouse,reddit,2026-08-30,150,0,0
 RDDT,,greenhouse,reddit,2026-08-31,150,0,0
@@ -17607,6 +18177,8 @@ RDDT,,greenhouse,reddit,2026-11-26,149,0,0
 RDDT,,greenhouse,reddit,2026-11-27,149,0,0
 RDDT,,greenhouse,reddit,2026-11-28,149,0,0
 RDDT,,greenhouse,reddit,2026-11-29,149,0,0
+RDDT,,greenhouse,reddit,2026-11-30,149,0,0
+RDDT,,greenhouse,reddit,2026-12-01,150,0,0
 REGN,,workday,wd1/regeneron/Careers,2026-09-15,551,0,0
 REGN,,workday,wd1/regeneron/Careers,2026-09-16,541,0,0
 REGN,,workday,wd1/regeneron/Careers,2026-09-17,534,0,0
@@ -17679,6 +18251,8 @@ REGN,,workday,wd1/regeneron/Careers,2026-11-26,684,0,0
 REGN,,workday,wd1/regeneron/Careers,2026-11-27,680,0,0
 REGN,,workday,wd1/regeneron/Careers,2026-11-28,682,0,0
 REGN,,workday,wd1/regeneron/Careers,2026-11-29,682,0,0
+REGN,,workday,wd1/regeneron/Careers,2026-11-30,678,0,0
+REGN,,workday,wd1/regeneron/Careers,2026-12-01,684,0,0
 RF,,workday,wd5/regions/Regions_Careers,2026-10-02,475,0,0
 RF,,workday,wd5/regions/Regions_Careers,2026-10-03,468,0,0
 RF,,workday,wd5/regions/Regions_Careers,2026-10-04,468,0,0
@@ -17735,6 +18309,8 @@ RF,,workday,wd5/regions/Regions_Careers,2026-11-26,487,0,0
 RF,,workday,wd5/regions/Regions_Careers,2026-11-27,480,0,0
 RF,,workday,wd5/regions/Regions_Careers,2026-11-28,469,0,0
 RF,,workday,wd5/regions/Regions_Careers,2026-11-29,470,0,0
+RF,,workday,wd5/regions/Regions_Careers,2026-11-30,468,0,0
+RF,,workday,wd5/regions/Regions_Careers,2026-12-01,478,0,0
 RJF,,workday,wd1/raymondjames/RaymondJamesCareers,2026-09-15,321,0,0
 RJF,,workday,wd1/raymondjames/RaymondJamesCareers,2026-09-16,324,0,0
 RJF,,workday,wd1/raymondjames/RaymondJamesCareers,2026-09-17,331,0,0
@@ -17807,6 +18383,8 @@ RJF,,workday,wd1/raymondjames/RaymondJamesCareers,2026-11-26,304,0,0
 RJF,,workday,wd1/raymondjames/RaymondJamesCareers,2026-11-27,304,0,0
 RJF,,workday,wd1/raymondjames/RaymondJamesCareers,2026-11-28,305,0,0
 RJF,,workday,wd1/raymondjames/RaymondJamesCareers,2026-11-29,305,0,0
+RJF,,workday,wd1/raymondjames/RaymondJamesCareers,2026-11-30,305,0,0
+RJF,,workday,wd1/raymondjames/RaymondJamesCareers,2026-12-01,302,0,0
 RMD,,workday,wd3/resmed/ResMed_External_Careers,2026-09-15,231,0,0
 RMD,,workday,wd3/resmed/ResMed_External_Careers,2026-09-16,231,0,0
 RMD,,workday,wd3/resmed/ResMed_External_Careers,2026-09-17,229,0,0
@@ -17879,6 +18457,8 @@ RMD,,workday,wd3/resmed/ResMed_External_Careers,2026-11-26,256,0,0
 RMD,,workday,wd3/resmed/ResMed_External_Careers,2026-11-27,256,0,0
 RMD,,workday,wd3/resmed/ResMed_External_Careers,2026-11-28,256,0,0
 RMD,,workday,wd3/resmed/ResMed_External_Careers,2026-11-29,256,0,0
+RMD,,workday,wd3/resmed/ResMed_External_Careers,2026-11-30,247,0,0
+RMD,,workday,wd3/resmed/ResMed_External_Careers,2026-12-01,252,0,0
 ROK,,workday,wd1/rockwellautomation/External_Rockwell_Automation,2026-09-15,398,0,0
 ROK,,workday,wd1/rockwellautomation/External_Rockwell_Automation,2026-09-16,395,0,0
 ROK,,workday,wd1/rockwellautomation/External_Rockwell_Automation,2026-09-17,406,0,0
@@ -17951,6 +18531,8 @@ ROK,,workday,wd1/rockwellautomation/External_Rockwell_Automation,2026-11-26,500,
 ROK,,workday,wd1/rockwellautomation/External_Rockwell_Automation,2026-11-27,501,0,0
 ROK,,workday,wd1/rockwellautomation/External_Rockwell_Automation,2026-11-28,498,0,0
 ROK,,workday,wd1/rockwellautomation/External_Rockwell_Automation,2026-11-29,496,0,0
+ROK,,workday,wd1/rockwellautomation/External_Rockwell_Automation,2026-11-30,447,0,0
+ROK,,workday,wd1/rockwellautomation/External_Rockwell_Automation,2026-12-01,455,0,0
 ROST,,activate,jobs.rossstores.com,2026-10-31,7203,0,0
 ROST,,activate,jobs.rossstores.com,2026-11-01,7205,0,0
 ROST,,activate,jobs.rossstores.com,2026-11-02,7198,0,0
@@ -17979,6 +18561,8 @@ ROST,,activate,jobs.rossstores.com,2026-11-26,7237,0,0
 ROST,,activate,jobs.rossstores.com,2026-11-27,7237,0,0
 ROST,,activate,jobs.rossstores.com,2026-11-28,0,0,0
 ROST,,activate,jobs.rossstores.com,2026-11-29,7236,0,0
+ROST,,activate,jobs.rossstores.com,2026-11-30,7236,0,0
+ROST,,activate,jobs.rossstores.com,2026-12-01,7232,0,0
 RSG,,workday,wd5/republic/Republic,2026-09-15,1736,0,0
 RSG,,workday,wd5/republic/Republic,2026-09-16,1733,0,0
 RSG,,workday,wd5/republic/Republic,2026-09-17,1746,0,0
@@ -18051,6 +18635,8 @@ RSG,,workday,wd5/republic/Republic,2026-11-26,1575,0,0
 RSG,,workday,wd5/republic/Republic,2026-11-27,1565,0,0
 RSG,,workday,wd5/republic/Republic,2026-11-28,1565,0,0
 RSG,,workday,wd5/republic/Republic,2026-11-29,1565,0,0
+RSG,,workday,wd5/republic/Republic,2026-11-30,1559,0,0
+RSG,,workday,wd5/republic/Republic,2026-12-01,1526,0,0
 RTX,,workday,wd5/globalhr/REC_RTX_Ext_Gateway,2026-09-15,4745,0,0
 RTX,,workday,wd5/globalhr/REC_RTX_Ext_Gateway,2026-09-16,4775,0,0
 RTX,,workday,wd5/globalhr/REC_RTX_Ext_Gateway,2026-09-17,4837,0,0
@@ -18123,6 +18709,8 @@ RTX,,workday,wd5/globalhr/REC_RTX_Ext_Gateway,2026-11-26,4370,0,0
 RTX,,workday,wd5/globalhr/REC_RTX_Ext_Gateway,2026-11-27,4365,0,0
 RTX,,workday,wd5/globalhr/REC_RTX_Ext_Gateway,2026-11-28,4343,0,0
 RTX,,workday,wd5/globalhr/REC_RTX_Ext_Gateway,2026-11-29,4330,0,0
+RTX,,workday,wd5/globalhr/REC_RTX_Ext_Gateway,2026-11-30,4270,0,0
+RTX,,workday,wd5/globalhr/REC_RTX_Ext_Gateway,2026-12-01,4246,0,0
 RVTY,,workday,wd103/revvity/External,2026-10-02,120,0,0
 RVTY,,workday,wd103/revvity/External,2026-10-03,126,0,0
 RVTY,,workday,wd103/revvity/External,2026-10-04,125,0,0
@@ -18179,6 +18767,8 @@ RVTY,,workday,wd103/revvity/External,2026-11-26,153,0,0
 RVTY,,workday,wd103/revvity/External,2026-11-27,150,0,0
 RVTY,,workday,wd103/revvity/External,2026-11-28,150,0,0
 RVTY,,workday,wd103/revvity/External,2026-11-29,,1,0
+RVTY,,workday,wd103/revvity/External,2026-11-30,150,0,0
+RVTY,,workday,wd103/revvity/External,2026-12-01,150,0,0
 SBAC,,workday,wd5/sbasite/SBA_Communications_Careers,2026-10-31,53,0,0
 SBAC,,workday,wd5/sbasite/SBA_Communications_Careers,2026-11-01,53,0,0
 SBAC,,workday,wd5/sbasite/SBA_Communications_Careers,2026-11-02,53,0,0
@@ -18207,6 +18797,8 @@ SBAC,,workday,wd5/sbasite/SBA_Communications_Careers,2026-11-26,46,0,0
 SBAC,,workday,wd5/sbasite/SBA_Communications_Careers,2026-11-27,46,0,0
 SBAC,,workday,wd5/sbasite/SBA_Communications_Careers,2026-11-28,47,0,0
 SBAC,,workday,wd5/sbasite/SBA_Communications_Careers,2026-11-29,47,0,0
+SBAC,,workday,wd5/sbasite/SBA_Communications_Careers,2026-11-30,47,0,0
+SBAC,,workday,wd5/sbasite/SBA_Communications_Careers,2026-12-01,51,0,0
 SHW,,oracle,ejhp.fa.us6.oraclecloud.com/CX_2,2026-10-29,2277,0,0
 SHW,,oracle,ejhp.fa.us6.oraclecloud.com/CX_2,2026-10-30,2276,0,0
 SHW,,oracle,ejhp.fa.us6.oraclecloud.com/CX_2,2026-10-31,2264,0,0
@@ -18237,6 +18829,8 @@ SHW,,oracle,ejhp.fa.us6.oraclecloud.com/CX_2,2026-11-26,2246,0,0
 SHW,,oracle,ejhp.fa.us6.oraclecloud.com/CX_2,2026-11-27,2197,0,0
 SHW,,oracle,ejhp.fa.us6.oraclecloud.com/CX_2,2026-11-28,2153,0,0
 SHW,,oracle,ejhp.fa.us6.oraclecloud.com/CX_2,2026-11-29,2143,0,0
+SHW,,oracle,ejhp.fa.us6.oraclecloud.com/CX_2,2026-11-30,2016,0,0
+SHW,,oracle,ejhp.fa.us6.oraclecloud.com/CX_2,2026-12-01,2082,0,0
 SJM,,workday,wd5/smucker/Canada_External_Careers,2026-10-31,1,0,0
 SJM,,workday,wd5/smucker/Canada_External_Careers,2026-11-01,1,0,0
 SJM,,workday,wd5/smucker/Canada_External_Careers,2026-11-02,1,0,0
@@ -18265,6 +18859,8 @@ SJM,,workday,wd5/smucker/Canada_External_Careers,2026-11-26,2,0,0
 SJM,,workday,wd5/smucker/Canada_External_Careers,2026-11-27,2,0,0
 SJM,,workday,wd5/smucker/Canada_External_Careers,2026-11-28,2,0,0
 SJM,,workday,wd5/smucker/Canada_External_Careers,2026-11-29,2,0,0
+SJM,,workday,wd5/smucker/Canada_External_Careers,2026-11-30,2,0,0
+SJM,,workday,wd5/smucker/Canada_External_Careers,2026-12-01,2,0,0
 SJM,,workday,wd5/smucker/US_External_Careers,2026-10-31,127,0,0
 SJM,,workday,wd5/smucker/US_External_Careers,2026-11-01,127,0,0
 SJM,,workday,wd5/smucker/US_External_Careers,2026-11-02,127,0,0
@@ -18293,6 +18889,8 @@ SJM,,workday,wd5/smucker/US_External_Careers,2026-11-26,121,0,0
 SJM,,workday,wd5/smucker/US_External_Careers,2026-11-27,121,0,0
 SJM,,workday,wd5/smucker/US_External_Careers,2026-11-28,121,0,0
 SJM,,workday,wd5/smucker/US_External_Careers,2026-11-29,121,0,0
+SJM,,workday,wd5/smucker/US_External_Careers,2026-11-30,121,0,0
+SJM,,workday,wd5/smucker/US_External_Careers,2026-12-01,119,0,0
 SLB,subsidiary,workday,wd1/championx/ChampionX_External,2026-10-31,138,0,0
 SLB,subsidiary,workday,wd1/championx/ChampionX_External,2026-11-01,138,0,0
 SLB,subsidiary,workday,wd1/championx/ChampionX_External,2026-11-02,139,0,0
@@ -18321,6 +18919,8 @@ SLB,subsidiary,workday,wd1/championx/ChampionX_External,2026-11-26,115,0,0
 SLB,subsidiary,workday,wd1/championx/ChampionX_External,2026-11-27,110,0,0
 SLB,subsidiary,workday,wd1/championx/ChampionX_External,2026-11-28,110,0,0
 SLB,subsidiary,workday,wd1/championx/ChampionX_External,2026-11-29,110,0,0
+SLB,subsidiary,workday,wd1/championx/ChampionX_External,2026-11-30,107,0,0
+SLB,subsidiary,workday,wd1/championx/ChampionX_External,2026-12-01,109,0,0
 SMCI,,successfactors,jobs.supermicro.com,2026-10-04,1023,0,0
 SMCI,,successfactors,jobs.supermicro.com,2026-10-05,958,0,0
 SMCI,,successfactors,jobs.supermicro.com,2026-10-06,999,0,0
@@ -18375,6 +18975,8 @@ SMCI,,successfactors,jobs.supermicro.com,2026-11-26,792,0,0
 SMCI,,successfactors,jobs.supermicro.com,2026-11-27,694,0,0
 SMCI,,successfactors,jobs.supermicro.com,2026-11-28,682,0,0
 SMCI,,successfactors,jobs.supermicro.com,2026-11-29,678,0,0
+SMCI,,successfactors,jobs.supermicro.com,2026-11-30,662,0,0
+SMCI,,successfactors,jobs.supermicro.com,2026-12-01,644,0,0
 SNA,,icims,careers-snapon.icims.com,2026-10-29,215,0,0
 SNA,,icims,careers-snapon.icims.com,2026-10-30,218,0,0
 SNA,,icims,careers-snapon.icims.com,2026-10-31,212,0,0
@@ -18405,6 +19007,8 @@ SNA,,icims,careers-snapon.icims.com,2026-11-26,218,0,0
 SNA,,icims,careers-snapon.icims.com,2026-11-27,218,0,0
 SNA,,icims,careers-snapon.icims.com,2026-11-28,218,0,0
 SNA,,icims,careers-snapon.icims.com,2026-11-29,218,0,0
+SNA,,icims,careers-snapon.icims.com,2026-11-30,218,0,0
+SNA,,icims,careers-snapon.icims.com,2026-12-01,223,0,0
 SOLV,,workday,wd1/healthcare/Search,2026-09-15,403,0,0
 SOLV,,workday,wd1/healthcare/Search,2026-09-16,396,0,0
 SOLV,,workday,wd1/healthcare/Search,2026-09-17,405,0,0
@@ -18477,6 +19081,8 @@ SOLV,,workday,wd1/healthcare/Search,2026-11-26,402,0,0
 SOLV,,workday,wd1/healthcare/Search,2026-11-27,402,0,0
 SOLV,,workday,wd1/healthcare/Search,2026-11-28,406,0,0
 SOLV,,workday,wd1/healthcare/Search,2026-11-29,407,0,0
+SOLV,,workday,wd1/healthcare/Search,2026-11-30,406,0,0
+SOLV,,workday,wd1/healthcare/Search,2026-12-01,398,0,0
 SPG,,workday,wd1/simon/Simon,2026-09-15,182,0,0
 SPG,,workday,wd1/simon/Simon,2026-09-16,183,0,0
 SPG,,workday,wd1/simon/Simon,2026-09-17,183,0,0
@@ -18549,6 +19155,8 @@ SPG,,workday,wd1/simon/Simon,2026-11-26,160,0,0
 SPG,,workday,wd1/simon/Simon,2026-11-27,158,0,0
 SPG,,workday,wd1/simon/Simon,2026-11-28,158,0,0
 SPG,,workday,wd1/simon/Simon,2026-11-29,158,0,0
+SPG,,workday,wd1/simon/Simon,2026-11-30,158,0,0
+SPG,,workday,wd1/simon/Simon,2026-12-01,158,0,0
 SPGI,,workday,wd5/spgi/SPGI_Careers,2026-09-15,302,0,0
 SPGI,,workday,wd5/spgi/SPGI_Careers,2026-09-16,301,0,0
 SPGI,,workday,wd5/spgi/SPGI_Careers,2026-09-17,300,0,0
@@ -18621,6 +19229,8 @@ SPGI,,workday,wd5/spgi/SPGI_Careers,2026-11-26,362,0,0
 SPGI,,workday,wd5/spgi/SPGI_Careers,2026-11-27,357,0,0
 SPGI,,workday,wd5/spgi/SPGI_Careers,2026-11-28,359,0,0
 SPGI,,workday,wd5/spgi/SPGI_Careers,2026-11-29,361,0,0
+SPGI,,workday,wd5/spgi/SPGI_Careers,2026-11-30,364,0,0
+SPGI,,workday,wd5/spgi/SPGI_Careers,2026-12-01,361,0,0
 STLD,,icims,careers-aluminumdynamics.icims.com,2026-10-29,56,0,0
 STLD,,icims,careers-aluminumdynamics.icims.com,2026-10-30,55,0,0
 STLD,,icims,careers-aluminumdynamics.icims.com,2026-10-31,54,0,0
@@ -18651,6 +19261,8 @@ STLD,,icims,careers-aluminumdynamics.icims.com,2026-11-26,59,0,0
 STLD,,icims,careers-aluminumdynamics.icims.com,2026-11-27,59,0,0
 STLD,,icims,careers-aluminumdynamics.icims.com,2026-11-28,59,0,0
 STLD,,icims,careers-aluminumdynamics.icims.com,2026-11-29,59,0,0
+STLD,,icims,careers-aluminumdynamics.icims.com,2026-11-30,59,0,0
+STLD,,icims,careers-aluminumdynamics.icims.com,2026-12-01,57,0,0
 STT,,workday,wd1/statestreet/Global,2026-09-15,1220,0,0
 STT,,workday,wd1/statestreet/Global,2026-09-16,1262,0,0
 STT,,workday,wd1/statestreet/Global,2026-09-17,1296,0,0
@@ -18723,6 +19335,8 @@ STT,,workday,wd1/statestreet/Global,2026-11-26,1154,0,0
 STT,,workday,wd1/statestreet/Global,2026-11-27,1139,0,0
 STT,,workday,wd1/statestreet/Global,2026-11-28,1138,0,0
 STT,,workday,wd1/statestreet/Global,2026-11-29,1123,0,0
+STT,,workday,wd1/statestreet/Global,2026-11-30,932,0,0
+STT,,workday,wd1/statestreet/Global,2026-12-01,915,0,0
 STZ,,workday,wd5/cbrands/CBI_External_Careers,2026-10-02,83,0,0
 STZ,,workday,wd5/cbrands/CBI_External_Careers,2026-10-03,86,0,0
 STZ,,workday,wd5/cbrands/CBI_External_Careers,2026-10-04,86,0,0
@@ -18779,6 +19393,8 @@ STZ,,workday,wd5/cbrands/CBI_External_Careers,2026-11-26,104,0,0
 STZ,,workday,wd5/cbrands/CBI_External_Careers,2026-11-27,103,0,0
 STZ,,workday,wd5/cbrands/CBI_External_Careers,2026-11-28,102,0,0
 STZ,,workday,wd5/cbrands/CBI_External_Careers,2026-11-29,102,0,0
+STZ,,workday,wd5/cbrands/CBI_External_Careers,2026-11-30,103,0,0
+STZ,,workday,wd5/cbrands/CBI_External_Careers,2026-12-01,103,0,0
 SWK,,workday,wd1/sbdinc/Stanley_Black_Decker_Career_Site,2026-09-15,659,0,0
 SWK,,workday,wd1/sbdinc/Stanley_Black_Decker_Career_Site,2026-09-16,662,0,0
 SWK,,workday,wd1/sbdinc/Stanley_Black_Decker_Career_Site,2026-09-17,663,0,0
@@ -18851,6 +19467,8 @@ SWK,,workday,wd1/sbdinc/Stanley_Black_Decker_Career_Site,2026-11-26,559,0,0
 SWK,,workday,wd1/sbdinc/Stanley_Black_Decker_Career_Site,2026-11-27,547,0,0
 SWK,,workday,wd1/sbdinc/Stanley_Black_Decker_Career_Site,2026-11-28,549,0,0
 SWK,,workday,wd1/sbdinc/Stanley_Black_Decker_Career_Site,2026-11-29,549,0,0
+SWK,,workday,wd1/sbdinc/Stanley_Black_Decker_Career_Site,2026-11-30,530,0,0
+SWK,,workday,wd1/sbdinc/Stanley_Black_Decker_Career_Site,2026-12-01,518,0,0
 SYF,,workday,wd5/synchronyfinancial/careers,2026-10-02,39,0,0
 SYF,,workday,wd5/synchronyfinancial/careers,2026-10-03,37,0,0
 SYF,,workday,wd5/synchronyfinancial/careers,2026-10-04,36,0,0
@@ -18907,6 +19525,8 @@ SYF,,workday,wd5/synchronyfinancial/careers,2026-11-26,26,0,0
 SYF,,workday,wd5/synchronyfinancial/careers,2026-11-27,23,0,0
 SYF,,workday,wd5/synchronyfinancial/careers,2026-11-28,23,0,0
 SYF,,workday,wd5/synchronyfinancial/careers,2026-11-29,23,0,0
+SYF,,workday,wd5/synchronyfinancial/careers,2026-11-30,24,0,0
+SYF,,workday,wd5/synchronyfinancial/careers,2026-12-01,25,0,0
 SYK,,workday,wd1/stryker/StrykerCareers,2026-09-15,1462,0,0
 SYK,,workday,wd1/stryker/StrykerCareers,2026-09-16,1450,0,0
 SYK,,workday,wd1/stryker/StrykerCareers,2026-09-17,1459,0,0
@@ -18979,6 +19599,8 @@ SYK,,workday,wd1/stryker/StrykerCareers,2026-11-26,1457,0,0
 SYK,,workday,wd1/stryker/StrykerCareers,2026-11-27,1460,0,0
 SYK,,workday,wd1/stryker/StrykerCareers,2026-11-28,1462,0,0
 SYK,,workday,wd1/stryker/StrykerCareers,2026-11-29,1460,0,0
+SYK,,workday,wd1/stryker/StrykerCareers,2026-11-30,1446,0,0
+SYK,,workday,wd1/stryker/StrykerCareers,2026-12-01,1449,0,0
 SYY,,workday,wd5/sysco/syscocareers,2026-10-02,1999,0,1
 SYY,,workday,wd5/sysco/syscocareers,2026-10-03,2000,0,1
 SYY,,workday,wd5/sysco/syscocareers,2026-10-04,2000,0,1
@@ -19035,6 +19657,8 @@ SYY,,workday,wd5/sysco/syscocareers,2026-11-26,2000,0,1
 SYY,,workday,wd5/sysco/syscocareers,2026-11-27,2000,0,1
 SYY,,workday,wd5/sysco/syscocareers,2026-11-28,2000,0,1
 SYY,,workday,wd5/sysco/syscocareers,2026-11-29,2000,0,1
+SYY,,workday,wd5/sysco/syscocareers,2026-11-30,2000,0,1
+SYY,,workday,wd5/sysco/syscocareers,2026-12-01,2000,0,1
 T,,workday,wd1/att/ATTGeneral,2026-09-15,1213,0,0
 T,,workday,wd1/att/ATTGeneral,2026-09-16,1227,0,0
 T,,workday,wd1/att/ATTGeneral,2026-09-17,1239,0,0
@@ -19107,6 +19731,8 @@ T,,workday,wd1/att/ATTGeneral,2026-11-26,1160,0,0
 T,,workday,wd1/att/ATTGeneral,2026-11-27,1142,0,0
 T,,workday,wd1/att/ATTGeneral,2026-11-28,1133,0,0
 T,,workday,wd1/att/ATTGeneral,2026-11-29,1024,0,0
+T,,workday,wd1/att/ATTGeneral,2026-11-30,1004,0,0
+T,,workday,wd1/att/ATTGeneral,2026-12-01,1046,0,0
 TDY,subsidiary,workday,wd1/flir/flircareers,2026-09-15,712,0,0
 TDY,subsidiary,workday,wd1/flir/flircareers,2026-09-16,718,0,0
 TDY,subsidiary,workday,wd1/flir/flircareers,2026-09-17,711,0,0
@@ -19179,6 +19805,8 @@ TDY,subsidiary,workday,wd1/flir/flircareers,2026-11-26,772,0,0
 TDY,subsidiary,workday,wd1/flir/flircareers,2026-11-27,769,0,0
 TDY,subsidiary,workday,wd1/flir/flircareers,2026-11-28,769,0,0
 TDY,subsidiary,workday,wd1/flir/flircareers,2026-11-29,769,0,0
+TDY,subsidiary,workday,wd1/flir/flircareers,2026-11-30,767,0,0
+TDY,subsidiary,workday,wd1/flir/flircareers,2026-12-01,771,0,0
 TECH,,workday,wd5/biotechne/biotechne,2026-10-09,89,0,0
 TECH,,workday,wd5/biotechne/biotechne,2026-10-10,88,0,0
 TECH,,workday,wd5/biotechne/biotechne,2026-10-11,88,0,0
@@ -19229,6 +19857,8 @@ TECH,,workday,wd5/biotechne/biotechne,2026-11-26,80,0,0
 TECH,,workday,wd5/biotechne/biotechne,2026-11-27,81,0,0
 TECH,,workday,wd5/biotechne/biotechne,2026-11-28,81,0,0
 TECH,,workday,wd5/biotechne/biotechne,2026-11-29,81,0,0
+TECH,,workday,wd5/biotechne/biotechne,2026-11-30,81,0,0
+TECH,,workday,wd5/biotechne/biotechne,2026-12-01,84,0,0
 TER,,successfactors,jobs.teradyne.com,2026-10-04,488,0,0
 TER,,successfactors,jobs.teradyne.com,2026-10-05,490,0,0
 TER,,successfactors,jobs.teradyne.com,2026-10-06,494,0,0
@@ -19283,6 +19913,8 @@ TER,,successfactors,jobs.teradyne.com,2026-11-26,570,0,0
 TER,,successfactors,jobs.teradyne.com,2026-11-27,576,0,0
 TER,,successfactors,jobs.teradyne.com,2026-11-28,570,0,0
 TER,,successfactors,jobs.teradyne.com,2026-11-29,569,0,0
+TER,,successfactors,jobs.teradyne.com,2026-11-30,570,0,0
+TER,,successfactors,jobs.teradyne.com,2026-12-01,572,0,0
 TFC,,workday,wd1/truist/Careers,2026-09-15,1119,0,0
 TFC,,workday,wd1/truist/Careers,2026-09-16,1124,0,0
 TFC,,workday,wd1/truist/Careers,2026-09-17,1104,0,0
@@ -19355,6 +19987,8 @@ TFC,,workday,wd1/truist/Careers,2026-11-26,1313,0,0
 TFC,,workday,wd1/truist/Careers,2026-11-27,1306,0,0
 TFC,,workday,wd1/truist/Careers,2026-11-28,1302,0,0
 TFC,,workday,wd1/truist/Careers,2026-11-29,1302,0,0
+TFC,,workday,wd1/truist/Careers,2026-11-30,1301,0,0
+TFC,,workday,wd1/truist/Careers,2026-12-01,1262,0,0
 TGT,,workday,wd5/target/targetcareers,2026-09-15,2000,0,1
 TGT,,workday,wd5/target/targetcareers,2026-09-16,1998,0,1
 TGT,,workday,wd5/target/targetcareers,2026-09-17,1998,0,1
@@ -19427,6 +20061,8 @@ TGT,,workday,wd5/target/targetcareers,2026-11-26,14214,0,0
 TGT,,workday,wd5/target/targetcareers,2026-11-27,14202,0,0
 TGT,,workday,wd5/target/targetcareers,2026-11-28,14180,0,0
 TGT,,workday,wd5/target/targetcareers,2026-11-29,14168,0,0
+TGT,,workday,wd5/target/targetcareers,2026-11-30,14176,0,0
+TGT,,workday,wd5/target/targetcareers,2026-12-01,14204,0,0
 TJX,,workday,wd1/tjx/TJX_EXTERNAL,2026-10-03,10016,0,0
 TJX,,workday,wd1/tjx/TJX_EXTERNAL,2026-10-04,10020,0,0
 TJX,,workday,wd1/tjx/TJX_EXTERNAL,2026-10-05,10016,0,0
@@ -19482,6 +20118,8 @@ TJX,,workday,wd1/tjx/TJX_EXTERNAL,2026-11-26,10002,0,0
 TJX,,workday,wd1/tjx/TJX_EXTERNAL,2026-11-27,9861,0,0
 TJX,,workday,wd1/tjx/TJX_EXTERNAL,2026-11-28,9539,0,0
 TJX,,workday,wd1/tjx/TJX_EXTERNAL,2026-11-29,,1,0
+TJX,,workday,wd1/tjx/TJX_EXTERNAL,2026-11-30,9049,0,0
+TJX,,workday,wd1/tjx/TJX_EXTERNAL,2026-12-01,9080,0,0
 TKO,subsidiary,workday,wd5/wwecorp/IMG,2026-09-15,28,0,0
 TKO,subsidiary,workday,wd5/wwecorp/IMG,2026-09-16,25,0,0
 TKO,subsidiary,workday,wd5/wwecorp/IMG,2026-09-17,26,0,0
@@ -19554,6 +20192,8 @@ TKO,subsidiary,workday,wd5/wwecorp/IMG,2026-11-26,25,0,0
 TKO,subsidiary,workday,wd5/wwecorp/IMG,2026-11-27,28,0,0
 TKO,subsidiary,workday,wd5/wwecorp/IMG,2026-11-28,28,0,0
 TKO,subsidiary,workday,wd5/wwecorp/IMG,2026-11-29,27,0,0
+TKO,subsidiary,workday,wd5/wwecorp/IMG,2026-11-30,27,0,0
+TKO,subsidiary,workday,wd5/wwecorp/IMG,2026-12-01,28,0,0
 TMO,,workday,wd5/thermofisher/ThermoFisherCareers,2026-09-15,2888,0,0
 TMO,,workday,wd5/thermofisher/ThermoFisherCareers,2026-09-16,2857,0,0
 TMO,,workday,wd5/thermofisher/ThermoFisherCareers,2026-09-17,2827,0,0
@@ -19626,6 +20266,8 @@ TMO,,workday,wd5/thermofisher/ThermoFisherCareers,2026-11-26,3239,0,0
 TMO,,workday,wd5/thermofisher/ThermoFisherCareers,2026-11-27,3203,0,0
 TMO,,workday,wd5/thermofisher/ThermoFisherCareers,2026-11-28,3192,0,0
 TMO,,workday,wd5/thermofisher/ThermoFisherCareers,2026-11-29,3189,0,0
+TMO,,workday,wd5/thermofisher/ThermoFisherCareers,2026-11-30,3168,0,0
+TMO,,workday,wd5/thermofisher/ThermoFisherCareers,2026-12-01,3181,0,0
 TMUS,,workday,wd1/tmobile/External,2026-09-15,2000,0,1
 TMUS,,workday,wd1/tmobile/External,2026-09-16,2000,0,1
 TMUS,,workday,wd1/tmobile/External,2026-09-17,2000,0,1
@@ -19698,6 +20340,8 @@ TMUS,,workday,wd1/tmobile/External,2026-11-26,2389,0,0
 TMUS,,workday,wd1/tmobile/External,2026-11-27,2385,0,0
 TMUS,,workday,wd1/tmobile/External,2026-11-28,2384,0,0
 TMUS,,workday,wd1/tmobile/External,2026-11-29,2379,0,0
+TMUS,,workday,wd1/tmobile/External,2026-11-30,2372,0,0
+TMUS,,workday,wd1/tmobile/External,2026-12-01,2278,0,0
 TPR,,workday,wd108/tapestry/Tapestry_Careers,2026-09-15,2000,0,1
 TPR,,workday,wd108/tapestry/Tapestry_Careers,2026-09-16,2000,0,1
 TPR,,workday,wd108/tapestry/Tapestry_Careers,2026-09-17,2000,0,1
@@ -19770,6 +20414,8 @@ TPR,,workday,wd108/tapestry/Tapestry_Careers,2026-11-26,2000,0,1
 TPR,,workday,wd108/tapestry/Tapestry_Careers,2026-11-27,2360,0,0
 TPR,,workday,wd108/tapestry/Tapestry_Careers,2026-11-28,2334,0,0
 TPR,,workday,wd108/tapestry/Tapestry_Careers,2026-11-29,,1,0
+TPR,,workday,wd108/tapestry/Tapestry_Careers,2026-11-30,2275,0,0
+TPR,,workday,wd108/tapestry/Tapestry_Careers,2026-12-01,2284,0,0
 TRMB,,workday,wd1/trimble/TrimbleCareers,2026-09-15,233,0,0
 TRMB,,workday,wd1/trimble/TrimbleCareers,2026-09-16,243,0,0
 TRMB,,workday,wd1/trimble/TrimbleCareers,2026-09-17,251,0,0
@@ -19842,6 +20488,8 @@ TRMB,,workday,wd1/trimble/TrimbleCareers,2026-11-26,191,0,0
 TRMB,,workday,wd1/trimble/TrimbleCareers,2026-11-27,182,0,0
 TRMB,,workday,wd1/trimble/TrimbleCareers,2026-11-28,180,0,0
 TRMB,,workday,wd1/trimble/TrimbleCareers,2026-11-29,177,0,0
+TRMB,,workday,wd1/trimble/TrimbleCareers,2026-11-30,167,0,0
+TRMB,,workday,wd1/trimble/TrimbleCareers,2026-12-01,169,0,0
 TROW,,workday,wd5/troweprice/TRowePrice,2026-09-15,137,0,0
 TROW,,workday,wd5/troweprice/TRowePrice,2026-09-16,139,0,0
 TROW,,workday,wd5/troweprice/TRowePrice,2026-09-17,141,0,0
@@ -19914,6 +20562,8 @@ TROW,,workday,wd5/troweprice/TRowePrice,2026-11-26,140,0,0
 TROW,,workday,wd5/troweprice/TRowePrice,2026-11-27,140,0,0
 TROW,,workday,wd5/troweprice/TRowePrice,2026-11-28,142,0,0
 TROW,,workday,wd5/troweprice/TRowePrice,2026-11-29,142,0,0
+TROW,,workday,wd5/troweprice/TRowePrice,2026-11-30,142,0,0
+TROW,,workday,wd5/troweprice/TRowePrice,2026-12-01,139,0,0
 TRV,,workday,wd5/travelers/External,2026-09-15,341,0,0
 TRV,,workday,wd5/travelers/External,2026-09-16,344,0,0
 TRV,,workday,wd5/travelers/External,2026-09-17,348,0,0
@@ -19986,6 +20636,8 @@ TRV,,workday,wd5/travelers/External,2026-11-26,386,0,0
 TRV,,workday,wd5/travelers/External,2026-11-27,388,0,0
 TRV,,workday,wd5/travelers/External,2026-11-28,388,0,0
 TRV,,workday,wd5/travelers/External,2026-11-29,388,0,0
+TRV,,workday,wd5/travelers/External,2026-11-30,388,0,0
+TRV,,workday,wd5/travelers/External,2026-12-01,389,0,0
 TSN,,workday,wd5/tysonfoods/TSN,2026-09-15,617,0,0
 TSN,,workday,wd5/tysonfoods/TSN,2026-09-16,648,0,0
 TSN,,workday,wd5/tysonfoods/TSN,2026-09-17,649,0,0
@@ -20058,6 +20710,8 @@ TSN,,workday,wd5/tysonfoods/TSN,2026-11-26,741,0,0
 TSN,,workday,wd5/tysonfoods/TSN,2026-11-27,710,0,0
 TSN,,workday,wd5/tysonfoods/TSN,2026-11-28,696,0,0
 TSN,,workday,wd5/tysonfoods/TSN,2026-11-29,694,0,0
+TSN,,workday,wd5/tysonfoods/TSN,2026-11-30,599,0,0
+TSN,,workday,wd5/tysonfoods/TSN,2026-12-01,582,0,0
 TT,,workday,wd12/tranetechnologies/Trane_Technologies_Careers,2026-10-02,1682,0,0
 TT,,workday,wd12/tranetechnologies/Trane_Technologies_Careers,2026-10-03,1685,0,0
 TT,,workday,wd12/tranetechnologies/Trane_Technologies_Careers,2026-10-04,1683,0,0
@@ -20114,6 +20768,8 @@ TT,,workday,wd12/tranetechnologies/Trane_Technologies_Careers,2026-11-26,1350,0,
 TT,,workday,wd12/tranetechnologies/Trane_Technologies_Careers,2026-11-27,1332,0,0
 TT,,workday,wd12/tranetechnologies/Trane_Technologies_Careers,2026-11-28,1336,0,0
 TT,,workday,wd12/tranetechnologies/Trane_Technologies_Careers,2026-11-29,,1,0
+TT,,workday,wd12/tranetechnologies/Trane_Technologies_Careers,2026-11-30,1320,0,0
+TT,,workday,wd12/tranetechnologies/Trane_Technologies_Careers,2026-12-01,1310,0,0
 TWLO,,greenhouse,twilio,2026-08-29,134,0,0
 TWLO,,greenhouse,twilio,2026-08-30,134,0,0
 TWLO,,greenhouse,twilio,2026-08-31,132,0,0
@@ -20201,6 +20857,8 @@ TWLO,,greenhouse,twilio,2026-11-26,113,0,0
 TWLO,,greenhouse,twilio,2026-11-27,114,0,0
 TWLO,,greenhouse,twilio,2026-11-28,114,0,0
 TWLO,,greenhouse,twilio,2026-11-29,114,0,0
+TWLO,,greenhouse,twilio,2026-11-30,113,0,0
+TWLO,,greenhouse,twilio,2026-12-01,113,0,0
 TXT,,taleo,textron.taleo.net/textron/8140753014,2026-10-31,643,0,0
 TXT,,taleo,textron.taleo.net/textron/8140753014,2026-11-01,574,0,0
 TXT,,taleo,textron.taleo.net/textron/8140753014,2026-11-02,574,0,0
@@ -20229,6 +20887,8 @@ TXT,,taleo,textron.taleo.net/textron/8140753014,2026-11-26,535,0,0
 TXT,,taleo,textron.taleo.net/textron/8140753014,2026-11-27,534,0,0
 TXT,,taleo,textron.taleo.net/textron/8140753014,2026-11-28,536,0,0
 TXT,,taleo,textron.taleo.net/textron/8140753014,2026-11-29,535,0,0
+TXT,,taleo,textron.taleo.net/textron/8140753014,2026-11-30,534,0,0
+TXT,,taleo,textron.taleo.net/textron/8140753014,2026-12-01,522,0,0
 UAL,,phenom,careers.united.com/us/en,2026-10-04,134,0,0
 UAL,,phenom,careers.united.com/us/en,2026-10-05,128,0,0
 UAL,,phenom,careers.united.com/us/en,2026-10-06,129,0,0
@@ -20283,6 +20943,8 @@ UAL,,phenom,careers.united.com/us/en,2026-11-26,137,0,0
 UAL,,phenom,careers.united.com/us/en,2026-11-27,132,0,0
 UAL,,phenom,careers.united.com/us/en,2026-11-28,123,0,0
 UAL,,phenom,careers.united.com/us/en,2026-11-29,123,0,0
+UAL,,phenom,careers.united.com/us/en,2026-11-30,113,0,0
+UAL,,phenom,careers.united.com/us/en,2026-12-01,109,0,0
 UNP,,successfactors,up.jobs,2026-10-29,95,0,0
 UNP,,successfactors,up.jobs,2026-10-30,93,0,0
 UNP,,successfactors,up.jobs,2026-10-31,81,0,0
@@ -20313,6 +20975,8 @@ UNP,,successfactors,up.jobs,2026-11-26,87,0,0
 UNP,,successfactors,up.jobs,2026-11-27,87,0,0
 UNP,,successfactors,up.jobs,2026-11-28,85,0,0
 UNP,,successfactors,up.jobs,2026-11-29,82,0,0
+UNP,,successfactors,up.jobs,2026-11-30,79,0,0
+UNP,,successfactors,up.jobs,2026-12-01,58,0,0
 UPS,,workday,wd5/hcmportal/Search,2026-09-15,1524,0,0
 UPS,,workday,wd5/hcmportal/Search,2026-09-16,1561,0,0
 UPS,,workday,wd5/hcmportal/Search,2026-09-17,1573,0,0
@@ -20385,6 +21049,8 @@ UPS,,workday,wd5/hcmportal/Search,2026-11-26,1963,0,0
 UPS,,workday,wd5/hcmportal/Search,2026-11-27,1915,0,0
 UPS,,workday,wd5/hcmportal/Search,2026-11-28,1909,0,0
 UPS,,workday,wd5/hcmportal/Search,2026-11-29,1904,0,0
+UPS,,workday,wd5/hcmportal/Search,2026-11-30,1831,0,0
+UPS,,workday,wd5/hcmportal/Search,2026-12-01,1832,0,0
 URI,,workday,wd1/ur/URcareers,2026-09-15,1344,0,0
 URI,,workday,wd1/ur/URcareers,2026-09-16,1341,0,0
 URI,,workday,wd1/ur/URcareers,2026-09-17,1351,0,0
@@ -20457,6 +21123,8 @@ URI,,workday,wd1/ur/URcareers,2026-11-26,1186,0,0
 URI,,workday,wd1/ur/URcareers,2026-11-27,1185,0,0
 URI,,workday,wd1/ur/URcareers,2026-11-28,1182,0,0
 URI,,workday,wd1/ur/URcareers,2026-11-29,1182,0,0
+URI,,workday,wd1/ur/URcareers,2026-11-30,1177,0,0
+URI,,workday,wd1/ur/URcareers,2026-12-01,1177,0,0
 USB,,workday,wd1/usbank/US_Bank_Careers,2026-09-15,1313,0,0
 USB,,workday,wd1/usbank/US_Bank_Careers,2026-09-16,1324,0,0
 USB,,workday,wd1/usbank/US_Bank_Careers,2026-09-17,1351,0,0
@@ -20529,6 +21197,8 @@ USB,,workday,wd1/usbank/US_Bank_Careers,2026-11-26,1271,0,0
 USB,,workday,wd1/usbank/US_Bank_Careers,2026-11-27,1207,0,0
 USB,,workday,wd1/usbank/US_Bank_Careers,2026-11-28,1199,0,0
 USB,,workday,wd1/usbank/US_Bank_Careers,2026-11-29,1182,0,0
+USB,,workday,wd1/usbank/US_Bank_Careers,2026-11-30,935,0,0
+USB,,workday,wd1/usbank/US_Bank_Careers,2026-12-01,1010,0,0
 V,,workday,wd5/visa/Visa,2026-09-15,755,0,0
 V,,workday,wd5/visa/Visa,2026-09-16,762,0,0
 V,,workday,wd5/visa/Visa,2026-09-17,777,0,0
@@ -20601,6 +21271,8 @@ V,,workday,wd5/visa/Visa,2026-11-26,935,0,0
 V,,workday,wd5/visa/Visa,2026-11-27,937,0,0
 V,,workday,wd5/visa/Visa,2026-11-28,941,0,0
 V,,workday,wd5/visa/Visa,2026-11-29,940,0,0
+V,,workday,wd5/visa/Visa,2026-11-30,913,0,0
+V,,workday,wd5/visa/Visa,2026-12-01,932,0,0
 VEEV,,lever,veeva,2026-08-29,839,0,0
 VEEV,,lever,veeva,2026-08-30,839,0,0
 VEEV,,lever,veeva,2026-08-31,837,0,0
@@ -20688,6 +21360,8 @@ VEEV,,lever,veeva,2026-11-26,876,0,0
 VEEV,,lever,veeva,2026-11-27,874,0,0
 VEEV,,lever,veeva,2026-11-28,865,0,0
 VEEV,,lever,veeva,2026-11-29,865,0,0
+VEEV,,lever,veeva,2026-11-30,865,0,0
+VEEV,,lever,veeva,2026-12-01,866,0,0
 VLO,,taleo,valero.taleo.net/2/101430233,2026-10-31,42,0,0
 VLO,,taleo,valero.taleo.net/2/101430233,2026-11-01,43,0,0
 VLO,,taleo,valero.taleo.net/2/101430233,2026-11-02,42,0,0
@@ -20716,6 +21390,8 @@ VLO,,taleo,valero.taleo.net/2/101430233,2026-11-26,44,0,0
 VLO,,taleo,valero.taleo.net/2/101430233,2026-11-27,44,0,0
 VLO,,taleo,valero.taleo.net/2/101430233,2026-11-28,44,0,0
 VLO,,taleo,valero.taleo.net/2/101430233,2026-11-29,44,0,0
+VLO,,taleo,valero.taleo.net/2/101430233,2026-11-30,44,0,0
+VLO,,taleo,valero.taleo.net/2/101430233,2026-12-01,42,0,0
 VLTO,,workday,wd1/veralto/HachJobs,2026-10-02,112,0,0
 VLTO,,workday,wd1/veralto/HachJobs,2026-10-03,109,0,0
 VLTO,,workday,wd1/veralto/HachJobs,2026-10-04,109,0,0
@@ -20772,6 +21448,8 @@ VLTO,,workday,wd1/veralto/HachJobs,2026-11-26,107,0,0
 VLTO,,workday,wd1/veralto/HachJobs,2026-11-27,106,0,0
 VLTO,,workday,wd1/veralto/HachJobs,2026-11-28,106,0,0
 VLTO,,workday,wd1/veralto/HachJobs,2026-11-29,106,0,0
+VLTO,,workday,wd1/veralto/HachJobs,2026-11-30,101,0,0
+VLTO,,workday,wd1/veralto/HachJobs,2026-12-01,106,0,0
 VLTO,,workday,wd1/veralto/X-RiteJobs,2026-10-02,14,0,0
 VLTO,,workday,wd1/veralto/X-RiteJobs,2026-10-03,15,0,0
 VLTO,,workday,wd1/veralto/X-RiteJobs,2026-10-04,15,0,0
@@ -20828,6 +21506,8 @@ VLTO,,workday,wd1/veralto/X-RiteJobs,2026-11-26,31,0,0
 VLTO,,workday,wd1/veralto/X-RiteJobs,2026-11-27,31,0,0
 VLTO,,workday,wd1/veralto/X-RiteJobs,2026-11-28,31,0,0
 VLTO,,workday,wd1/veralto/X-RiteJobs,2026-11-29,31,0,0
+VLTO,,workday,wd1/veralto/X-RiteJobs,2026-11-30,30,0,0
+VLTO,,workday,wd1/veralto/X-RiteJobs,2026-12-01,30,0,0
 VRSN,,greenhouse,verisign,2026-08-29,20,0,0
 VRSN,,greenhouse,verisign,2026-08-30,20,0,0
 VRSN,,greenhouse,verisign,2026-08-31,19,0,0
@@ -20915,6 +21595,8 @@ VRSN,,greenhouse,verisign,2026-11-26,14,0,0
 VRSN,,greenhouse,verisign,2026-11-27,14,0,0
 VRSN,,greenhouse,verisign,2026-11-28,14,0,0
 VRSN,,greenhouse,verisign,2026-11-29,14,0,0
+VRSN,,greenhouse,verisign,2026-11-30,14,0,0
+VRSN,,greenhouse,verisign,2026-12-01,14,0,0
 VRT,,oracle,egup.fa.us2.oraclecloud.com/CX,2026-10-29,2301,0,0
 VRT,,oracle,egup.fa.us2.oraclecloud.com/CX,2026-10-30,2277,0,0
 VRT,,oracle,egup.fa.us2.oraclecloud.com/CX,2026-10-31,2271,0,0
@@ -20945,6 +21627,8 @@ VRT,,oracle,egup.fa.us2.oraclecloud.com/CX,2026-11-26,2355,0,0
 VRT,,oracle,egup.fa.us2.oraclecloud.com/CX,2026-11-27,2352,0,0
 VRT,,oracle,egup.fa.us2.oraclecloud.com/CX,2026-11-28,2347,0,0
 VRT,,oracle,egup.fa.us2.oraclecloud.com/CX,2026-11-29,2362,0,0
+VRT,,oracle,egup.fa.us2.oraclecloud.com/CX,2026-11-30,2349,0,0
+VRT,,oracle,egup.fa.us2.oraclecloud.com/CX,2026-12-01,2328,0,0
 VRTX,,workday,wd501/vrtx/vertex_careers,2026-10-09,307,0,0
 VRTX,,workday,wd501/vrtx/vertex_careers,2026-10-10,307,0,0
 VRTX,,workday,wd501/vrtx/vertex_careers,2026-10-11,307,0,0
@@ -20995,6 +21679,8 @@ VRTX,,workday,wd501/vrtx/vertex_careers,2026-11-26,246,0,0
 VRTX,,workday,wd501/vrtx/vertex_careers,2026-11-27,244,0,0
 VRTX,,workday,wd501/vrtx/vertex_careers,2026-11-28,244,0,0
 VRTX,,workday,wd501/vrtx/vertex_careers,2026-11-29,244,0,0
+VRTX,,workday,wd501/vrtx/vertex_careers,2026-11-30,242,0,0
+VRTX,,workday,wd501/vrtx/vertex_careers,2026-12-01,239,0,0
 VST,,workday,wd5/vst/vistra_careers,2026-10-02,166,0,0
 VST,,workday,wd5/vst/vistra_careers,2026-10-03,163,0,0
 VST,,workday,wd5/vst/vistra_careers,2026-10-04,163,0,0
@@ -21051,6 +21737,8 @@ VST,,workday,wd5/vst/vistra_careers,2026-11-26,170,0,0
 VST,,workday,wd5/vst/vistra_careers,2026-11-27,170,0,0
 VST,,workday,wd5/vst/vistra_careers,2026-11-28,170,0,0
 VST,,workday,wd5/vst/vistra_careers,2026-11-29,170,0,0
+VST,,workday,wd5/vst/vistra_careers,2026-11-30,170,0,0
+VST,,workday,wd5/vst/vistra_careers,2026-12-01,175,0,0
 VTR,,workday,wd503/ventas/ventas_careers,2026-10-02,6,0,0
 VTR,,workday,wd503/ventas/ventas_careers,2026-10-03,6,0,0
 VTR,,workday,wd503/ventas/ventas_careers,2026-10-04,6,0,0
@@ -21107,6 +21795,8 @@ VTR,,workday,wd503/ventas/ventas_careers,2026-11-26,7,0,0
 VTR,,workday,wd503/ventas/ventas_careers,2026-11-27,7,0,0
 VTR,,workday,wd503/ventas/ventas_careers,2026-11-28,7,0,0
 VTR,,workday,wd503/ventas/ventas_careers,2026-11-29,7,0,0
+VTR,,workday,wd503/ventas/ventas_careers,2026-11-30,7,0,0
+VTR,,workday,wd503/ventas/ventas_careers,2026-12-01,7,0,0
 VTRS,,workday,wd5/viatris/External,2026-09-15,363,0,0
 VTRS,,workday,wd5/viatris/External,2026-09-16,367,0,0
 VTRS,,workday,wd5/viatris/External,2026-09-17,376,0,0
@@ -21179,6 +21869,8 @@ VTRS,,workday,wd5/viatris/External,2026-11-26,312,0,0
 VTRS,,workday,wd5/viatris/External,2026-11-27,317,0,0
 VTRS,,workday,wd5/viatris/External,2026-11-28,318,0,0
 VTRS,,workday,wd5/viatris/External,2026-11-29,318,0,0
+VTRS,,workday,wd5/viatris/External,2026-11-30,314,0,0
+VTRS,,workday,wd5/viatris/External,2026-12-01,303,0,0
 VZ,,workday,wd12/verizon/verizon-careers,2026-10-02,1049,0,0
 VZ,,workday,wd12/verizon/verizon-careers,2026-10-03,1055,0,0
 VZ,,workday,wd12/verizon/verizon-careers,2026-10-04,1031,0,0
@@ -21235,6 +21927,8 @@ VZ,,workday,wd12/verizon/verizon-careers,2026-11-26,1224,0,0
 VZ,,workday,wd12/verizon/verizon-careers,2026-11-27,1199,0,0
 VZ,,workday,wd12/verizon/verizon-careers,2026-11-28,1164,0,0
 VZ,,workday,wd12/verizon/verizon-careers,2026-11-29,,1,0
+VZ,,workday,wd12/verizon/verizon-careers,2026-11-30,1007,0,0
+VZ,,workday,wd12/verizon/verizon-careers,2026-12-01,1064,0,0
 WDAY,,workday,wd5/workday/Workday,2026-09-15,374,0,0
 WDAY,,workday,wd5/workday/Workday,2026-09-16,378,0,0
 WDAY,,workday,wd5/workday/Workday,2026-09-17,384,0,0
@@ -21307,6 +22001,8 @@ WDAY,,workday,wd5/workday/Workday,2026-11-26,343,0,0
 WDAY,,workday,wd5/workday/Workday,2026-11-27,335,0,0
 WDAY,,workday,wd5/workday/Workday,2026-11-28,332,0,0
 WDAY,,workday,wd5/workday/Workday,2026-11-29,332,0,0
+WDAY,,workday,wd5/workday/Workday,2026-11-30,308,0,0
+WDAY,,workday,wd5/workday/Workday,2026-12-01,322,0,0
 WFC,,workday,wd1/wf/wellsfargojobs,2026-09-15,1706,0,0
 WFC,,workday,wd1/wf/wellsfargojobs,2026-09-16,1812,0,0
 WFC,,workday,wd1/wf/wellsfargojobs,2026-09-17,1849,0,0
@@ -21379,6 +22075,8 @@ WFC,,workday,wd1/wf/wellsfargojobs,2026-11-26,1560,0,0
 WFC,,workday,wd1/wf/wellsfargojobs,2026-11-27,1408,0,0
 WFC,,workday,wd1/wf/wellsfargojobs,2026-11-28,1308,0,0
 WFC,,workday,wd1/wf/wellsfargojobs,2026-11-29,,1,0
+WFC,,workday,wd1/wf/wellsfargojobs,2026-11-30,996,0,0
+WFC,,workday,wd1/wf/wellsfargojobs,2026-12-01,1079,0,0
 WMB,,workday,wd5/williams/External,2026-10-02,123,0,0
 WMB,,workday,wd5/williams/External,2026-10-03,125,0,0
 WMB,,workday,wd5/williams/External,2026-10-04,125,0,0
@@ -21435,6 +22133,8 @@ WMB,,workday,wd5/williams/External,2026-11-26,117,0,0
 WMB,,workday,wd5/williams/External,2026-11-27,117,0,0
 WMB,,workday,wd5/williams/External,2026-11-28,117,0,0
 WMB,,workday,wd5/williams/External,2026-11-29,117,0,0
+WMB,,workday,wd5/williams/External,2026-11-30,115,0,0
+WMB,,workday,wd5/williams/External,2026-12-01,119,0,0
 WMB,,workday,wd5/williams/PowerExternal,2026-10-02,40,0,0
 WMB,,workday,wd5/williams/PowerExternal,2026-10-03,40,0,0
 WMB,,workday,wd5/williams/PowerExternal,2026-10-04,40,0,0
@@ -21491,6 +22191,8 @@ WMB,,workday,wd5/williams/PowerExternal,2026-11-26,26,0,0
 WMB,,workday,wd5/williams/PowerExternal,2026-11-27,26,0,0
 WMB,,workday,wd5/williams/PowerExternal,2026-11-28,26,0,0
 WMB,,workday,wd5/williams/PowerExternal,2026-11-29,26,0,0
+WMB,,workday,wd5/williams/PowerExternal,2026-11-30,26,0,0
+WMB,,workday,wd5/williams/PowerExternal,2026-12-01,26,0,0
 WMT,,workday,wd504/walmart/WalmartExternal,2026-10-06,1955,0,0
 WMT,,workday,wd504/walmart/WalmartExternal,2026-10-07,1979,0,0
 WMT,,workday,wd504/walmart/WalmartExternal,2026-10-09,1986,0,0
@@ -21543,6 +22245,8 @@ WMT,,workday,wd504/walmart/WalmartExternal,2026-11-26,1987,0,0
 WMT,,workday,wd504/walmart/WalmartExternal,2026-11-27,1991,0,0
 WMT,,workday,wd504/walmart/WalmartExternal,2026-11-28,1978,0,0
 WMT,,workday,wd504/walmart/WalmartExternal,2026-11-29,1978,0,0
+WMT,,workday,wd504/walmart/WalmartExternal,2026-11-30,1980,0,0
+WMT,,workday,wd504/walmart/WalmartExternal,2026-12-01,1998,0,1
 WSM,,oracle,ehac.fa.us6.oraclecloud.com/CX_1,2026-10-29,1109,0,0
 WSM,,oracle,ehac.fa.us6.oraclecloud.com/CX_1,2026-10-30,1114,0,0
 WSM,,oracle,ehac.fa.us6.oraclecloud.com/CX_1,2026-10-31,1116,0,0
@@ -21573,6 +22277,8 @@ WSM,,oracle,ehac.fa.us6.oraclecloud.com/CX_1,2026-11-26,1103,0,0
 WSM,,oracle,ehac.fa.us6.oraclecloud.com/CX_1,2026-11-27,1104,0,0
 WSM,,oracle,ehac.fa.us6.oraclecloud.com/CX_1,2026-11-28,1103,0,0
 WSM,,oracle,ehac.fa.us6.oraclecloud.com/CX_1,2026-11-29,1102,0,0
+WSM,,oracle,ehac.fa.us6.oraclecloud.com/CX_1,2026-11-30,1101,0,0
+WSM,,oracle,ehac.fa.us6.oraclecloud.com/CX_1,2026-12-01,1092,0,0
 WST,,successfactors,careers.westpharma.com,2026-10-29,263,0,0
 WST,,successfactors,careers.westpharma.com,2026-10-30,271,0,0
 WST,,successfactors,careers.westpharma.com,2026-10-31,260,0,0
@@ -21603,6 +22309,8 @@ WST,,successfactors,careers.westpharma.com,2026-11-26,280,0,0
 WST,,successfactors,careers.westpharma.com,2026-11-27,279,0,0
 WST,,successfactors,careers.westpharma.com,2026-11-28,279,0,0
 WST,,successfactors,careers.westpharma.com,2026-11-29,279,0,0
+WST,,successfactors,careers.westpharma.com,2026-11-30,282,0,0
+WST,,successfactors,careers.westpharma.com,2026-12-01,284,0,0
 XEL,,workday,wd1/xcelenergy/External,2026-09-15,237,0,0
 XEL,,workday,wd1/xcelenergy/External,2026-09-16,240,0,0
 XEL,,workday,wd1/xcelenergy/External,2026-09-17,249,0,0
@@ -21675,6 +22383,8 @@ XEL,,workday,wd1/xcelenergy/External,2026-11-26,128,0,0
 XEL,,workday,wd1/xcelenergy/External,2026-11-27,122,0,0
 XEL,,workday,wd1/xcelenergy/External,2026-11-28,119,0,0
 XEL,,workday,wd1/xcelenergy/External,2026-11-29,112,0,0
+XEL,,workday,wd1/xcelenergy/External,2026-11-30,99,0,0
+XEL,,workday,wd1/xcelenergy/External,2026-12-01,97,0,0
 XYL,,workday,wd5/xylem/xylem-careers,2026-09-15,547,0,0
 XYL,,workday,wd5/xylem/xylem-careers,2026-09-16,551,0,0
 XYL,,workday,wd5/xylem/xylem-careers,2026-09-17,551,0,0
@@ -21747,6 +22457,8 @@ XYL,,workday,wd5/xylem/xylem-careers,2026-11-26,486,0,0
 XYL,,workday,wd5/xylem/xylem-careers,2026-11-27,494,0,0
 XYL,,workday,wd5/xylem/xylem-careers,2026-11-28,495,0,0
 XYL,,workday,wd5/xylem/xylem-careers,2026-11-29,495,0,0
+XYL,,workday,wd5/xylem/xylem-careers,2026-11-30,491,0,0
+XYL,,workday,wd5/xylem/xylem-careers,2026-12-01,488,0,0
 XYZ,,greenhouse,block,2026-08-29,191,0,0
 XYZ,,greenhouse,block,2026-08-30,191,0,0
 XYZ,,greenhouse,block,2026-08-31,191,0,0
@@ -21834,6 +22546,8 @@ XYZ,,greenhouse,block,2026-11-26,183,0,0
 XYZ,,greenhouse,block,2026-11-27,183,0,0
 XYZ,,greenhouse,block,2026-11-28,183,0,0
 XYZ,,greenhouse,block,2026-11-29,183,0,0
+XYZ,,greenhouse,block,2026-11-30,183,0,0
+XYZ,,greenhouse,block,2026-12-01,183,0,0
 ZBRA,,workday,wd501/zebra/Zebra_careers,2026-09-15,237,0,0
 ZBRA,,workday,wd501/zebra/Zebra_careers,2026-09-16,245,0,0
 ZBRA,,workday,wd501/zebra/Zebra_careers,2026-09-17,247,0,0
@@ -21906,6 +22620,8 @@ ZBRA,,workday,wd501/zebra/Zebra_careers,2026-11-26,252,0,0
 ZBRA,,workday,wd501/zebra/Zebra_careers,2026-11-27,248,0,0
 ZBRA,,workday,wd501/zebra/Zebra_careers,2026-11-28,245,0,0
 ZBRA,,workday,wd501/zebra/Zebra_careers,2026-11-29,244,0,0
+ZBRA,,workday,wd501/zebra/Zebra_careers,2026-11-30,246,0,0
+ZBRA,,workday,wd501/zebra/Zebra_careers,2026-12-01,247,0,0
 ZTS,,workday,wd5/zoetis/zoetis,2026-09-15,116,0,0
 ZTS,,workday,wd5/zoetis/zoetis,2026-09-16,123,0,0
 ZTS,,workday,wd5/zoetis/zoetis,2026-09-17,128,0,0
@@ -21978,3 +22694,5 @@ ZTS,,workday,wd5/zoetis/zoetis,2026-11-26,183,0,0
 ZTS,,workday,wd5/zoetis/zoetis,2026-11-27,171,0,0
 ZTS,,workday,wd5/zoetis/zoetis,2026-11-28,169,0,0
 ZTS,,workday,wd5/zoetis/zoetis,2026-11-29,165,0,0
+ZTS,,workday,wd5/zoetis/zoetis,2026-11-30,150,0,0
+ZTS,,workday,wd5/zoetis/zoetis,2026-12-01,147,0,0
