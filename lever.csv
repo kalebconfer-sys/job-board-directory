@@ -85,7 +85,7 @@ lever,markt-pilot,markt-pilot,https://jobs.eu.lever.co/markt-pilot,https://api.e
 lever,mavenoid,mavenoid,https://jobs.eu.lever.co/mavenoid,https://api.eu.lever.co/v0/postings/mavenoid?mode=json,0,observed,EU
 lever,mega,mega,https://jobs.lever.co/mega,https://api.lever.co/v0/postings/mega?mode=json,12,observed,US
 lever,metlife,metlife,https://jobs.lever.co/metlife,https://api.lever.co/v0/postings/metlife?mode=json,39,observed,US
-lever,mobileye,mobileye,https://jobs.eu.lever.co/mobileye,https://api.eu.lever.co/v0/postings/mobileye?mode=json,176,observed,EU
+lever,mobileye,mobileye,https://jobs.eu.lever.co/mobileye,https://api.eu.lever.co/v0/postings/mobileye?mode=json,164,observed,EU
 lever,neon,neon,https://jobs.lever.co/neon,https://api.lever.co/v0/postings/neon?mode=json,8,observed,US
 lever,newton,newton,https://jobs.lever.co/newton,https://api.lever.co/v0/postings/newton?mode=json,2,observed,US
 lever,numan,numan,https://jobs.eu.lever.co/numan,https://api.eu.lever.co/v0/postings/numan?mode=json,8,observed,EU
@@ -99,7 +99,7 @@ lever,orasio,orasio,https://jobs.eu.lever.co/orasio,https://api.eu.lever.co/v0/p
 lever,outreach,outreach,https://jobs.lever.co/outreach,https://api.lever.co/v0/postings/outreach?mode=json,18,observed,US
 lever,ovoko,ovoko,https://jobs.eu.lever.co/ovoko,https://api.eu.lever.co/v0/postings/ovoko?mode=json,28,observed,EU
 lever,palantir,palantir,https://jobs.lever.co/palantir,https://api.lever.co/v0/postings/palantir?mode=json,302,observed,US
-lever,pattern,pattern,https://jobs.lever.co/pattern,https://api.lever.co/v0/postings/pattern?mode=json,88,observed,US
+lever,pattern,pattern,https://jobs.lever.co/pattern,https://api.lever.co/v0/postings/pattern?mode=json,87,observed,US
 lever,paydock,paydock,https://jobs.eu.lever.co/paydock,https://api.eu.lever.co/v0/postings/paydock?mode=json,0,observed,EU
 lever,peppy,peppy,https://jobs.eu.lever.co/peppy,https://api.eu.lever.co/v0/postings/peppy?mode=json,2,observed,EU
 lever,plexus,plexus,https://jobs.lever.co/plexus,https://api.lever.co/v0/postings/plexus?mode=json,2,observed,US
