@@ -22,7 +22,7 @@ lever,cambiumnetworks,cambiumnetworks,https://jobs.lever.co/cambiumnetworks,http
 lever,capital,capital,https://jobs.lever.co/capital,https://api.lever.co/v0/postings/capital?mode=json,32,observed,US
 lever,cirrus,cirrus,https://jobs.eu.lever.co/cirrus,https://api.eu.lever.co/v0/postings/cirrus?mode=json,125,observed,EU
 lever,cleanspark,cleanspark,https://jobs.lever.co/cleanspark,https://api.lever.co/v0/postings/cleanspark?mode=json,15,observed,US
-lever,cloudinary,cloudinary,https://jobs.lever.co/cloudinary,https://api.lever.co/v0/postings/cloudinary?mode=json,12,observed,US
+lever,cloudinary,cloudinary,https://jobs.lever.co/cloudinary,https://api.lever.co/v0/postings/cloudinary?mode=json,14,observed,US
 lever,coinspaid,coinspaid,https://jobs.eu.lever.co/coinspaid,https://api.eu.lever.co/v0/postings/coinspaid?mode=json,27,observed,EU
 lever,controlai,controlai,https://jobs.eu.lever.co/controlai,https://api.eu.lever.co/v0/postings/controlai?mode=json,7,observed,EU
 lever,coretechsecurity,coretechsecurity,https://jobs.eu.lever.co/coretechsecurity,https://api.eu.lever.co/v0/postings/coretechsecurity?mode=json,9,observed,EU
@@ -59,7 +59,7 @@ lever,harmony,harmony,https://jobs.lever.co/harmony,https://api.lever.co/v0/post
 lever,healthcare,healthcare,https://jobs.lever.co/healthcare,https://api.lever.co/v0/postings/healthcare?mode=json,5,observed,US
 lever,hkr,hkr,https://jobs.eu.lever.co/hkr,https://api.eu.lever.co/v0/postings/hkr?mode=json,16,observed,EU
 lever,horizon,horizon,https://jobs.lever.co/horizon,https://api.lever.co/v0/postings/horizon?mode=json,1,observed,US
-lever,idt,idt,https://jobs.lever.co/idt,https://api.lever.co/v0/postings/idt?mode=json,109,observed,US
+lever,idt,idt,https://jobs.lever.co/idt,https://api.lever.co/v0/postings/idt?mode=json,110,observed,US
 lever,immuta,immuta,https://jobs.lever.co/immuta,https://api.lever.co/v0/postings/immuta?mode=json,7,observed,US
 lever,infinitygroup,infinitygroup,https://jobs.eu.lever.co/infinitygroup,https://api.eu.lever.co/v0/postings/infinitygroup?mode=json,8,observed,EU
 lever,innodata,innodata,https://jobs.lever.co/innodata,https://api.lever.co/v0/postings/innodata?mode=json,3,observed,US
@@ -85,7 +85,7 @@ lever,markt-pilot,markt-pilot,https://jobs.eu.lever.co/markt-pilot,https://api.e
 lever,mavenoid,mavenoid,https://jobs.eu.lever.co/mavenoid,https://api.eu.lever.co/v0/postings/mavenoid?mode=json,0,observed,EU
 lever,mega,mega,https://jobs.lever.co/mega,https://api.lever.co/v0/postings/mega?mode=json,12,observed,US
 lever,metlife,metlife,https://jobs.lever.co/metlife,https://api.lever.co/v0/postings/metlife?mode=json,39,observed,US
-lever,mobileye,mobileye,https://jobs.eu.lever.co/mobileye,https://api.eu.lever.co/v0/postings/mobileye?mode=json,169,observed,EU
+lever,mobileye,mobileye,https://jobs.eu.lever.co/mobileye,https://api.eu.lever.co/v0/postings/mobileye?mode=json,166,observed,EU
 lever,neon,neon,https://jobs.lever.co/neon,https://api.lever.co/v0/postings/neon?mode=json,7,observed,US
 lever,newton,newton,https://jobs.lever.co/newton,https://api.lever.co/v0/postings/newton?mode=json,2,observed,US
 lever,numan,numan,https://jobs.eu.lever.co/numan,https://api.eu.lever.co/v0/postings/numan?mode=json,12,observed,EU
