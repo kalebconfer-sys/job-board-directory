@@ -18,7 +18,7 @@ lever,bloom,bloom,https://jobs.lever.co/bloom,https://api.lever.co/v0/postings/b
 lever,blue,blue,https://jobs.lever.co/blue,https://api.lever.co/v0/postings/blue?mode=json,12,observed,US
 lever,byborgenterprises,byborgenterprises,https://jobs.eu.lever.co/byborgenterprises,https://api.eu.lever.co/v0/postings/byborgenterprises?mode=json,11,observed,EU
 lever,callan,callan,https://jobs.lever.co/callan,https://api.lever.co/v0/postings/callan?mode=json,5,observed,US
-lever,cambiumnetworks,cambiumnetworks,https://jobs.lever.co/cambiumnetworks,https://api.lever.co/v0/postings/cambiumnetworks?mode=json,4,observed,US
+lever,cambiumnetworks,cambiumnetworks,https://jobs.lever.co/cambiumnetworks,https://api.lever.co/v0/postings/cambiumnetworks?mode=json,3,observed,US
 lever,capital,capital,https://jobs.lever.co/capital,https://api.lever.co/v0/postings/capital?mode=json,40,observed,US
 lever,cirrus,cirrus,https://jobs.eu.lever.co/cirrus,https://api.eu.lever.co/v0/postings/cirrus?mode=json,124,observed,EU
 lever,cleanspark,cleanspark,https://jobs.lever.co/cleanspark,https://api.lever.co/v0/postings/cleanspark?mode=json,9,observed,US
@@ -27,7 +27,7 @@ lever,coinspaid,coinspaid,https://jobs.eu.lever.co/coinspaid,https://api.eu.leve
 lever,controlai,controlai,https://jobs.eu.lever.co/controlai,https://api.eu.lever.co/v0/postings/controlai?mode=json,6,observed,EU
 lever,coretechsecurity,coretechsecurity,https://jobs.eu.lever.co/coretechsecurity,https://api.eu.lever.co/v0/postings/coretechsecurity?mode=json,11,observed,EU
 lever,creatio,creatio,https://jobs.eu.lever.co/creatio,https://api.eu.lever.co/v0/postings/creatio?mode=json,91,observed,EU
-lever,crypto,crypto,https://jobs.lever.co/crypto,https://api.lever.co/v0/postings/crypto?mode=json,102,observed,US
+lever,crypto,crypto,https://jobs.lever.co/crypto,https://api.lever.co/v0/postings/crypto?mode=json,105,observed,US
 lever,csmcy,csmcy,https://jobs.eu.lever.co/csmcy,https://api.eu.lever.co/v0/postings/csmcy?mode=json,207,observed,EU
 lever,diabolocom,diabolocom,https://jobs.eu.lever.co/diabolocom,https://api.eu.lever.co/v0/postings/diabolocom?mode=json,9,observed,EU
 lever,dlocal,dlocal,https://jobs.lever.co/dlocal,https://api.lever.co/v0/postings/dlocal?mode=json,0,observed,US
@@ -85,7 +85,7 @@ lever,markt-pilot,markt-pilot,https://jobs.eu.lever.co/markt-pilot,https://api.e
 lever,mavenoid,mavenoid,https://jobs.eu.lever.co/mavenoid,https://api.eu.lever.co/v0/postings/mavenoid?mode=json,0,observed,EU
 lever,mega,mega,https://jobs.lever.co/mega,https://api.lever.co/v0/postings/mega?mode=json,12,observed,US
 lever,metlife,metlife,https://jobs.lever.co/metlife,https://api.lever.co/v0/postings/metlife?mode=json,39,observed,US
-lever,mobileye,mobileye,https://jobs.eu.lever.co/mobileye,https://api.eu.lever.co/v0/postings/mobileye?mode=json,155,observed,EU
+lever,mobileye,mobileye,https://jobs.eu.lever.co/mobileye,https://api.eu.lever.co/v0/postings/mobileye?mode=json,154,observed,EU
 lever,neon,neon,https://jobs.lever.co/neon,https://api.lever.co/v0/postings/neon?mode=json,6,observed,US
 lever,newton,newton,https://jobs.lever.co/newton,https://api.lever.co/v0/postings/newton?mode=json,2,observed,US
 lever,numan,numan,https://jobs.eu.lever.co/numan,https://api.eu.lever.co/v0/postings/numan?mode=json,12,observed,EU
@@ -147,7 +147,7 @@ lever,tuumplatform,tuumplatform,https://jobs.eu.lever.co/tuumplatform,https://ap
 lever,unify,unify,https://jobs.lever.co/unify,https://api.lever.co/v0/postings/unify?mode=json,9,observed,US
 lever,unusual,unusual,https://jobs.lever.co/unusual,https://api.lever.co/v0/postings/unusual?mode=json,8,observed,US
 lever,unzer,unzer,https://jobs.eu.lever.co/unzer,https://api.eu.lever.co/v0/postings/unzer?mode=json,11,observed,EU
-lever,veeva,veeva,https://jobs.lever.co/veeva,https://api.lever.co/v0/postings/veeva?mode=json,873,observed,US
+lever,veeva,veeva,https://jobs.lever.co/veeva,https://api.lever.co/v0/postings/veeva?mode=json,872,observed,US
 lever,verygoodsecurity,verygoodsecurity,https://jobs.lever.co/verygoodsecurity,https://api.lever.co/v0/postings/verygoodsecurity?mode=json,14,observed,US
 lever,vida,vida,https://jobs.lever.co/vida,https://api.lever.co/v0/postings/vida?mode=json,8,observed,US
 lever,visionrt,visionrt,https://jobs.eu.lever.co/visionrt,https://api.eu.lever.co/v0/postings/visionrt?mode=json,6,observed,EU
@@ -161,4 +161,4 @@ lever,wypoon,wypoon,https://jobs.eu.lever.co/wypoon,https://api.eu.lever.co/v0/p
 lever,xentral,xentral,https://jobs.eu.lever.co/xentral,https://api.eu.lever.co/v0/postings/xentral?mode=json,2,observed,EU
 lever,xm,xm,https://jobs.eu.lever.co/xm,https://api.eu.lever.co/v0/postings/xm?mode=json,79,observed,EU
 lever,zeta,zeta,https://jobs.lever.co/zeta,https://api.lever.co/v0/postings/zeta?mode=json,32,observed,US
-lever,zoox,zoox,https://jobs.lever.co/zoox,https://api.lever.co/v0/postings/zoox?mode=json,272,observed,US
+lever,zoox,zoox,https://jobs.lever.co/zoox,https://api.lever.co/v0/postings/zoox?mode=json,273,observed,US
