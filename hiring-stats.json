@@ -1,37 +1,37 @@
 {
- "closed": 342819,
- "closures_provable": 52677,
- "closures_provable_pct": 15.4,
- "companies": 7685,
+ "closed": 324438,
+ "closures_provable": 48804,
+ "closures_provable_pct": 15.0,
+ "companies": 7309,
  "control": {
-  "baseline_day": "2026-12-16",
+  "baseline_day": "2026-12-17",
   "control_median_lag": 36,
-  "control_within_2d_pct": 6.1,
+  "control_within_2d_pct": 5.3,
   "opened_median_lag": 8,
-  "opened_within_2d_pct": 20.8,
-  "reference_day": "2026-12-23",
-  "separation": 3.4,
+  "opened_within_2d_pct": 18.9,
+  "reference_day": "2026-12-24",
+  "separation": 3.6,
   "usable_as_evidence": false
  },
- "coverage_rows": 394577,
+ "coverage_rows": 480454,
  "days": 7,
- "events": 553121,
- "first_day": "2026-12-16",
+ "events": 629749,
+ "first_day": "2026-12-17",
  "freshness": {
-  "measured": 50018,
+  "measured": 48012,
   "median_lag": 5,
-  "stale_over_7d": 23612,
-  "stale_over_7d_pct": 47.2,
-  "within_2d": 23853,
-  "within_2d_pct": 47.7
+  "stale_over_7d": 23076,
+  "stale_over_7d_pct": 48.1,
+  "within_2d": 22578,
+  "within_2d_pct": 47.0
  },
- "last_day": "2026-12-23",
+ "last_day": "2026-12-24",
  "location": {
-  "placed": 24946,
-  "placed_pct": 15.7,
+  "placed": 22552,
+  "placed_pct": 15.1,
   "places": 57,
-  "unplaced": 133598
+  "unplaced": 126743
  },
- "location_moves": 61384,
- "opened": 210302
+ "location_moves": 60143,
+ "opened": 305311
 }
