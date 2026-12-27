@@ -19,7 +19,7 @@ lever,blue,blue,https://jobs.lever.co/blue,https://api.lever.co/v0/postings/blue
 lever,byborgenterprises,byborgenterprises,https://jobs.eu.lever.co/byborgenterprises,https://api.eu.lever.co/v0/postings/byborgenterprises?mode=json,11,observed,EU
 lever,callan,callan,https://jobs.lever.co/callan,https://api.lever.co/v0/postings/callan?mode=json,5,observed,US
 lever,cambiumnetworks,cambiumnetworks,https://jobs.lever.co/cambiumnetworks,https://api.lever.co/v0/postings/cambiumnetworks?mode=json,3,observed,US
-lever,capital,capital,https://jobs.lever.co/capital,https://api.lever.co/v0/postings/capital?mode=json,39,observed,US
+lever,capital,capital,https://jobs.lever.co/capital,https://api.lever.co/v0/postings/capital?mode=json,38,observed,US
 lever,cirrus,cirrus,https://jobs.eu.lever.co/cirrus,https://api.eu.lever.co/v0/postings/cirrus?mode=json,123,observed,EU
 lever,cleanspark,cleanspark,https://jobs.lever.co/cleanspark,https://api.lever.co/v0/postings/cleanspark?mode=json,9,observed,US
 lever,cloudinary,cloudinary,https://jobs.lever.co/cloudinary,https://api.lever.co/v0/postings/cloudinary?mode=json,17,observed,US
@@ -161,4 +161,4 @@ lever,wypoon,wypoon,https://jobs.eu.lever.co/wypoon,https://api.eu.lever.co/v0/p
 lever,xentral,xentral,https://jobs.eu.lever.co/xentral,https://api.eu.lever.co/v0/postings/xentral?mode=json,0,observed,EU
 lever,xm,xm,https://jobs.eu.lever.co/xm,https://api.eu.lever.co/v0/postings/xm?mode=json,74,observed,EU
 lever,zeta,zeta,https://jobs.lever.co/zeta,https://api.lever.co/v0/postings/zeta?mode=json,31,observed,US
-lever,zoox,zoox,https://jobs.lever.co/zoox,https://api.lever.co/v0/postings/zoox?mode=json,286,observed,US
+lever,zoox,zoox,https://jobs.lever.co/zoox,https://api.lever.co/v0/postings/zoox?mode=json,284,observed,US
