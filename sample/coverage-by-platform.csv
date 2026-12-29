@@ -1,18 +1,18 @@
 ats,boards,roles_fetched,vendor_publishes_count,boards_verified_complete,boards_count_mismatch,boards_unreachable
-greenhouse,3576,129723,yes,3350,0,226
-bamboohr,3492,24353,yes,3397,0,95
-ashby,2486,46213,no,0,0,154
-workable,1875,45425,no,0,0,308
-workday,1371,491660,yes,1283,3,41
-recruitee,1043,17058,no,0,0,58
-personio,866,8815,no,0,0,29
-rippling,864,8149,no,0,0,31
-lever,163,7287,no,0,0,12
-oracle,18,21274,yes,16,2,0
-successfactors,18,5575,yes,18,0,0
-eightfold,8,4363,yes,5,2,1
+greenhouse,3576,129615,yes,3350,0,226
+bamboohr,3492,24296,yes,3396,0,96
+ashby,2486,46100,no,0,0,155
+workable,1875,42854,no,0,0,331
+workday,1371,482388,yes,1270,2,57
+recruitee,1043,16869,no,0,0,61
+personio,866,8845,no,0,0,28
+rippling,864,8160,no,0,0,31
+lever,163,7280,no,0,0,12
+oracle,18,21399,yes,16,2,0
+successfactors,18,5572,yes,18,0,0
+eightfold,8,6537,yes,7,1,0
 icims,5,0,no,0,0,5
-phenom,5,20336,yes,4,1,0
-taleo,3,1020,yes,1,0,0
-activate,1,7371,yes,1,0,0
-TOTAL,15794,838622,8492 of 15794 = 53.8%,8075,8,960
+phenom,5,20371,yes,4,1,0
+taleo,3,1011,yes,1,0,0
+activate,1,7374,yes,1,0,0
+TOTAL,15794,828671,8492 of 15794 = 53.8%,8063,6,1002
